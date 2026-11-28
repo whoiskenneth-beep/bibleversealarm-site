@@ -151,6 +151,75 @@
           "a": "아침이나 잠들기 전에 고마운 일 하나를 기도로 말하는 것부터 시작해 보세요. Bible Verse Alarm은 아이폰 앱으로, 알람에 이 구절들을 넣으면 말씀 미션을 마쳐야 알람이 꺼져요. 전체 기능은 구독이 필요합니다."
         }
       ]
+    },
+    "es": {
+      "slug": "agradecimiento",
+      "title": "Versículos bíblicos de agradecimiento: 16 textos",
+      "description": "16 versículos bíblicos de agradecimiento a Dios en cuatro grupos, con una reflexión sobre quién los escribió y por qué. Reina-Valera 1909.",
+      "h1": "Versículos bíblicos de agradecimiento a Dios: 16 textos para dar gracias",
+      "intro": "Los versículos bíblicos de agradecimiento invitan a dar gracias a Dios porque él es bueno, no solo cuando todo sale bien. Un buen comienzo son Salmos 107:1 y 1 Tesalonicenses 5:18. Estos 16 textos van en cuatro grupos: la bondad de Dios, recordar lo recibido, dar gracias en lo cotidiano y agradecer en medio de la dificultad. Texto de la Reina-Valera 1909.",
+      "published": "2026-11-28",
+      "updated": "2026-11-28",
+      "groups": [
+        {
+          "heading": "Dar gracias porque Dios es bueno",
+          "reflection": "El motivo bíblico para agradecer es el carácter de Dios, no el ánimo del día. Salmos 107:1 abre un salmo para quienes Dios rescató y reunió de distintas tierras. Salmos 136:1 y 1 Crónicas 16:34 repiten la misma razón: Jehová es bueno y su misericordia permanece. El pasaje de Crónicas recoge el cántico de David cuando el arca llegó a Jerusalén. Salmos 100:4 y 95:2 invitan a entrar a la presencia de Dios con gratitud y cantos.",
+          "refs": [
+            "Psalms 107:1",
+            "Psalms 136:1",
+            "1 Chronicles 16:34",
+            "Psalms 100:4",
+            "Psalms 95:2"
+          ]
+        },
+        {
+          "heading": "Recordar lo que Dios ya hizo por ti",
+          "reflection": "Agradecer empieza por recordar, porque lo recibido se olvida pronto. En Salmos 103:1-2 David se habla a sí mismo y se ordena no olvidar ninguno de los beneficios de Dios. El autor de Salmos 116:12-13 pregunta cómo corresponder a Dios y responde con adoración: levantar la copa y invocar su nombre. Santiago 1:17 recuerda a los creyentes que toda dádiva buena viene de Dios. Pablo termina su llamado a la ofrenda en 2 Corintios 9:15 con gracias por un don que no se puede describir.",
+          "refs": [
+            "Psalms 103:1-2",
+            "Psalms 116:12-13",
+            "James 1:17",
+            "2 Corinthians 9:15"
+          ]
+        },
+        {
+          "heading": "Cómo dar gracias en el día a día",
+          "reflection": "Dar gracias en lo cotidiano es una práctica sencilla: decirle a Dios algo concreto, a cualquier hora. En 1 Tesalonicenses 5:16-18 Pablo escribe a una iglesia joven y pone juntos el gozo, la oración y las gracias. Colosenses 3:15-17 y Efesios 5:20 son cartas de Pablo a iglesias que vivían entre muchas presiones: la gratitud acompaña a la palabra de Cristo y a lo que hacemos. Filipenses 4:6-7 la une con la oración cuando hay inquietud; Pablo escribía desde la cárcel.",
+          "refs": [
+            "1 Thessalonians 5:16-18",
+            "Colossians 3:15-17",
+            "Ephesians 5:20",
+            "Philippians 4:6-7"
+          ]
+        },
+        {
+          "heading": "Agradecer cuando la vida duele",
+          "reflection": "La gratitud bíblica no niega el dolor; reconoce a Dios dentro de él. Habacuc 3:17-18 es la oración de un profeta que espera tiempos de escasez: sin cosecha ni ganado, decide alegrarse en Jehová. En Salmos 30:11-12 David recuerda cómo Dios cambió su lamento en baile y promete alabarle siempre. En Lucas 17:15-19 diez leprosos quedan limpios, pero solo uno, un samaritano, regresa a dar gracias a Jesús.",
+          "refs": [
+            "Habakkuk 3:17-18",
+            "Psalms 30:11-12",
+            "Luke 17:15-19"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Cuál es el versículo bíblico más usado para agradecer a Dios?",
+          "a": "Entre los más usados están 1 Tesalonicenses 5:18, que pide dar gracias en todo, y Salmos 107:1, que da la razón: Jehová es bueno. También se leen Salmos 100:4 y Colosenses 3:17."
+        },
+        {
+          "q": "¿Dar gracias en todo significa agradecer lo malo?",
+          "a": "No. Pablo dice dar gracias en todo, es decir, en cada situación, no por el sufrimiento mismo. Habacuc 3:17-18 muestra a alguien que reconoce la pérdida y aun así se alegra en Dios."
+        },
+        {
+          "q": "¿Qué versículos puedo leer antes de comer o en una reunión familiar?",
+          "a": "Salmos 100:4, Salmos 107:1 y Colosenses 3:17 son cortos y fáciles de leer en voz alta. Con niños, lee Lucas 17:15-19 y pide a cada uno que diga algo por lo que da gracias."
+        },
+        {
+          "q": "¿Cómo puedo hacer de la gratitud un hábito diario?",
+          "a": "Escoge una hora fija, por ejemplo al despertar, y agradece a Dios por algo concreto. Bible Verse Alarm es una app para iPhone: puedes poner estos versículos en tu alarma, que suena hasta que completes una misión bíblica. Es gratis descargarla; el uso completo requiere suscripción."
+        }
+      ]
     }
   }
 }

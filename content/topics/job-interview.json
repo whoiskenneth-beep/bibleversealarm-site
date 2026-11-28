@@ -1,0 +1,60 @@
+{
+  "id": "job-interview",
+  "related": ["anxiety", "courage", "strength", "peace", "trust-god"],
+  "locales": {
+    "en": {
+      "slug": "job-interview",
+      "title": "14 Bible Verses for a Job Interview: Calm, Wisdom, Trust",
+      "description": "14 Bible verses for a job interview, grouped by the night before, preparing well, finding the right words, and facing nerves. Short, honest reflections.",
+      "h1": "Bible verses for a job interview",
+      "intro": "The best Bible verses for a job interview help you pray, prepare and stay calm. They do not promise an offer. Try Philippians 4:6-7 for nerves, James 1:5 for wisdom, and Colossians 3:23 for your work. The Bible has no job interviews, so each verse is applied by analogy.",
+      "published": "2026-11-28",
+      "updated": "2026-11-28",
+      "groups": [
+        {
+          "heading": "What can I read the night before an interview?",
+          "reflection": "Paul wrote Philippians 4:6-7 from prison, so he knew about uncertain outcomes. His advice is to name the worry in prayer, add thanks, and let God's peace guard your thinking. Peter tells scattered, struggling believers to hand their worries over because God cares for them. Psalm 27:14 is David waiting on God while enemies pressed in. None of these says you will get the job. They say you do not wait alone.",
+          "refs": ["Philippians 4:6-7", "1 Peter 5:7", "Psalms 27:14"]
+        },
+        {
+          "heading": "How do I prepare well and still trust God?",
+          "reflection": "Proverbs treats planning and trust as partners. Proverbs 21:5 praises diligent planning over rushing, so research the company and practice your answers. Proverbs 16:3 and 3:5-6 are wisdom sayings, not guarantees: they invite you to hand your work and plans to God and to stay open when things go differently. Do the preparation, then let go of the part that is not yours to control.",
+          "refs": ["Proverbs 21:5", "Proverbs 16:3", "Proverbs 3:5-6"]
+        },
+        {
+          "heading": "What if I can't find the right words?",
+          "reflection": "James wrote to believers under pressure and said anyone lacking wisdom should simply ask God, who gives without scolding. Asking before a hard question is a fair use of that. Proverbs 2:6 names the source of wisdom. Colossians 4:6 was Paul's advice for talking with people outside the church: speak graciously and thoughtfully. In an interview, that can mean kind, honest, and not rushed.",
+          "refs": ["James 1:5", "Proverbs 2:6", "Colossians 4:6"]
+        },
+        {
+          "heading": "How do I face nerves and self-doubt?",
+          "reflection": "Paul told Timothy, a young leader who seemed timid, that God gives power, love and self-control. In Philippians 4:13 Paul says he has learned to be content in lean times and full ones, so it is about endurance, not winning every outcome. In 2 Corinthians 12:9 God answers Paul's struggle with grace, not a quick fix. Being nervous does not disqualify you.",
+          "refs": ["2 Timothy 1:7", "Philippians 4:13", "2 Corinthians 12:9"]
+        },
+        {
+          "heading": "How should I think about work itself?",
+          "reflection": "Paul wrote Colossians 3:23 to ordinary workers, including slaves, telling them their effort mattered to God as well as to a boss. It can steady you: you are not only proving yourself to an interviewer. Psalm 90:17 is Moses asking God to establish the work of our hands. Bring your skills, ask for His favor, and accept the answer you get.",
+          "refs": ["Colossians 3:23", "Psalms 90:17"]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is a good Bible verse before a job interview?",
+          "a": "Philippians 4:6-7 is a common choice because it turns nerves into prayer and promises God's peace, not a result. If you want one for wisdom, try James 1:5. For steady effort, try Colossians 3:23."
+        },
+        {
+          "q": "Can I pray for God to give me the job?",
+          "a": "Yes. Philippians 4:6 invites you to bring specific requests to God. Pray honestly for the job, and also for peace, wisdom and the right fit, and accept that the answer may differ from what you hoped."
+        },
+        {
+          "q": "Does Philippians 4:13 mean I will get the job?",
+          "a": "Not directly. Paul wrote it about being content in need and in plenty (verses 11-12). It speaks of strength to endure either result, so read it as help, not a guarantee of an offer."
+        },
+        {
+          "q": "How can I read a verse on the morning of my interview?",
+          "a": "Choose one verse the night before and read it slowly before you leave. Bible Verse Alarm, an iPhone app, can ring with a verse you choose and ask you to rebuild it before it stops. It is free to download; full use needs a subscription."
+        }
+      ]
+    }
+  }
+}
