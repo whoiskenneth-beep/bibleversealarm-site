@@ -1,13 +1,11 @@
 {
   "id": "love",
   "related": [
-    "wedding",
     "comfort",
-    "seonggyeong-amsong-gujeol",
     "gratitude",
-    "short-verses",
-    "christmas",
-    "forgiveness"
+    "family",
+    "hope",
+    "wedding"
   ],
   "locales": {
     "ko": {
@@ -78,6 +76,77 @@
         {
           "q": "사랑 성경구절을 암송하려면 어떤 구절부터 시작하면 좋나요?",
           "a": "짧은 요한일서 4:8, 요한복음 13:34, 베드로전서 4:8부터 시작해 보세요. 한 구절을 아침마다 소리 내어 읽으면 외우기 쉽습니다."
+        }
+      ]
+    },
+    "es": {
+      "slug": "amor",
+      "title": "Versículos bíblicos de amor: 18 textos para meditar",
+      "description": "18 versículos bíblicos de amor en cuatro grupos: el amor de Dios, el mandamiento de Jesús, cómo es el amor y cómo vivirlo. Reina-Valera 1909.",
+      "h1": "Versículos bíblicos de amor: 18 textos sobre el amor de Dios y al prójimo",
+      "intro": "Los versículos bíblicos de amor dicen dos cosas: que Dios nos amó primero y que nos llama a amar a los demás. Para empezar, lee 1 Juan 4:8 y Juan 3:16. Estos 18 textos van en cuatro grupos: el amor de Dios, el mandamiento de Jesús, cómo es el amor y cómo vivirlo cada día. Texto de la Reina-Valera 1909, que muchas veces usa la palabra «caridad» donde hoy decimos amor.",
+      "published": "2026-11-29",
+      "updated": "2026-11-29",
+      "groups": [
+        {
+          "heading": "¿Cómo nos ama Dios? Un amor que llegó primero",
+          "reflection": "La Biblia presenta el amor de Dios como algo que él dio antes de que nosotros lo mereciéramos. En 1 Juan 4:8-10 el apóstol escribe a creyentes y explica que el amor empieza en Dios, que envió a su Hijo. Romanos 5:8 y Juan 3:16 dicen lo mismo con la cruz como prueba. Jeremías 31:3 fue una promesa de Jehová a un pueblo exiliado, y en Efesios 3:17-19 Pablo ora para que los creyentes conozcan el amor de Cristo.",
+          "refs": [
+            "1 John 4:8-10",
+            "John 3:16",
+            "Romans 5:8",
+            "Jeremiah 31:3",
+            "Ephesians 3:17-19"
+          ]
+        },
+        {
+          "heading": "El mandamiento de Jesús sobre el amor",
+          "reflection": "Jesús resumió lo que Dios pide en amar a Dios y amar al prójimo. En Mateo 22:37-39 responde a un maestro de la ley que le preguntó por el mandamiento mayor. Juan 13 y 15 recogen lo que dijo a sus discípulos la noche antes de la cruz: la medida es cómo los amó él. En 1 Juan 3:18 el apóstol añade que este amor se demuestra con obras y con verdad, no solo con palabras.",
+          "refs": [
+            "Matthew 22:37-39",
+            "John 13:34-35",
+            "John 15:12-13",
+            "1 John 3:18"
+          ]
+        },
+        {
+          "heading": "¿Cómo es el amor según la Biblia?",
+          "reflection": "El amor bíblico se reconoce por su conducta más que por un sentimiento. Pablo escribió 1 Corintios 13 a una iglesia dividida que presumía de sus dones, y por eso la RV1909 describe la caridad con verbos de paciencia y bondad. Romanos 12:9-10 pide un amor sin fingimiento que honra al otro. Proverbios 17:17 habla del amigo constante, y Colosenses 3:14 pone el amor como lo que une a la comunidad cristiana.",
+          "refs": [
+            "1 Corinthians 13:4-7",
+            "1 Corinthians 13:13",
+            "Romans 12:9-10",
+            "Proverbs 17:17",
+            "Colossians 3:14"
+          ]
+        },
+        {
+          "heading": "Cómo amar en el día a día, incluso al que te cuesta",
+          "reflection": "Amar de verdad llega hasta quien nos cuesta amar. En Lucas 6:27-28 Jesús habla a la multitud que lo escuchaba y pide hacer bien a los enemigos y orar por ellos. Romanos 13:10 enseña que quien ama no daña al prójimo. Gálatas 5:13 llama a usar la libertad para servirse por amor. Para cerrar, 1 Juan 4:19-21 une las dos direcciones: amamos porque Dios nos amó primero, y eso se nota en cómo tratamos al hermano.",
+          "refs": [
+            "Luke 6:27-28",
+            "Romans 13:10",
+            "Galatians 5:13",
+            "1 John 4:19-21"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Cuál es el versículo bíblico más conocido sobre el amor?",
+          "a": "Los más citados son Juan 3:16 sobre el amor de Dios al mundo y 1 Corintios 13:4-7 sobre cómo es el amor entre las personas. 1 Juan 4:8 lo resume en pocas palabras: Dios es amor."
+        },
+        {
+          "q": "¿Por qué la Reina-Valera 1909 dice «caridad» en vez de amor?",
+          "a": "En el español antiguo, «caridad» traducía la misma palabra griega que hoy se vierte como amor. Por eso en 1 Corintios 13 y Romanos 13:10 verás «caridad». Es el mismo concepto de amor que enseña el resto del Nuevo Testamento."
+        },
+        {
+          "q": "¿Qué dice la Biblia sobre amar a los enemigos?",
+          "a": "Lucas 6:27-28 pide hacer bien a quienes nos aborrecen, bendecirlos y orar por ellos. No significa aceptar el maltrato, sino no devolver mal por mal y buscar el bien del otro."
+        },
+        {
+          "q": "¿Cómo puedo memorizar versículos de amor?",
+          "a": "Empieza con uno corto, como 1 Juan 4:8, y repítelo cada mañana. Bible Verse Alarm es una app para iPhone: puedes elegir estos versículos para tu alarma, que suena hasta que completes una misión bíblica. Es gratis descargarla; el uso completo requiere suscripción."
         }
       ]
     }
