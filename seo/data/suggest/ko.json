@@ -1,5 +1,5 @@
 {
- "cursor": 6,
+ "cursor": 0,
  "suggestions": {
   "성경구절": {
    "seed": "성경구절",
@@ -798,7 +798,8 @@
   "성경 암송 대회": {
    "seed": "성경 암송",
    "markets": [
-    "naver"
+    "naver",
+    "kr"
    ]
   },
   "성경 암송 구절 100개": {
