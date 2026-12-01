@@ -1,6 +1,13 @@
 {
   "id": "college-students",
-  "related": ["anxiety", "perseverance", "loneliness", "trust-god", "strength"],
+  "related": [
+    "anxiety",
+    "perseverance",
+    "loneliness",
+    "trust-god",
+    "strength",
+    "guidance"
+  ],
   "locales": {
     "en": {
       "slug": "college-students",
@@ -14,27 +21,52 @@
         {
           "heading": "Which verses help with studying and learning?",
           "reflection": "Proverbs is a collection of wisdom sayings, many framed as a parent teaching a son. Proverbs 4:7 says to put wisdom first, and Proverbs 1:7 and 2:6 trace it back to God. Learning is treated as a good, not a threat to faith. James 1:5 is written to believers under pressure and says to ask God for wisdom without fear of being scolded. Study hard, and ask for clear thinking too.",
-          "refs": ["Proverbs 4:7", "Proverbs 1:7", "Proverbs 2:6", "James 1:5"]
+          "refs": [
+            "Proverbs 4:7",
+            "Proverbs 1:7",
+            "Proverbs 2:6",
+            "James 1:5"
+          ]
         },
         {
           "heading": "What can I read when I'm exhausted and overloaded?",
           "reflection": "Psalm 127:2 is a song attributed to Solomon, and it gently mocks anxious overwork: God gives sleep to those He loves. It does not excuse laziness. It reminds you that your worth is not your all-nighters. Psalm 121 was sung by pilgrims walking uphill toward Jerusalem, looking up for help. Psalm 46:10 says to be still. Sometimes the faithful move is a nap and a walk.",
-          "refs": ["Psalms 127:2", "Psalms 121:1-2", "Psalms 46:10"]
+          "refs": [
+            "Psalms 127:2",
+            "Psalms 121:1-2",
+            "Psalms 46:10"
+          ]
         },
         {
           "heading": "How do I find real friends and handle homesickness?",
           "reflection": "Ecclesiastes 4:9-10 is blunt about life alone: when you fall, you need someone to help you up. Proverbs 27:17 says good friends sharpen each other. 1 Corinthians 15:33 warns that bad company wears down character, which matters when everyone is new. Psalm 68:6 says God places the lonely in families. Moving away can feel empty, and this verse says it does not have to stay that way.",
-          "refs": ["Ecclesiastes 4:9-10", "Proverbs 27:17", "1 Corinthians 15:33", "Psalms 68:6"]
+          "refs": [
+            "Ecclesiastes 4:9-10",
+            "Proverbs 27:17",
+            "1 Corinthians 15:33",
+            "Psalms 68:6"
+          ]
         },
         {
           "heading": "What if I'm unsure about my major or my future?",
           "reflection": "Jeremiah 29:11 was written to exiles in Babylon, told to settle in for a long wait. It is not a promise of a perfect career, but it does say God has not forgotten you. Proverbs 3:5-6 and Psalm 37:5 invite you to commit your way to Him. Proverbs 19:21 admits that our plans often change. Psalm 119:105 describes light for the next step, not the whole road.",
-          "refs": ["Proverbs 3:5-6", "Jeremiah 29:11", "Psalms 37:5", "Proverbs 19:21", "Psalms 119:105"]
+          "refs": [
+            "Proverbs 3:5-6",
+            "Jeremiah 29:11",
+            "Psalms 37:5",
+            "Proverbs 19:21",
+            "Psalms 119:105"
+          ]
         },
         {
           "heading": "How do I stay true to myself on campus?",
           "reflection": "Paul told young Timothy not to let anyone look down on him, but to set an example by how he lives. Daniel was a young man in a foreign court who decided early what he would not do, and asked politely for another option. Romans 12:2 is about letting your mind be renewed rather than shaped by the crowd. Colossians 3:23 reminds you to work as if for the Lord.",
-          "refs": ["1 Timothy 4:12", "Daniel 1:8", "Romans 12:2", "Colossians 3:23"]
+          "refs": [
+            "1 Timothy 4:12",
+            "Daniel 1:8",
+            "Romans 12:2",
+            "Colossians 3:23"
+          ]
         }
       ],
       "faq": [
