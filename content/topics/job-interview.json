@@ -1,6 +1,13 @@
 {
   "id": "job-interview",
-  "related": ["anxiety", "courage", "strength", "peace", "trust-god"],
+  "related": [
+    "anxiety",
+    "courage",
+    "strength",
+    "peace",
+    "trust-god",
+    "guidance"
+  ],
   "locales": {
     "en": {
       "slug": "job-interview",
@@ -14,27 +21,46 @@
         {
           "heading": "What can I read the night before an interview?",
           "reflection": "Paul wrote Philippians 4:6-7 from prison, so he knew about uncertain outcomes. His advice is to name the worry in prayer, add thanks, and let God's peace guard your thinking. Peter tells scattered, struggling believers to hand their worries over because God cares for them. Psalm 27:14 is David waiting on God while enemies pressed in. None of these says you will get the job. They say you do not wait alone.",
-          "refs": ["Philippians 4:6-7", "1 Peter 5:7", "Psalms 27:14"]
+          "refs": [
+            "Philippians 4:6-7",
+            "1 Peter 5:7",
+            "Psalms 27:14"
+          ]
         },
         {
           "heading": "How do I prepare well and still trust God?",
           "reflection": "Proverbs treats planning and trust as partners. Proverbs 21:5 praises diligent planning over rushing, so research the company and practice your answers. Proverbs 16:3 and 3:5-6 are wisdom sayings, not guarantees: they invite you to hand your work and plans to God and to stay open when things go differently. Do the preparation, then let go of the part that is not yours to control.",
-          "refs": ["Proverbs 21:5", "Proverbs 16:3", "Proverbs 3:5-6"]
+          "refs": [
+            "Proverbs 21:5",
+            "Proverbs 16:3",
+            "Proverbs 3:5-6"
+          ]
         },
         {
           "heading": "What if I can't find the right words?",
           "reflection": "James wrote to believers under pressure and said anyone lacking wisdom should simply ask God, who gives without scolding. Asking before a hard question is a fair use of that. Proverbs 2:6 names the source of wisdom. Colossians 4:6 was Paul's advice for talking with people outside the church: speak graciously and thoughtfully. In an interview, that can mean kind, honest, and not rushed.",
-          "refs": ["James 1:5", "Proverbs 2:6", "Colossians 4:6"]
+          "refs": [
+            "James 1:5",
+            "Proverbs 2:6",
+            "Colossians 4:6"
+          ]
         },
         {
           "heading": "How do I face nerves and self-doubt?",
           "reflection": "Paul told Timothy, a young leader who seemed timid, that God gives power, love and self-control. In Philippians 4:13 Paul says he has learned to be content in lean times and full ones, so it is about endurance, not winning every outcome. In 2 Corinthians 12:9 God answers Paul's struggle with grace, not a quick fix. Being nervous does not disqualify you.",
-          "refs": ["2 Timothy 1:7", "Philippians 4:13", "2 Corinthians 12:9"]
+          "refs": [
+            "2 Timothy 1:7",
+            "Philippians 4:13",
+            "2 Corinthians 12:9"
+          ]
         },
         {
           "heading": "How should I think about work itself?",
           "reflection": "Paul wrote Colossians 3:23 to ordinary workers, including slaves, telling them their effort mattered to God as well as to a boss. It can steady you: you are not only proving yourself to an interviewer. Psalm 90:17 is Moses asking God to establish the work of our hands. Bring your skills, ask for His favor, and accept the answer you get.",
-          "refs": ["Colossians 3:23", "Psalms 90:17"]
+          "refs": [
+            "Colossians 3:23",
+            "Psalms 90:17"
+          ]
         }
       ],
       "faq": [

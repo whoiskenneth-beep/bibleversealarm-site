@@ -1,0 +1,84 @@
+{
+  "id": "guidance",
+  "related": [
+    "trust-god",
+    "overthinking",
+    "college-students",
+    "job-interview",
+    "perseverance"
+  ],
+  "locales": {
+    "en": {
+      "slug": "guidance",
+      "title": "19 Bible Verses for Guidance: Decisions, Paths, Waiting",
+      "description": "Bible verses for guidance when you face a decision, can't see the path, or are waiting on an answer. 19 BSB passages with context for each.",
+      "h1": "Bible verses for guidance",
+      "intro": "The best Bible verses for guidance ask God for direction, promise light for the next step, and tell you to seek wise advice. Start with Proverbs 3:5-6 and James 1:5 when a decision is in front of you. Psalm 119:105 fits when you can only see one step ahead. The Bible does not promise a map. It promises a guide, so these passages are grouped by where you are: asking, walking, deciding or waiting. Quotes are from the Berean Standard Bible.",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "groups": [
+        {
+          "heading": "What can I pray when I need direction?",
+          "reflection": "Ask God to teach you his way and to give you wisdom, as in James 1:5 and Psalm 25:4-5. Then trust that he will counsel you (Psalm 32:8). James wrote to scattered believers under pressure and said God gives generously to anyone lacking wisdom. Psalm 25 and Psalm 143 are prayers attributed to David, and both simply ask to be taught. Proverbs 3:5-6 pairs trusting with acknowledging God in all your ways. Pray first, then keep walking.",
+          "refs": [
+            "Proverbs 3:5-6",
+            "James 1:5",
+            "Psalms 25:4-5",
+            "Psalms 32:8",
+            "Psalms 143:8"
+          ]
+        },
+        {
+          "heading": "What if I can only see the next step?",
+          "reflection": "Take the step you can see: God's word is a lamp for your feet (Psalm 119:105), not a floodlight for the whole road. Psalm 119, the longest psalm, praises that word. Isaiah 30:21 and 42:16 are promises to Judah and Israel in a time of fear: a voice behind you, and God leading people on paths they have not known. Psalm 16:11 names the destination as God's presence.",
+          "refs": [
+            "Psalms 119:105",
+            "Isaiah 30:21",
+            "Isaiah 42:16",
+            "Psalms 16:11"
+          ]
+        },
+        {
+          "heading": "How do I weigh a big decision wisely?",
+          "reflection": "Weigh it with wise advisers, a renewed mind, and the peace of Christ, and hold your plans loosely. Proverbs, a collection of practical wisdom sayings, says plans succeed with many advisers. Paul told the Romans to let their minds be renewed so they can discern God's will. In Colossians 3:15 he says the peace of Christ should rule in your hearts as one body, so weigh it with fellow believers. Proverbs 16:9 keeps it honest: you plan, and God directs the steps.",
+          "refs": [
+            "Proverbs 15:22",
+            "Proverbs 11:14",
+            "Romans 12:2",
+            "Colossians 3:15",
+            "Proverbs 16:9"
+          ]
+        },
+        {
+          "heading": "What do I do while I wait for an answer?",
+          "reflection": "Keep waiting patiently and keep doing the next right thing. Scripture treats waiting as part of God's guidance, not a pause in it. David says he waited patiently and then God set his feet on a rock (Psalm 40). Habakkuk had complained to God, and the answer was to wait for what is coming in its time. In Acts 16, Paul's team was stopped twice by the Spirit before the Macedonian call came. Proverbs 19:21 adds that God's purpose prevails.",
+          "refs": [
+            "Psalms 40:1-2",
+            "Psalms 31:14-15",
+            "Habakkuk 2:3",
+            "Acts 16:6-10",
+            "Proverbs 19:21"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the best Bible verse for guidance?",
+          "a": "Proverbs 3:5-6 is the most common choice: trust God, acknowledge Him, and He will direct your paths. For a specific decision, James 1:5 tells you to ask for wisdom. For one step at a time, use Psalm 119:105."
+        },
+        {
+          "q": "How do I know if God is guiding me?",
+          "a": "The Bible points to several checks together: prayer, Scripture, wise counsel (Proverbs 15:22), and the peace of Christ among believers (Colossians 3:15). No single feeling settles it. Choices that contradict Scripture are not from God."
+        },
+        {
+          "q": "What does the Bible say about waiting for God's direction?",
+          "a": "Psalm 40:1 and Habakkuk 2:3 both describe waiting as faithful, not passive. Keep praying, keep doing the next obvious right thing, and expect that the answer may arrive in God's timing, not yours."
+        },
+        {
+          "q": "How is this different from verses about trusting God?",
+          "a": "Trust verses cover how to rest when you cannot control things. These cover what to ask, how to choose, and what to do when the way is unclear. Several overlap, such as Proverbs 3:5-6."
+        }
+      ]
+    }
+  }
+}
