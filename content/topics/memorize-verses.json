@@ -1,0 +1,81 @@
+{
+  "id": "memorize-verses",
+  "related": [
+    "youth",
+    "trust-god",
+    "faith",
+    "morning",
+    "strength"
+  ],
+  "locales": {
+    "es": {
+      "slug": "para-memorizar",
+      "title": "Versículos de la Biblia para memorizar: 16 textos cortos",
+      "description": "16 versículos de la Biblia para memorizar, en Reina-Valera 1909: cortos, claros y de a uno por semana, con un método sencillo para aprenderlos.",
+      "h1": "Versículos de la Biblia para memorizar",
+      "intro": "Los mejores versículos para memorizar al empezar son Juan 3:16, Salmos 23:1 y Salmos 119:11: son breves, conocidos y se aprenden en pocos días. Aquí tienes 16 textos en cuatro grupos, de los más cortos a los que piden un poco más de práctica. Escoge uno por semana, léelo en voz alta cada mañana y repítelo antes de dormir.",
+      "published": "2026-12-02",
+      "updated": "2026-12-02",
+      "groups": [
+        {
+          "heading": "Versículos cortos para empezar",
+          "reflection": "Si nunca has memorizado la Biblia, empieza por frases que ya tienes medio aprendidas. Salmos 23:1 tiene solo siete palabras en esta versión. Juan 3:16 resume el evangelio en una sola oración y Jesús lo dijo a Nicodemo, un maestro de Israel que lo visitó de noche. Miqueas 6:8 y Mateo 5:16 te dan algo concreto para vivir. Con estos cuatro ya practicas el hábito.",
+          "refs": [
+            "Psalms 23:1",
+            "John 3:16",
+            "Matthew 5:16",
+            "Micah 6:8"
+          ]
+        },
+        {
+          "heading": "Versículos sobre la Palabra de Dios",
+          "reflection": "Es lógico memorizar primero lo que la Escritura dice de sí misma. El Salmo 119 es el más largo de la Biblia y todo gira en torno a la ley de Dios. El salmista dice que guarda sus dichos en el corazón, no solo en un cuaderno. El Salmo 1 describe a quien medita de día y de noche, y el Salmo 19 termina con una oración que puedes repetir al empezar cualquier día.",
+          "refs": [
+            "Psalms 119:11",
+            "Psalms 119:105",
+            "Psalms 1:1-2",
+            "Psalms 19:14"
+          ]
+        },
+        {
+          "heading": "Versículos del evangelio que conviene saber de memoria",
+          "reflection": "Pablo escribió la carta a los Romanos a una iglesia que no conocía en persona, y en ella explica por qué todos necesitamos el evangelio. Romanos 3:23 y 6:23 van bien juntos: el diagnóstico y el regalo. Efesios 2:8-9 aclara que la salvación es por gracia. Juan 14:6 son palabras de Jesús a sus discípulos antes de la cruz. Sirven para explicar tu fe a otros.",
+          "refs": [
+            "Romans 3:23",
+            "Romans 6:23",
+            "Ephesians 2:8-9",
+            "John 14:6"
+          ]
+        },
+        {
+          "heading": "Versículos para repasar cuando ya tienes el hábito",
+          "reflection": "Estos cuatro piden un poco más de práctica porque son más largos o tienen una lista. Proverbios 3:5-6 es consejo de un padre a su hijo sobre confiar en Dios y no en la propia prudencia. Isaías 40:31 se dirigió a un pueblo cansado. Pablo escribió Filipenses 4:13 desde la cárcel, hablando de contentarse en cualquier situación. Gálatas 5:22-23 enumera el fruto del Espíritu.",
+          "refs": [
+            "Proverbs 3:5-6",
+            "Isaiah 40:31",
+            "Philippians 4:13",
+            "Galatians 5:22-23"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Cuál es el mejor versículo para empezar a memorizar?",
+          "a": "Salmos 23:1 es de los más fáciles porque es muy corto. Juan 3:16 y Salmos 119:11 también son buenos primeros pasos. Elige uno que ya hayas oído muchas veces y que te hable hoy, y no pases al siguiente hasta decirlo sin mirar."
+        },
+        {
+          "q": "¿Cuántos versículos debo memorizar por semana?",
+          "a": "Uno por semana es un ritmo realista para empezar. Léelo en voz alta cada mañana, escríbelo una vez y repítelo por la noche. Cuando lo digas sin errores, repasa los anteriores antes de sumar uno nuevo."
+        },
+        {
+          "q": "¿Cómo memorizar la Biblia más rápido?",
+          "a": "Repetir en voz alta, escribir el texto a mano y repasar en momentos fijos del día ayuda más que leerlo una sola vez. Aprende también la cita (libro, capítulo y versículo) y usa siempre la misma versión para que las palabras se queden."
+        },
+        {
+          "q": "¿Hay una app para memorizar versículos con alarma?",
+          "a": "Bible Verse Alarm es una app para iPhone cuya alarma suena hasta que completas una misión bíblica, como armar el versículo palabra por palabra. Incluye la Reina-Valera 1909. Es gratis para descargar y el uso completo requiere suscripción."
+        }
+      ]
+    }
+  }
+}
