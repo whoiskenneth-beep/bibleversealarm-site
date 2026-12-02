@@ -34,7 +34,7 @@ keyword,intent,cluster,target_page,priority,status,serp
 매일성경 큐티,commercial,vs-maeil-seonggyeong,,medium,planned,
 환자에게 위로가 되는 성경구절,informational,comfort-sick,/ko/seonggu/hwanja-wiro,low,published,
 오늘의 말씀 뽑기,informational,daily-verse-draw,,low,planned,
-전도 성경구절,informational,evangelism-verses,,low,planned,
+전도 성경구절,informational,evangelism-verses,/ko/seonggu/jeondo,low,published,thin
 성경 구절 찾기,navigational,find-verse,,low,planned,
 말씀 묵상 영어로,informational,meditation-english,,low,planned,
 성경 암송 대회,informational,memorize-contest,,low,planned,
