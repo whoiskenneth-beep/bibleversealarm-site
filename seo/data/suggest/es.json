@@ -1,5 +1,5 @@
 {
- "cursor": 6,
+ "cursor": 9,
  "suggestions": {
   "versículos de la biblia para reflexionar": {
    "seed": "versículos de la biblia para",
@@ -14728,6 +14728,26 @@
   },
   "oración de la mañana viernes 20 de noviembre": {
    "seed": "oración de la mañana",
+   "markets": [
+    "mx"
+   ]
+  },
+  "versículos para la ansiedad reina valera 1960": {
+   "seed": "versículos para la ansiedad",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos de fortaleza de fe": {
+   "seed": "versículos de fortaleza",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos de fortaleza en momentos difíciles de enfermedad": {
+   "seed": "versículos de fortaleza",
    "markets": [
     "mx"
    ]

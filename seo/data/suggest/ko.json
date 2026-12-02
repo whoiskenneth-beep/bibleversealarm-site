@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 3,
  "suggestions": {
   "성경구절": {
    "seed": "성경구절",
@@ -1231,6 +1231,12 @@
   },
   "말씀 묵상 다이어리": {
    "seed": "말씀 묵상",
+   "markets": [
+    "naver"
+   ]
+  },
+  "큐티클밤": {
+   "seed": "큐티",
    "markets": [
     "naver"
    ]
