@@ -38,7 +38,7 @@ keyword,intent,cluster,target_page,priority,status,serp
 靈修材料,commercial,devotional-materials,,low,planned,
 靈修版聖經,commercial,devotional-bible,,low,planned,
 靈修 英文,informational,devotional-english-term,,low,planned,
-神看人內心不是看外貌 聖經金句,informational,1-samuel-16-7,,low,planned,
+神看人內心不是看外貌 聖經金句,informational,1-samuel-16-7,/zh-hant/jingwen/heart-not-appearance,low,published,thin
 鼓勵讀經 經文,informational,bible-reading-encouragement,/zh-hant/jingwen/reading-bible,low,published,thin
 荒漠甘泉 每日灵修,informational,copyrighted-devotional-book,,low,blocked-licence,
 靈修筆記,informational,devotional-notes,,low,planned,
