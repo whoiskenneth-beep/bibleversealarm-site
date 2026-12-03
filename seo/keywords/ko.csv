@@ -40,7 +40,7 @@ keyword,intent,cluster,target_page,priority,status,serp
 성경 암송 대회,informational,memorize-contest,,low,planned,
 성경 암송 영어로,informational,memorize-english,,low,planned,
 큐티클 제거,informational,rejected-unrelated-cuticle,,low,rejected,
-십일조 성경구절,informational,tithe-verses,,low,planned,
+십일조 성경구절,informational,tithe-verses,/ko/seonggu/sibilcho,low,published,thin
 성경말씀 캘리그라피,informational,verse-calligraphy,,low,planned,
 성경말씀 영어로,informational,verse-english,,low,planned,
 성경말씀 카드,informational,verse-share-card,,low,planned,
