@@ -1,5 +1,5 @@
 {
- "cursor": 9,
+ "cursor": 0,
  "suggestions": {
   "bible verses about love": {
    "seed": "bible verses about",
@@ -14109,6 +14109,18 @@
   },
   "bible verses for anxiety and strength": {
    "seed": "bible verses for anxiety",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verse by strength": {
+   "seed": "bible verses about strength",
+   "markets": [
+    "us"
+   ]
+  },
+  "wake up bible verse": {
+   "seed": "scripture to wake up to",
    "markets": [
     "us"
    ]
