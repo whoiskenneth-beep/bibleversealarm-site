@@ -1,7 +1,10 @@
 {
   "id": "seonggyeong-amsong-beop",
   "related": [
-    "morning"
+    "morning",
+    "encouragement",
+    "strength",
+    "anxiety"
   ],
   "locales": {
     "ko": {
@@ -129,6 +132,136 @@
         {
           "q": "어린이나 초보자는 어떻게 시작하나요?",
           "a": "한 문장짜리 짧은 구절로 시작하고, 소리 내어 따라 읽게 해 보세요. 가족이 함께 하면 서로 격려가 돼요."
+        }
+      ]
+    },
+    "en": {
+      "slug": "how-to-memorize-bible-verses",
+      "nav": "How to memorize Bible verses",
+      "title": "How to Memorize Bible Verses: A Simple 5-Step Method",
+      "description": "How to memorize Bible verses: start with a short verse like Psalm 119:11, learn it in about fifteen minutes, then review a minute a day. Steps and mistakes.",
+      "h1": "How to memorize Bible verses",
+      "intro": "To memorize a Bible verse, pick one short verse, learn what it means, say it aloud in small chunks, then try it from memory. Plan about fifteen minutes the first day, then a minute a day. Good first verses are Psalm 119:11, Proverbs 3:5 and Psalm 23:1. Below are the steps, the mistakes that undo most attempts, and one app option for iPhone users.",
+      "published": "2026-12-04",
+      "updated": "2026-12-04",
+      "sections": [
+        {
+          "heading": "What is the easiest way to memorize a Bible verse?",
+          "body": "Work on one short verse at a time, understand it first, then practice recalling it instead of rereading it. Plan about fifteen minutes the first day, then a minute a day.\n\nThe steps below are common practice in churches and small groups. They are not a research-backed program, and no schedule here is a proven rule.\n\n1. Pick one short verse. Use a verse you could say in one breath.\n2. Read the verses around it. Learn who wrote it, to whom, and why.\n3. Say it aloud in chunks. Break it at natural pauses and repeat each chunk until it flows.\n4. Cover the text and say it. Check only the words you missed, then try again.\n5. Repeat daily for a minute. Say it once at the same time each day, such as when you wake up."
+        },
+        {
+          "heading": "Which verses are good to start with?",
+          "body": "Start with short verses you already care about. Short means you can finish learning one in a single sitting, and care means you will want to come back to it.",
+          "refs": [
+            "Psalms 119:11",
+            "Proverbs 3:5",
+            "Psalms 23:1",
+            "Joshua 1:9",
+            "Philippians 4:6",
+            "Psalms 46:10"
+          ]
+        },
+        {
+          "heading": "Why does the Bible talk about keeping God's word in your heart?",
+          "body": "Scripture treats God's words as something to carry, not just to read. In Deuteronomy 6, Moses tells Israel these words are to be on their hearts and talked about at home, on the road, at bedtime and on waking. In Psalm 119:11 the writer says he has stored up God's word in his heart. In Matthew 4, Jesus answers temptation by quoting Deuteronomy.\n\nNone of these set a method or a number of verses. They show the purpose: knowing God's word well enough to use it.",
+          "refs": [
+            "Deuteronomy 6:6-7",
+            "Psalms 119:11",
+            "Matthew 4:4",
+            "Colossians 3:16"
+          ]
+        },
+        {
+          "heading": "How often should I review so I don't forget?",
+          "body": "Review a new verse every day for the first week or so, then less often. That spacing is a suggestion, not a rule from a study. Adjust it to what you actually remember.\n\nA simple routine: say the verse each morning, cover the text and try it again at night, and bring back older verses once a week. If one slips, relearn it. Forgetting a verse does not mean you failed."
+        },
+        {
+          "heading": "What mistakes make memorizing harder?",
+          "body": "The usual problems are starting too big, rereading instead of recalling, and learning words without meaning. Each has a simple fix.",
+          "table": [
+            [
+              "Mistake",
+              "Why it backfires",
+              "Fix"
+            ],
+            [
+              "Starting with a whole chapter",
+              "You stall and quit",
+              "Start with one verse"
+            ],
+            [
+              "Only reading it over and over",
+              "It feels familiar but you can't say it",
+              "Cover the text and say it"
+            ],
+            [
+              "Skipping the context",
+              "Words are harder to hold without meaning",
+              "Read the verses around it first"
+            ],
+            [
+              "Learning it once and moving on",
+              "It fades",
+              "Bring it back now and then"
+            ],
+            [
+              "Quitting after a missed day",
+              "One miss becomes a month",
+              "Pick it up the next day"
+            ]
+          ]
+        },
+        {
+          "heading": "Can an alarm app help me memorize Bible verses?",
+          "body": "Bible Verse Alarm is an iPhone alarm that keeps ringing until you complete a short Bible verse, by rebuilding it word by word or typing it. You choose the verses each alarm uses, so a verse you are learning can be the one you repeat each morning. The Practice tab lets you rehearse verses outside the alarm.\n\nThe Bible text is bundled and works offline, with the BSB among the English options. It rings even when the phone is on Silent or in a Focus mode. For more on choosing an app, see the Bible memory app page."
+        },
+        {
+          "heading": "Who is this best for, and what are the limits?",
+          "body": "The method suits anyone. The app suits iPhone users who want a verse repeated at the start of the day.",
+          "table": [
+            [
+              "Question",
+              "Answer"
+            ],
+            [
+              "Best for",
+              "iPhone users who keep putting off memorizing"
+            ],
+            [
+              "Limit 1",
+              "iPhone only. There is no Android version yet"
+            ],
+            [
+              "Limit 2",
+              "Free to download, but full use needs a subscription. The current price is on the App Store in your country"
+            ],
+            [
+              "Limit 3",
+              "It is an alarm, not a full Bible-reading app, and it asks you to complete a verse before it stops"
+            ],
+            [
+              "No app needed",
+              "A paper Bible, index cards and a regular alarm work well too"
+            ]
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How long does it take to memorize a Bible verse?",
+          "a": "For a short verse, plan about fifteen minutes the first day, then a minute a day. Longer verses take more repeats. Speed varies by person, so go at your own pace."
+        },
+        {
+          "q": "What are some short Bible verses to memorize first?",
+          "a": "Psalm 119:11, Proverbs 3:5, Psalm 23:1, Joshua 1:9 and Philippians 4:6 are short and well known. Pick the one that speaks to your situation right now."
+        },
+        {
+          "q": "How do I keep from forgetting verses I memorized?",
+          "a": "Bring them back regularly. Cover the text and say the verse, then check what you missed. A weekly look at older verses is a reasonable suggestion, not a fixed rule."
+        },
+        {
+          "q": "Is there an app to help memorize Bible verses?",
+          "a": "Yes. Bible Verse Alarm is an iPhone alarm that stops when you complete a verse. It is free to download and full use needs a subscription. Index cards or a notes app work too."
         }
       ]
     }
