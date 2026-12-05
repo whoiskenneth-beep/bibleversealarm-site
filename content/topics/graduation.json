@@ -1,0 +1,83 @@
+{
+  "id": "graduation",
+  "related": [
+    "youth",
+    "exam-verses",
+    "guidance",
+    "college-students",
+    "courage"
+  ],
+  "locales": {
+    "es": {
+      "slug": "graduacion",
+      "title": "Versículos de la biblia para graduación: 18 textos",
+      "description": "Versículos de la Biblia para una graduación (Reina-Valera 1909): para dar gracias, encomendar lo que viene, buscar sabiduría y servir, con reflexión.",
+      "h1": "Versículos bíblicos para graduación: gratitud, rumbo y servicio",
+      "intro": "Para una graduación, los textos que mejor funcionan son Filipenses 1:6, Proverbios 16:3 y Colosenses 3:23: hablan de una obra que Dios completa, de encomendarle los planes y de trabajar como para el Señor. Abajo hay 18 textos bíblicos en cuatro grupos, para una tarjeta, un discurso, una dedicatoria o una oración en familia. Todos en Reina-Valera 1909.",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "groups": [
+        {
+          "heading": "Dar gracias al cerrar una etapa",
+          "reflection": "Antes de pensar en lo que viene, vale la pena mirar atrás. El Salmo 126 es un canto de Israel al recordar lo que Dios hizo por el pueblo, y 1 Samuel 7:12 cuenta que Samuel levantó una piedra como señal de que hasta ahí los había ayudado Jehová. Pablo le escribió a la iglesia de Filipos que Dios, quien empezó la buena obra en ellos, la llevaría a su fin. Eclesiastés recuerda que cada cosa tiene su tiempo, también el de terminar.",
+          "refs": [
+            "Psalms 126:3",
+            "1 Samuel 7:12",
+            "Philippians 1:6",
+            "Ecclesiastes 3:1-8"
+          ]
+        },
+        {
+          "heading": "Encomendar a Dios lo que viene",
+          "reflection": "Terminar los estudios abre preguntas sobre trabajo, ciudad y futuro. Proverbios 16 y el Salmo 37 invitan a poner los planes en manos de Dios, y Proverbios 16:9 es honesto: uno planea, pero es Jehová quien dirige los pasos. Jeremías 29:11 fue una carta a desterrados en Babilonia, no una promesa de éxito personal; aun así muestra cómo piensa Dios acerca de su pueblo: pensamientos de paz. Es un buen texto para confiar, no para exigir un resultado.",
+          "refs": [
+            "Jeremiah 29:11",
+            "Proverbs 16:3",
+            "Proverbs 16:9",
+            "Psalms 37:5",
+            "Proverbs 3:5-6"
+          ]
+        },
+        {
+          "heading": "Seguir aprendiendo con sabiduría",
+          "reflection": "Un título muestra lo que aprendiste, pero no termina el aprendizaje. Proverbios fue escrito como enseñanza de un padre a su hijo, y repite que la sabiduría vale más que cualquier posesión y que viene de Dios. Pablo escribió a los colosenses, que corrían el riesgo de dejarse llevar por ideas nuevas, que siguieran caminando en Cristo, arraigados y creciendo en la fe con gratitud. Son buenos textos para quien sigue estudiando o empieza a trabajar.",
+          "refs": [
+            "Proverbs 2:6",
+            "Proverbs 4:7",
+            "Colossians 2:6-7"
+          ]
+        },
+        {
+          "heading": "Usar lo aprendido para servir",
+          "reflection": "Lo estudiado también es para otros. Pedro dice que cada uno administre el don recibido al servicio de los demás, y Pablo recuerda que somos hechura de Dios, creados para buenas obras que él preparó de antemano. Colosenses 3:23 aplica esto al trabajo diario: hacerlo de corazón, como para el Señor. Jesús, en el Sermón del Monte, habló de dejar que la luz se vea. Josué 1:9 y la bendición de Números 6 sirven como despedida para el graduado.",
+          "refs": [
+            "Matthew 5:14-16",
+            "1 Peter 4:10",
+            "Ephesians 2:10",
+            "Colossians 3:23",
+            "Joshua 1:9",
+            "Numbers 6:24-26"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué versículo de la Biblia sirve para una tarjeta de graduación?",
+          "a": "Filipenses 1:6 es de los más usados porque habla de una obra que Dios completa. Proverbios 16:3 sirve si quieres encomendar los planes, y Colosenses 3:23 si deseas animar a trabajar de corazón. Elige uno corto y escribe después unas palabras tuyas."
+        },
+        {
+          "q": "¿Jeremías 29:11 es un buen versículo para graduados?",
+          "a": "Se usa mucho, pero conviene saber que Jeremías se lo escribió a judíos desterrados en Babilonia. Puedes citarlo para mostrar que Dios piensa en paz hacia los suyos, sin tomarlo como garantía de un empleo o un resultado concreto."
+        },
+        {
+          "q": "¿Qué texto bíblico puedo leer en un discurso de graduación?",
+          "a": "Mateo 5:14-16 funciona bien porque habla de servir con lo que uno sabe, y Eclesiastés 3:1-8 si quieres hablar de cerrar una etapa. Lee solo el pasaje y dedica una o dos frases a explicar por qué lo elegiste."
+        },
+        {
+          "q": "¿Cómo puedo recordar un versículo de graduación cada día con Bible Verse Alarm?",
+          "a": "Bible Verse Alarm es una app para iPhone cuya alarma suena hasta que completas una misión bíblica, como armar un versículo palabra por palabra. Tú eliges los versículos de cada alarma y la Biblia incluida es la Reina-Valera 1909."
+        }
+      ]
+    }
+  }
+}

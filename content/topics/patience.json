@@ -1,0 +1,60 @@
+{
+  "id": "patience",
+  "related": ["perseverance", "trust-god", "anger", "hard-times", "tomorrow-worry"],
+  "locales": {
+    "en": {
+      "slug": "patience",
+      "title": "19 Bible Verses for Patience When You're Waiting",
+      "description": "19 Bible verses for patience: waiting on God, bearing with difficult people, keeping a slow temper, and resting in God's own patience with you.",
+      "h1": "Bible verses for patience",
+      "intro": "The Bible treats patience as waiting well: staying steady while God works, and staying gentle while people test you. It is not passive. These 19 verses are grouped by what is trying your patience: a long wait, an unseen answer, other people, or your own temper.",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "groups": [
+        {
+          "heading": "When you are waiting on God",
+          "reflection": "Several of these are David's. Psalm 40 looks back on a rescue after a long wait, and Psalm 37 tells him not to fret while the wicked seem to do well. Lamentations was written after Jerusalem fell, and even there it calls waiting good. Isaiah 40 speaks to exiles who felt forgotten. The promise is not that the wait is short, but that strength is renewed during it.",
+          "refs": ["Psalms 27:14", "Psalms 37:7", "Psalms 40:1", "Lamentations 3:25-26", "Isaiah 40:31"]
+        },
+        {
+          "heading": "When the answer is not visible yet",
+          "reflection": "Paul in Romans 8 says hope, by definition, points at something not yet seen, so waiting is part of it. James wrote to scattered believers under pressure and used a farmer: he plants, then cannot rush the rains. Hebrews 6 asks readers to follow those who inherited promises through faith and patience. Romans 12:12 packs it into one line: hope, patience in hardship, steady prayer.",
+          "refs": ["Romans 8:25", "James 5:7-8", "Hebrews 6:12", "Romans 12:12"]
+        },
+        {
+          "heading": "When people test your patience",
+          "reflection": "Paul asked the Ephesians to bear with one another, and he asked the Colossians to put on patience like clothing, choosing it each morning. In 1 Thessalonians he tells a young church to be patient with everyone, then lists who: the unruly, the fainthearted, the weak. Patience looks different for each. The famous line in 1 Corinthians 13 puts it first in the description of love.",
+          "refs": ["Ephesians 4:2", "Colossians 3:12", "1 Thessalonians 5:14", "1 Corinthians 13:4"]
+        },
+        {
+          "heading": "When your temper is short",
+          "reflection": "These are wisdom sayings, mostly from Proverbs, which Israel passed down to train young people in practical living. They link patience to understanding: slow down and you see more. A hot temper makes a quarrel bigger, while a slow one lets it cool. Ecclesiastes 7:8 adds that finishing well matters more than starting loudly, and that pride is what makes waiting hard.",
+          "refs": ["Proverbs 14:29", "Proverbs 15:18", "Ecclesiastes 7:8"]
+        },
+        {
+          "heading": "God's patience with you",
+          "reflection": "Peter wrote to Christians wondering why Jesus's return was taking so long. His answer is that God's delay is patience, giving people time to turn back. Paul says in 1 Timothy that he, once a violent opponent of the church, was shown mercy so Christ's patience would be on display. Psalm 86 gives the root: God is slow to anger. You can be patient with others because he has been patient with you.",
+          "refs": ["2 Peter 3:9", "1 Timothy 1:16", "Psalms 86:15"]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the best Bible verse for patience?",
+          "a": "Many people choose Psalm 27:14 for waiting on God, Romans 12:12 for hardship, and Ephesians 4:2 for patience with people. The best one is the verse that matches what is testing you today."
+        },
+        {
+          "q": "What does the Bible say about being patient?",
+          "a": "It describes patience as steady waiting on God (Psalm 37:7), gentle endurance with people (Ephesians 4:2) and a slow temper (Proverbs 14:29). It also says God is patient with us (2 Peter 3:9)."
+        },
+        {
+          "q": "Is patience a fruit of the Spirit?",
+          "a": "Yes. Galatians 5:22-23 lists patience among the fruit of the Spirit. The verse implies it grows over time through God's work in you, not just through willpower."
+        },
+        {
+          "q": "How can I pray for patience?",
+          "a": "Keep it simple and honest: name what is testing you, ask God for steadiness today, and give him the outcome. Psalm 27:14 and Romans 12:12 work well as short prayers to repeat."
+        }
+      ]
+    }
+  }
+}
