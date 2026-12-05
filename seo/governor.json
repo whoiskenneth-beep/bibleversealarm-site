@@ -7,9 +7,9 @@
       "new_pages_per_day": 1,
       "optimizations_per_day": 1,
       "status": "grow",
-      "published": 39,
+      "published": 41,
       "indexed": 31,
-      "indexation_rate": 0.79
+      "indexation_rate": 0.76
     },
     "es": {
       "new_pages_per_day": 1,
@@ -43,7 +43,7 @@
       "indexation_rate": 0.71
     }
   },
-  "indexation_updated": "2026-12-03",
+  "indexation_updated": "2026-12-05",
   "history": [
     {
       "date": "2026-10-22",
