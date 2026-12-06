@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 3,
  "suggestions": {
   "성경구절": {
    "seed": "성경구절",
@@ -1251,6 +1251,18 @@
    "seed": "오늘의 말씀",
    "markets": [
     "kr"
+   ]
+  },
+  "성탄절 성경구절": {
+   "seed": "성경구절",
+   "markets": [
+    "naver"
+   ]
+  },
+  "큐티엠": {
+   "seed": "큐티",
+   "markets": [
+    "naver"
    ]
   }
  }

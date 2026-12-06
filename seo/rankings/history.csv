@@ -554,9 +554,6 @@ date,locale,keyword,position,clicks,impressions,page,country
 2026-11-24,ko,말씀 묵상,4.0,0,1,https://bibleversealarm.com/ko/malsseum-mudsang-ttet,kor
 2026-11-24,ko,큐티 뜻,14.0,0,1,https://bibleversealarm.com/ko/qt-tteut,kor
 2026-11-24,ko,힘이 되는 짧은 성경구절,5.8,0,5,https://bibleversealarm.com/ko/seonggu/himi,kor
-2026-11-27,ko,청첩장 성경구절,5.0,1,1,https://bibleversealarm.com/ko/seonggu/cheopjeongjang,kor
-2026-11-28,zh-hant,受洗祝福金句,21.0,1,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,twn
-2026-12-03,en,bible alarm,11.0,1,1,https://bibleversealarm.com/,ind
 2026-11-25,es,bendiciones de dios en la biblia,63.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,usa
 2026-11-25,en,bible alarm app,12.7,0,3,https://bibleversealarm.com/morning-devotional-app,usa
 2026-11-25,en,bible reminder app,29.5,0,2,https://bibleversealarm.com/bible-memory-app,usa
@@ -628,6 +625,9 @@ date,locale,keyword,position,clicks,impressions,page,country
 2026-11-25,ko,성경암송,7.0,0,1,https://bibleversealarm.com/ko/seonggu/seonggyeong-amsong-gujeol,usa
 2026-11-25,ko,청첩장 성경구절,6.0,0,1,https://bibleversealarm.com/ko/seonggu/cheopjeongjang,kor
 2026-11-25,ko,힘이 되는 짧은 성경구절,8.3,0,3,https://bibleversealarm.com/ko/seonggu/himi,kor
+2026-11-27,ko,청첩장 성경구절,5.0,1,1,https://bibleversealarm.com/ko/seonggu/cheopjeongjang,kor
+2026-11-28,zh-hant,受洗祝福金句,21.0,1,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,twn
+2026-12-03,en,bible alarm,11.0,1,1,https://bibleversealarm.com/,ind
 2026-11-26,es,bendiciones de dios,75.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,pan
 2026-11-26,en,bible alarm app,9.0,0,2,https://bibleversealarm.com/morning-devotional-app,usa
 2026-11-26,en,bible reminder app,12.0,0,1,https://bibleversealarm.com/bible-memory-app,usa
@@ -996,6 +996,7 @@ date,locale,keyword,position,clicks,impressions,page,country
 2026-12-03,en,bible alarm clock,15.5,0,2,https://bibleversealarm.com/christian-alarm-clock,usa
 2026-12-03,en,bible reminder app,34.0,0,1,https://bibleversealarm.com/bible-memory-app,usa
 2026-12-03,en,bible verse alarm clock,6.0,0,1,https://bibleversealarm.com/,usa
+2026-12-03,en,christian iphone app,67.5,0,2,https://bibleversealarm.com/best-christian-apps-iphone,usa
 2026-12-03,es,cita biblica de cumpleaños,71.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,col
 2026-12-03,es,el ayuno biblia,90.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/ayuno,col
 2026-12-03,es,el ayuno en la biblia,65.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/ayuno,col
@@ -1030,14 +1031,62 @@ date,locale,keyword,position,clicks,impressions,page,country
 2026-12-03,zh-hant,聖經經文,24.0,0,2,https://bibleversealarm.com/zh-hant/jingwen,twn
 2026-12-03,zh-hant,聖經經文,79.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/key-verses,twn
 2026-12-03,ko,말씀 암송,41.7,0,3,https://bibleversealarm.com/ko/seonggu/seonggyeong-amsong-gujeol,kor
+2026-12-04,es,bendicion de dios,93.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,mex
 2026-12-04,es,bendiciones de dios,98.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,cri
+2026-12-04,es,bendiciones de dios,97.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,mex
+2026-12-04,en,bible alarm app,17.0,0,1,https://bibleversealarm.com/morning-devotional-app,usa
+2026-12-04,en,bible reminder app,29.0,0,1,https://bibleversealarm.com/bible-memory-app,usa
+2026-12-04,en,bible verse alarm clock,9.0,0,1,https://bibleversealarm.com/,usa
+2026-12-04,en,christian iphone app,67.0,0,1,https://bibleversealarm.com/best-christian-apps-iphone,usa
+2026-12-04,es,palabras de bendicion,55.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,mex
+2026-12-04,es,texto biblico para dormir,17.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/dormir,mex
 2026-12-04,es,texto biblico para un cumpleaños,64.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,mex
+2026-12-04,es,textos biblicos de bendicion,65.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,mex
+2026-12-04,es,textos biblicos para dormir,7.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/dormir,usa
+2026-12-04,es,verdiculo para dormir,11.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/dormir,esp
+2026-12-04,es,versiculo antes de dormir,32.0,0,2,https://bibleversealarm.com/es/versiculos-biblicos/dormir,col
+2026-12-04,es,versiculo de consuelo,98.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/consuelo,mex
+2026-12-04,es,versiculo para dormir,10.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/dormir,pri
+2026-12-04,es,versiculos biblicos de bendicion y prosperidad,46.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,mex
 2026-12-04,es,versiculos biblicos de cumpleaños,51.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,col
+2026-12-04,es,versiculos biblicos para cumpleaños,43.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,usa
+2026-12-04,es,versiculos de bendicion,82.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,col
 2026-12-04,es,versiculos de consuelo,88.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/consuelo,arg
-2026-12-04,es,versiculos de consuelo,66.5,0,2,https://bibleversealarm.com/es/versiculos-biblicos/consuelo,mex
+2026-12-04,es,versiculos de consuelo,74.0,0,3,https://bibleversealarm.com/es/versiculos-biblicos/consuelo,mex
+2026-12-04,es,versiculos de la biblia de cumpleaños,48.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,col
+2026-12-04,es,versiculos de la biblia para dormir,8.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/dormir,usa
+2026-12-04,es,versiculos para bendecir a los hijos,99.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/hijos,mex
+2026-12-04,es,versiculos para cumpleaños,45.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,cri
+2026-12-04,es,versiculos para dormir,23.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/dormir,chl
+2026-12-04,es,versiculos para dormir,11.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/dormir,nic
+2026-12-04,es,versiculos para los hijos,41.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/hijos,mex
+2026-12-04,es,versiculos sobre el ayuno,50.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/ayuno,mex
 2026-12-04,es,versículo pra dormir,6.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/dormir,usa
 2026-12-04,es,versículos de cumpleaños,46.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,arg
+2026-12-04,es,versículos de la biblia para dormir,14.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/dormir,col
 2026-12-04,es,versículos para bendecir,91.0,0,2,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,col
+2026-12-04,es,versículos para bendecir a una persona,76.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,col
+2026-12-04,es,versículos sobre los hijos,87.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/hijos,col
+2026-12-04,zh-hant,基督教 喪禮 慰問 語,66.5,0,2,https://bibleversealarm.com/zh-hant/jingwen/condolence,twn
+2026-12-04,zh-hant,聖經金句感恩,89.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/gratitude,hkg
 2026-12-04,zh-hans,聖經金句祝福,79.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,twn
 2026-12-04,zh-hant,聖經金句祝福,57.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,twn
+2026-12-04,zh-hant,聖經靈修,86.0,0,1,https://bibleversealarm.com/zh-hant/lingxiu-shi-shenme,hkg
 2026-12-04,zh-hant,詩篇金句,76.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/key-verses,hkg
+2026-12-05,en,christian alarm clock,26.0,0,1,https://bibleversealarm.com/christian-alarm-clock,ind
+2026-12-05,es,texto biblico para cumpleaños,49.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,chl
+2026-12-05,es,versiculo biblico para cumpleaños,49.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,mex
+2026-12-05,es,versiculos biblicos para cumpleaños,71.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,mex
+2026-12-05,es,versiculos biblicos para un hijo,39.3,0,3,https://bibleversealarm.com/es/versiculos-biblicos/hijos,mex
+2026-12-05,es,versiculos para bendecir,50.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,mex
+2026-12-05,es,versiculos para bendecir a los hijos,86.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/hijos,pan
+2026-12-05,es,versiculos para hijos,67.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/hijos,mex
+2026-12-05,es,versiculos sobre los hijos,87.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/hijos,mex
+2026-12-05,es,versos biblicos de cumpleaños,63.8,0,4,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,per
+2026-12-05,es,versículo para cumpleaños,45.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,nic
+2026-12-05,es,versículos para bendecir,50.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,mex
+2026-12-05,es,versículos para bendecir a los hijos,81.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/hijos,pan
+2026-12-05,es,versículos para bendecir a una persona,75.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,mex
+2026-12-05,es,versículos para hijos,64.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/hijos,mex
+2026-12-05,es,versículos sobre los hijos,84.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/hijos,mex
+2026-12-05,ko,환자 에게 힘이 되는 말씀,43.0,0,1,https://bibleversealarm.com/ko/seonggu/hwanja-wiro,kor

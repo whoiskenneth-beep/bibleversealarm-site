@@ -1,5 +1,5 @@
 {
- "cursor": 3,
+ "cursor": 6,
  "suggestions": {
   "versículos de la biblia para reflexionar": {
    "seed": "versículos de la biblia para",
@@ -7294,7 +7294,8 @@
   "versículo del día y reflexión": {
    "seed": "versículo del día",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículo del día youversion": {
@@ -14552,7 +14553,8 @@
   "oración de la mañana jueves 12 de noviembre": {
    "seed": "oración de la mañana",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "oración de la mañana jueves 5 de noviembre": {
@@ -14983,6 +14985,66 @@
   },
   "textos bíblicos para visitar": {
    "seed": "textos bíblicos para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículo del día de hoy domingo": {
+   "seed": "versículo del día",
+   "markets": [
+    "mx"
+   ]
+  },
+  "oración de la mañana de hoy 5 de diciembre del 2026": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "co"
+   ]
+  },
+  "oración de la mañana de hoy 5 de diciembre": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "co"
+   ]
+  },
+  "oración de la mañana de hoy sábado 5 de diciembre de 2026": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "co"
+   ]
+  },
+  "oración de la mañana al santísimo sacramento del altar": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx"
+   ]
+  },
+  "oración de la mañana del domingo": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx"
+   ]
+  },
+  "oración de la mañana del jueves": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx"
+   ]
+  },
+  "oracion de la mañana judia": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx"
+   ]
+  },
+  "oración de la mañana jueves 26 de noviembre": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx"
+   ]
+  },
+  "oración de la mañana sábado 19 de septiembre": {
+   "seed": "oración de la mañana",
    "markets": [
     "co"
    ]

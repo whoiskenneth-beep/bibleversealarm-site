@@ -1,5 +1,5 @@
 {
- "cursor": 3,
+ "cursor": 6,
  "suggestions": {
   "bible verses about love": {
    "seed": "bible verses about",
@@ -14247,6 +14247,54 @@
   },
   "bible verses for worship": {
    "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "morning devotional daily bread": {
+   "seed": "morning devotional",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day december 4 2026": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day december 5 2026": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day 12 5 26": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day dec 5 2026": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day august 27 2026": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day dec 5": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day in french": {
+   "seed": "verse of the day",
    "markets": [
     "us"
    ]
