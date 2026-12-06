@@ -1,0 +1,90 @@
+{
+  "id": "work",
+  "related": [
+    "morning",
+    "strength",
+    "perseverance",
+    "guidance",
+    "job-interview"
+  ],
+  "locales": {
+    "es": {
+      "slug": "trabajo",
+      "title": "Versículos de la Biblia para el trabajo: 19 textos",
+      "description": "19 versículos de la Biblia para el trabajo: hacer tus tareas con ánimo, buscar empleo, tratar a jefes y compañeros, y descansar. Reina-Valera 1909.",
+      "h1": "Versículos de la Biblia para el trabajo",
+      "intro": "Los mejores versículos de la Biblia para el trabajo te recuerdan que tu esfuerzo diario también es algo que haces delante de Dios, sea en una oficina, un taller, la casa o el campo. Aquí los encontrarás agrupados según lo que enfrentas: ganas de hacer bien tus tareas, la búsqueda de empleo, un jefe difícil o el cansancio. Todas las citas son de la Reina-Valera 1909.",
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "groups": [
+        {
+          "heading": "Hacer tus tareas de corazón",
+          "reflection": "Pablo escribió Colosenses 3:23-24 a creyentes de una ciudad donde muchos eran esclavos, así que sus palabras llegaban a quienes no elegían su oficio. Les dice que su labor cotidiana tiene un destinatario más alto que el patrón. Eclesiastés 9:10 pide hacer con fuerzas lo que tengas a la mano, y el Salmo 90:17 es una oración de Moisés para que Dios afirme la obra de nuestras manos.",
+          "refs": [
+            "Colossians 3:23-24",
+            "Ecclesiastes 9:10",
+            "Psalms 90:17",
+            "Proverbs 16:3"
+          ]
+        },
+        {
+          "heading": "Esfuerzo, constancia y buen criterio",
+          "reflection": "El libro de Proverbios reúne enseñanza práctica de sabios para la vida común. Habla bien de quien es constante, planea con calma y no se limita a hablar de lo que va a hacer. Proverbios 14:23 contrasta la labor que da fruto con las palabras que no pasan de promesas, y Proverbios 22:29 reconoce a quien se aplica con destreza. No son fórmulas para hacerse rico, sino observaciones sobre cómo suele funcionar el esfuerzo bien llevado.",
+          "refs": [
+            "Proverbs 14:23",
+            "Proverbs 22:29",
+            "Proverbs 10:4",
+            "Proverbs 21:5"
+          ]
+        },
+        {
+          "heading": "Si estás sin empleo o necesitas provisión",
+          "reflection": "Jesús dijo Mateo 6:33 en el Sermón del Monte a gente que se angustiaba por comida y ropa; no les pidió que dejaran de trabajar, sino que ordenaran sus prioridades. Pablo escribió Filipenses 4:19 a una iglesia que lo había ayudado con generosidad estando preso. Estos textos no garantizan una oferta de empleo, pero sí te recuerdan que Dios cuida de ti mientras buscas y que puedes entregarle tu camino en oración.",
+          "refs": [
+            "Matthew 6:33",
+            "Philippians 4:19",
+            "Psalms 37:5",
+            "Deuteronomy 8:18"
+          ]
+        },
+        {
+          "heading": "Un jefe, un cliente o un compañero difícil",
+          "reflection": "Efesios 6:7-8 se dirigió a siervos y Colosenses 4:1 a amos, de modo que ambos lados reciben una exigencia: servir con buena voluntad y tratar con justicia, porque todos tenemos un Señor. Romanos 12:18 reconoce con realismo que la paz no siempre depende solo de ti, y por eso dice \"cuanto está en vosotros\". Proverbios 15:1 da un recurso concreto para un día tenso: responder con suavidad.",
+          "refs": [
+            "Ephesians 6:7-8",
+            "Colossians 4:1",
+            "Romans 12:18",
+            "Proverbs 15:1"
+          ]
+        },
+        {
+          "heading": "Cuando el cansancio y la presión te alcanzan",
+          "reflection": "El cuarto mandamiento incluye el reposo: Dios dio al pueblo seis días para sus tareas y uno para detenerse, también para quienes dependían de ellos. El Salmo 127 lo compara con construir una casa: sin Dios, el desvelo no basta, y Él da el sueño a los suyos. En Marcos 6:31, Jesús invita a los discípulos agotados a apartarse y descansar un poco.",
+          "refs": [
+            "Exodus 20:9-10",
+            "Psalms 127:1-2",
+            "Mark 6:31"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué versículo de la Biblia sirve para empezar el día de trabajo?",
+          "a": "Colosenses 3:23 y Proverbios 16:3 son buenos para la mañana: el primero habla de hacer tus tareas de ánimo, como para el Señor, y el segundo de encomendarle tus obras antes de empezar."
+        },
+        {
+          "q": "¿Qué versículos puedo leer si estoy buscando empleo?",
+          "a": "Mateo 6:33, Filipenses 4:19 y Salmos 37:5 son comunes en esa etapa. No prometen una oferta concreta, pero invitan a confiar en Dios y a seguir buscando con constancia."
+        },
+        {
+          "q": "¿Qué dice la Biblia sobre un jefe injusto?",
+          "a": "No justifica el abuso, pero llama a servir con buena voluntad (Efesios 6:7-8), vivir en paz hasta donde dependa de ti (Romanos 12:18) y recuerda que los jefes también rinden cuentas a Dios (Colosenses 4:1)."
+        },
+        {
+          "q": "¿Dice la Biblia que debo descansar del trabajo?",
+          "a": "Sí. Éxodo 20:9-10 pone seis días de labor y uno de reposo, y en Marcos 6:31 Jesús invita a sus discípulos a descansar un poco. El reposo forma parte de la obediencia."
+        }
+      ]
+    }
+  }
+}
