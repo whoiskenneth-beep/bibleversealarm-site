@@ -1,9 +1,12 @@
 {
   "id": "faith",
   "related": [
+    "hope",
     "strength",
-    "fear",
     "encouragement",
+    "perseverance",
+    "hard-times",
+    "fear",
     "anxiety",
     "peace",
     "trust-god",
@@ -16,10 +19,80 @@
     "fasting",
     "baptism",
     "memorize-verses",
-    "tithe-verses",
-    "hope"
+    "tithe-verses"
   ],
   "locales": {
+    "en": {
+      "slug": "faith",
+      "title": "Bible Verses About Faith: 18 Scriptures for Doubt and Trust",
+      "description": "Eighteen Bible verses about faith in BSB, from what faith is to small faith, trials and daily trust. Each group has a short note on who wrote it and why.",
+      "h1": "Bible verses about faith",
+      "intro": "In the Bible, faith means trusting God and what he has said, even before you can see the result. It is not a feeling you have to produce. These eighteen verses are in four groups: what faith is, what to do when yours is small, how it holds up under pressure, and how it shows up day to day. Read one group at a time and notice who each passage was first written to.",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "groups": [
+        {
+          "heading": "What does faith mean in the Bible?",
+          "reflection": "Hebrews was written to believers under pressure, and it opens its great chapter on faith with a definition: trusting what God says before you see it. Genesis 15 shows the pattern early. Abram, still childless, believed the promise, and God counted that trust as righteousness. Paul later tells the Romans that faith comes from hearing, and tells the Corinthians that believers walk by faith, not by sight. Faith starts by listening to God, then taking the next step.",
+          "refs": [
+            "Hebrews 11:1",
+            "Hebrews 11:6",
+            "Genesis 15:6",
+            "Romans 10:17",
+            "2 Corinthians 5:7"
+          ]
+        },
+        {
+          "heading": "What if my faith is small or full of doubt?",
+          "reflection": "Jesus speaks about mustard-seed faith right after his disciples failed to help a boy. The point is not how much faith you have but who you trust. In Mark 9 the boy's father says he believes and asks for help with his unbelief, and Jesus does not scold him. In Luke 17 the apostles simply ask, Increase our faith. Romans 4 describes Abraham as someone who did not waver at God's promise. Honest, small faith is still a place to start.",
+          "refs": [
+            "Matthew 17:20",
+            "Mark 9:23-24",
+            "Luke 17:5-6",
+            "Romans 4:20-21"
+          ]
+        },
+        {
+          "heading": "How does faith hold up in hard times?",
+          "reflection": "James writes to scattered Jewish believers and Peter to Christians living as outsiders. Both say trials test faith the way fire tests gold. Habakkuk is older and more raw. The prophet asks God why evil seems to win, and God's answer in 2:4 is that the righteous live by faith. Hebrews 12:2 gives the focus for the long run: keep your eyes on Jesus, who starts and finishes our faith. You are not asked to carry it alone.",
+          "refs": [
+            "James 1:2-3",
+            "1 Peter 1:6-7",
+            "Habakkuk 2:4",
+            "Hebrews 12:2"
+          ]
+        },
+        {
+          "heading": "How do I live out my faith every day?",
+          "reflection": "Paul tells the Ephesians that salvation is a gift received by faith, not something earned. Then James adds that faith with no action is dead, so the two work together: grace first, then fruit. In Galatians 2:20 Paul describes ordinary life as living by faith in the Son of God who loved him. John says faith is the victory over the world. At the end of his life, writing to Timothy, Paul looks back and says he kept the faith.",
+          "refs": [
+            "Ephesians 2:8-9",
+            "James 2:17",
+            "Galatians 2:20",
+            "1 John 5:4",
+            "2 Timothy 4:7"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the best Bible verse about faith?",
+          "a": "Hebrews 11:1 is the most direct definition of faith. Romans 10:17 explains where it comes from, and Mark 9:24 is a good prayer when you doubt. The best one is the one that fits your situation today."
+        },
+        {
+          "q": "How do I build stronger faith?",
+          "a": "Romans 10:17 says faith comes from hearing the word of Christ. Read a short passage each day, pray about it, and write down how God has helped you before. Faith tends to grow with practice, not pressure."
+        },
+        {
+          "q": "Is it wrong to doubt?",
+          "a": "No. In Mark 9:24 a father says, I believe; help my unbelief, and Jesus helps his son. Bring your doubts to God honestly and keep asking. Doubt is not the opposite of faith so much as a place to start."
+        },
+        {
+          "q": "What does faith the size of a mustard seed mean?",
+          "a": "In Matthew 17:20, Jesus says even tiny faith matters because power comes from God, not from the amount of faith you can muster. The mustard seed is a picture of something very small that is still real."
+        }
+      ]
+    },
     "zh-hant": {
       "slug": "faith",
       "title": "聖經金句 信心：16節經文與默想",

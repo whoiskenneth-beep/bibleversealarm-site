@@ -1,6 +1,13 @@
 {
   "id": "sadness",
-  "related": ["comfort", "hope", "loneliness", "healing", "anxiety"],
+  "related": [
+    "comfort",
+    "hope",
+    "loneliness",
+    "healing",
+    "anxiety",
+    "grief"
+  ],
   "locales": {
     "es": {
       "slug": "tristeza",
@@ -14,22 +21,42 @@
         {
           "heading": "Oraciones de quien no puede dejar de llorar",
           "reflection": "Puedes llegar ante Dios con los ojos hinchados. El Salmo 6 es de David, y habla de noches enteras regando su cama con lágrimas. El Salmo 42 lo escribieron los hijos de Coré, y sus lágrimas eran su pan de día y de noche. En el Salmo 13 David pregunta \"¿hasta cuándo?\" sin adornos. El Salmo 31 describe un cuerpo desgastado por el pesar. Ninguno de ellos se calla: lo dicen todo, y todo quedó en la Biblia.",
-          "refs": ["Psalms 6:6-7", "Psalms 42:3", "Psalms 13:1-2", "Psalms 31:9-10"]
+          "refs": [
+            "Psalms 6:6-7",
+            "Psalms 42:3",
+            "Psalms 13:1-2",
+            "Psalms 31:9-10"
+          ]
         },
         {
           "heading": "Jesús también conoció el dolor",
           "reflection": "Tu Salvador no es ajeno a lo que sientes. En Juan 11, frente a la tumba de su amigo Lázaro, Jesús se conmovió y lloró, aunque estaba por resucitarlo. En Getsemaní, la noche antes de su arresto, les confesó a sus discípulos que su alma estaba muy triste. Isaías lo anunció como varón de dolores, y Hebreos dice que tenemos un Pontífice que se compadece de nuestras flaquezas.",
-          "refs": ["John 11:33-35", "Matthew 26:38", "Isaiah 53:3", "Hebrews 4:15"]
+          "refs": [
+            "John 11:33-35",
+            "Matthew 26:38",
+            "Isaiah 53:3",
+            "Hebrews 4:15"
+          ]
         },
         {
           "heading": "Cómo hablarle al alma y dónde apoyarte",
           "reflection": "Los salmistas no solo se quejan; también se hablan a sí mismos. En el Salmo 42:5 el autor le pregunta a su alma por qué se abate y se responde: espera a Dios. David, en el Salmo 143, pide oír la misericordia de Dios por la mañana, y en el Salmo 55 manda echar la carga sobre Jehová. El Salmo 94 recuerda que, entre tantos pensamientos, las consolaciones de Dios alegraban su alma. Empieza con una oración de una línea.",
-          "refs": ["Psalms 42:5", "Psalms 143:7-8", "Psalms 55:22", "Psalms 94:18-19"]
+          "refs": [
+            "Psalms 42:5",
+            "Psalms 143:7-8",
+            "Psalms 55:22",
+            "Psalms 94:18-19"
+          ]
         },
         {
           "heading": "El llanto no es para siempre",
           "reflection": "Estas promesas no niegan el dolor; le ponen fecha de vencimiento. David, en el Salmo 30, dice que el lloro dura una tarde y la alegría llega en la mañana. Jesús, la noche antes de su arresto, usó la imagen de una mujer que da a luz: sufre, pero luego se alegra. Jeremías habló a desterrados de Israel, y Dios prometió volver su lloro en gozo. Isaías añade ceniza cambiada por gloria, luto por alegría.",
-          "refs": ["Psalms 30:5", "John 16:20-22", "Jeremiah 31:13", "Isaiah 61:3"]
+          "refs": [
+            "Psalms 30:5",
+            "John 16:20-22",
+            "Jeremiah 31:13",
+            "Isaiah 61:3"
+          ]
         }
       ],
       "faq": [
