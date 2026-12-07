@@ -47,3 +47,13 @@ keyword,intent,cluster,target_page,priority,status,serp
 성경말씀 배경화면,informational,verse-wallpaper,,low,planned,
 청첩장 성경구절,informational,wedding-verses,/ko/seonggu/cheopjeongjang,low,published,thin
 두려울 때 성경구절,informational,fear,/ko/seonggu/duryeoum,high,published,mid
+힘들 때 성경구절,informational,hard-times,/ko/himdeul-ttae,high,published,mid
+성경 암송 100구절,informational,memorize-100-verses,,medium,planned,
+성경 암송 60구절,informational,memorize-60-verses,,medium,planned,
+힘이 되는 성경구절 시편,informational,strength-psalms,,medium,planned,
+세겹줄 성경말씀,informational,threefold-cord,,low,planned,
+성경 암송 구절 pdf,informational,memorize-pdf,,low,planned,
+성경 암송 노트,informational,memorize-notebook,,low,planned,
+성경말씀 ppt,informational,verse-ppt,,low,planned,
+성경구절 이미지,informational,verse-image,,low,planned,
+성경구절 명언,informational,verse-quotes,,low,planned,
