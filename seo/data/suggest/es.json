@@ -1,5 +1,5 @@
 {
- "cursor": 6,
+ "cursor": 9,
  "suggestions": {
   "versículos de la biblia para reflexionar": {
    "seed": "versículos de la biblia para",
@@ -15046,6 +15046,13 @@
   "oración de la mañana sábado 19 de septiembre": {
    "seed": "oración de la mañana",
    "markets": [
+    "co"
+   ]
+  },
+  "versiculos de guia y fortaleza": {
+   "seed": "versículos de fortaleza",
+   "markets": [
+    "mx",
     "co"
    ]
   }
