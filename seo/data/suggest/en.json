@@ -1,5 +1,5 @@
 {
- "cursor": 9,
+ "cursor": 0,
  "suggestions": {
   "bible verses about love": {
    "seed": "bible verses about",
@@ -14295,6 +14295,12 @@
   },
   "verse of the day in french": {
    "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses about strength in hard times for woman": {
+   "seed": "bible verses about strength",
    "markets": [
     "us"
    ]
