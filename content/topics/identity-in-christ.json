@@ -1,0 +1,55 @@
+{
+  "id": "identity-in-christ",
+  "related": ["faith", "strength", "hope", "encouragement", "heart-not-appearance"],
+  "locales": {
+    "en": {
+      "slug": "identity-in-christ",
+      "title": "16 Bible Verses About Identity in Christ",
+      "description": "Sixteen Bible passages on who you are in Christ: chosen, God's child, made new and belonging. Each group explains who wrote it and why.",
+      "h1": "Bible verses about identity in Christ",
+      "intro": "Your identity in Christ means who God says you are because you belong to Jesus: chosen, loved, forgiven and made new. These verses come mostly from Paul's letters and John's writing, and they were written to ordinary believers who needed to hear it. They are grouped by the question they answer. Am I wanted? Am I God's child? Is my past still on me? Where do I belong?",
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "groups": [
+        {
+          "heading": "Chosen and loved",
+          "reflection": "Paul opens Ephesians with praise, and the first thing he names is that God chose believers in Christ before the world began. Jesus told His disciples the same in John 15:16: they did not pick Him first. Peter and Paul then give the result. You are called to live out what is already true of you, not to earn a place.",
+          "refs": ["Ephesians 1:4-5", "John 15:16", "1 Peter 2:9", "Colossians 3:12"]
+        },
+        {
+          "heading": "A child of God",
+          "reflection": "John writes that those who receive Jesus are given the right to become God's children, and in his letter he marvels at it. Paul says the Spirit does not leave us afraid, like slaves, but lets us call God Father. Galatians 3 adds that this is offered to everyone who trusts Christ, whatever their background.",
+          "refs": ["John 1:12", "Romans 8:15-16", "1 John 3:1", "Galatians 3:26-28"]
+        },
+        {
+          "heading": "Made new, no longer condemned",
+          "reflection": "Paul wrote to believers in Corinth and Rome who carried real failures. He says anyone in Christ is a new creation, and that for those in Christ there is no condemnation. In Colossians 3 he adds that your life is now held with Christ in God. Your past is real, but it no longer gets the last word.",
+          "refs": ["2 Corinthians 5:17", "Romans 8:1", "Colossians 3:1-3"]
+        },
+        {
+          "heading": "Made on purpose, and you belong",
+          "reflection": "David praises God in Psalm 139 for how carefully he was made. Paul tells the Ephesians they are God's workmanship, with good works prepared for them, and that they are no longer outsiders but members of His household. To the Philippians he says their citizenship is in heaven. Belonging and purpose both come from God, not from your résumé.",
+          "refs": ["Psalms 139:14", "Ephesians 2:10", "Ephesians 2:19", "Philippians 3:20", "1 Corinthians 6:19-20"]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What does identity in Christ mean?",
+          "a": "It means your core identity is set by your relationship to Jesus, not by your job, past, looks or feelings. The Bible describes believers as chosen, forgiven, God's children and a new creation (Ephesians 1:4-5, 2 Corinthians 5:17)."
+        },
+        {
+          "q": "What is the main Bible verse about identity in Christ?",
+          "a": "2 Corinthians 5:17 is the one most often quoted: anyone in Christ is a new creation. John 1:12 and Romans 8:1 are also central, on being God's child and free from condemnation."
+        },
+        {
+          "q": "How do I find my identity in Christ?",
+          "a": "Start by reading what Scripture says about you, slowly and often. Pick one verse, such as 1 John 3:1, and return to it when other voices say otherwise. Identity grows as you keep hearing it."
+        },
+        {
+          "q": "How can I keep these verses in front of me each day?",
+          "a": "Choose two or three and read them each morning. Bible Verse Alarm, an iPhone app, lets you pick the verses for your alarm and asks you to rebuild one before it stops, so you start the day with it."
+        }
+      ]
+    }
+  }
+}
