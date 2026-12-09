@@ -1,6 +1,13 @@
 {
   "id": "joy",
-  "related": ["gratitude", "hope", "peace", "morning", "encouragement"],
+  "related": [
+    "gratitude",
+    "hope",
+    "peace",
+    "morning",
+    "encouragement",
+    "in-everything-give-thanks"
+  ],
   "locales": {
     "en": {
       "slug": "joy",
@@ -14,22 +21,44 @@
         {
           "heading": "Where does joy come from?",
           "reflection": "Joy in Scripture starts with God himself. In Psalm 16, David says fullness of joy is found in God's presence. In Psalm 4, he says God put more joy in his heart than a rich harvest could. Nehemiah 8 is set when the people wept as they heard the law read aloud after returning from exile. Nehemiah told them to stop grieving and celebrate, because the joy of the Lord was their strength. Isaiah 12 is a song of praise for God's salvation.",
-          "refs": ["Psalms 16:11", "Psalms 4:7", "Nehemiah 8:10", "Isaiah 12:3"]
+          "refs": [
+            "Psalms 16:11",
+            "Psalms 4:7",
+            "Nehemiah 8:10",
+            "Isaiah 12:3"
+          ]
         },
         {
           "heading": "What did Jesus say about joy?",
           "reflection": "Jesus spoke about joy on the night before his crucifixion. In John 15 he says he has taught his disciples so that his joy may be in them. In John 16 he promises that their sorrow will turn to joy no one can take away. In John 17 he prays for them to have his joy complete. Peter later wrote to believers who had not seen Jesus, and he said they rejoiced anyway. Luke 2 is the angel's announcement of great joy to the shepherds.",
-          "refs": ["John 15:11", "John 16:22", "John 17:13", "1 Peter 1:8", "Luke 2:10"]
+          "refs": [
+            "John 15:11",
+            "John 16:22",
+            "John 17:13",
+            "1 Peter 1:8",
+            "Luke 2:10"
+          ]
         },
         {
           "heading": "Can you have joy in hard times?",
           "reflection": "Yes. These verses were written by people in real trouble. Habakkuk wrote as disaster was coming to Judah, with crops and herds about to fail, yet he chose to rejoice in God. James wrote to scattered believers under pressure and said testing can grow endurance. Psalm 30 remembers a rescue: mourning turned into dancing. Hebrews 12:2 says Jesus himself endured the cross for the joy set before him, so joy and suffering are not enemies.",
-          "refs": ["Habakkuk 3:17-18", "James 1:2-4", "Psalms 30:11-12", "Hebrews 12:2"]
+          "refs": [
+            "Habakkuk 3:17-18",
+            "James 1:2-4",
+            "Psalms 30:11-12",
+            "Hebrews 12:2"
+          ]
         },
         {
           "heading": "How do you choose joy each day?",
           "reflection": "Some of these are commands, which means joy can be practiced, not only felt. Paul wrote Philippians 4:4 while in prison, so \"rejoice always\" was not written from comfort. Psalm 118:24 invites you to meet a plain day as a gift. Galatians 5 lists joy as fruit the Spirit grows in a believer, not something you manufacture. Proverbs 17:22 notes that a cheerful heart helps the body and mind. Psalm 100 starts with singing.",
-          "refs": ["Philippians 4:4", "Psalms 118:24", "Galatians 5:22-23", "Proverbs 17:22", "Psalms 100:1-2"]
+          "refs": [
+            "Philippians 4:4",
+            "Psalms 118:24",
+            "Galatians 5:22-23",
+            "Proverbs 17:22",
+            "Psalms 100:1-2"
+          ]
         }
       ],
       "faq": [
