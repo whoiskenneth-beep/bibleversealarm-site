@@ -82,6 +82,75 @@
           "a": "Yes. Proverbs 24:16 says the righteous fall seven times and rise again, and Micah 7:8 says, though I have fallen, I will arise. Lamentations 3:22-23 reminds you mercy is new each morning."
         }
       ]
+    },
+    "es": {
+      "slug": "seguir-adelante",
+      "title": "Versículos de la Biblia para seguir adelante (16 textos)",
+      "description": "Versículos de la Biblia para seguir adelante cuando estás cansado: 16 textos de la RV1909 sobre la meta, las caídas y la constancia, con una reflexión.",
+      "h1": "Versículos de la Biblia para seguir adelante",
+      "intro": "Seguir adelante no depende solo de tus fuerzas: la Biblia te llama a avanzar con Dios sosteniéndote. Muchos de estos textos se escribieron en cárceles, en persecución o en el cansancio de una vida larga. Los hemos agrupado según lo que te frena: una meta lejana, una caída, una espera larga o las ganas de volver atrás.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "groups": [
+        {
+          "heading": "Cuando la meta se ve lejos",
+          "reflection": "Pablo escribió a los filipenses desde una cárcel romana y les confiesa que todavía no lo ha alcanzado todo; lo suyo es seguir prosiguiendo. A los corintios les habla de los corredores del estadio, una imagen que ellos conocían bien por los juegos de su región. Y la carta a los Hebreos invita a mirar a Jesús para no desmayar. Casi al final de su vida, Pablo pudo decir que había acabado la carrera.",
+          "refs": [
+            "Hebrews 12:2-3",
+            "Philippians 3:13-14",
+            "1 Corinthians 9:24-25",
+            "2 Timothy 4:7-8"
+          ]
+        },
+        {
+          "heading": "Cuando te caíste y no quieres levantarte",
+          "reflection": "Estos textos dan por hecho que vas a caer. Proverbios 24:16 presenta la caída como algo que le pasa incluso al justo; lo que lo distingue es que vuelve a levantarse. El Salmo 37 es de David, quien conoció el fracaso de cerca, y dice que Jehová sostiene la mano del que cae. Miqueas habla en medio de la oscuridad de su pueblo y aun así afirma que se levantará. El Salmo 145 añade que Dios levanta a los oprimidos.",
+          "refs": [
+            "Proverbs 24:16",
+            "Psalms 37:23-24",
+            "Micah 7:8",
+            "Psalms 145:14"
+          ]
+        },
+        {
+          "heading": "Constancia para la espera larga",
+          "reflection": "Santiago escribió a cristianos judíos dispersos por la persecución, y no les dice que la prueba sea agradable: les dice que quien la soporta recibirá la corona de vida. Hebreos 10 se dirigió a creyentes que ya habían perdido bienes por su fe y les pide no soltar su confianza. Romanos 12:12 resume la actitud para esperar: esperanza, aguante y oración. Pablo pide en Colosenses que Dios los fortalezca para tener largura de ánimo.",
+          "refs": [
+            "James 1:12",
+            "Romans 12:12",
+            "Hebrews 10:35-36",
+            "Colossians 1:11"
+          ]
+        },
+        {
+          "heading": "Cuando quieres rendirte o mirar atrás",
+          "reflection": "Jesús contó la parábola de Lucas 18 para enseñar a sus discípulos que debían orar siempre y no desmayar. En Lucas 9:62 habla del que pone la mano en el arado y mira atrás: es una invitación a la firmeza, no una condena al cansado. Apocalipsis 2:10 es una carta a la iglesia de Esmirna, que sufría presión, y le pide ser fiel. Filipenses 1:6 recuerda que Dios termina lo que empezó.",
+          "refs": [
+            "Luke 18:1",
+            "Luke 9:62",
+            "Revelation 2:10",
+            "Philippians 1:6"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué versículo de la Biblia sirve para seguir adelante?",
+          "a": "Filipenses 3:13-14 es de los más directos: olvidar lo que queda atrás y proseguir a la meta. Si estás agotado, Hebreos 12:2-3 te invita a poner los ojos en Jesús para no desmayar."
+        },
+        {
+          "q": "¿Qué dice la Biblia cuando sientes que no puedes más?",
+          "a": "La Biblia no condena el cansancio. Dice que Jehová sostiene a los que caen (Salmo 145:14) y que la paciencia es necesaria para recibir la promesa (Hebreos 10:36). Descansar y perseverar van de la mano."
+        },
+        {
+          "q": "¿Qué versículo me ayuda a levantarme después de un fracaso?",
+          "a": "Proverbios 24:16 dice que el justo cae siete veces y se levanta, y Miqueas 7:8 afirma que, aunque caíste, te levantarás. El Salmo 37:24 añade que Jehová sostiene tu mano."
+        },
+        {
+          "q": "¿Cómo sigo adelante si nada cambia?",
+          "a": "Pablo propone en Filipenses 3:13-14 dar el siguiente paso y mirar hacia adelante. Romanos 12:12 suma esperanza, aguante y oración. Elige un versículo y vuelve a él cada día, sin depender de cómo te sientas."
+        }
+      ]
     }
   }
 }

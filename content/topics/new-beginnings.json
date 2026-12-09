@@ -1,0 +1,81 @@
+{
+  "id": "new-beginnings",
+  "related": [
+    "hope",
+    "faith",
+    "identity-in-christ",
+    "forgiveness",
+    "courage"
+  ],
+  "locales": {
+    "en": {
+      "slug": "new-beginnings",
+      "title": "Bible Verses for New Beginnings: 16 Fresh-Start Scriptures",
+      "description": "Sixteen Bible verses for new beginnings: God doing something new, leaving the past, taking the first step, and starting each day. With short notes.",
+      "h1": "Bible verses for new beginnings",
+      "intro": "The Bible says a fresh start is possible, and it says where it comes from: God, not your own willpower. These sixteen passages cover a new year, a move, a job change, a recovery or a new faith. Many were first spoken to people who had lost almost everything. Pick the group that matches the step you are facing.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "groups": [
+        {
+          "heading": "God is doing something new",
+          "reflection": "Isaiah 43 and 42 were spoken to Israel, a people heading toward exile and then restoration. God tells them not to cling to the former things, because he is about to act. Lamentations was written after Jerusalem fell, yet it says his mercies are new every morning. Revelation 21 looks furthest ahead: the One on the throne says he is making all things new.",
+          "refs": [
+            "Isaiah 43:18-19",
+            "Isaiah 42:9",
+            "Lamentations 3:22-23",
+            "Revelation 21:5"
+          ]
+        },
+        {
+          "heading": "Leaving the past behind",
+          "reflection": "Paul wrote Philippians 3 from a Roman prison, and he had a past to forget: he once persecuted the church. He says he keeps pressing forward anyway. Ezekiel promised a new heart to exiles whose hearts had grown hard. Ephesians 4 tells believers to put off the old way of life and put on the new. Psalm 40 is David looking back on being lifted out of a pit.",
+          "refs": [
+            "Philippians 3:13-14",
+            "Ezekiel 36:26",
+            "Ephesians 4:22-24",
+            "Psalms 40:2-3"
+          ]
+        },
+        {
+          "heading": "Taking the first step",
+          "reflection": "Every new start asks you to move before you can see the whole road. God told Abram to leave his home for a land he had not yet been shown. God spoke Joshua 1:9 to Joshua as he took over leadership after Moses. Proverbs 3 invites trust over your own understanding. Jeremiah 29:11 was written in a letter to exiles in Babylon, promising a future after seventy years, so read it as a long-view promise.",
+          "refs": [
+            "Genesis 12:1-2",
+            "Joshua 1:9",
+            "Proverbs 3:5-6",
+            "Jeremiah 29:11"
+          ]
+        },
+        {
+          "heading": "Starting each day with God",
+          "reflection": "A new beginning is rarely one big moment. It is mostly mornings. Psalm 143 is a prayer from David that asks to hear God's loving devotion at daybreak and to be taught the way to walk. Psalm 37 says to commit your way to the Lord. Isaiah 40 was written to tired exiles, promising renewed strength to those who wait on him. Deuteronomy 31 reminds Israel that God goes ahead of them.",
+          "refs": [
+            "Psalms 143:8",
+            "Psalms 37:5",
+            "Isaiah 40:31",
+            "Deuteronomy 31:8"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What Bible verse is best for a new beginning?",
+          "a": "Isaiah 43:18-19 and Lamentations 3:22-23 are the most common picks. The first says God is about to do something new. The second says his mercies are new every morning. Both were written to people in hard places."
+        },
+        {
+          "q": "What does the Bible say about starting over?",
+          "a": "It says God gives people a fresh start through forgiveness and a changed heart (Ezekiel 36:26, Ephesians 4:22-24). Paul, who had a painful past, chose to forget what was behind and press on (Philippians 3:13-14)."
+        },
+        {
+          "q": "What is a good verse for the new year?",
+          "a": "Lamentations 3:22-23 fits well, since it speaks of mercy renewed each morning. Isaiah 43:19 and Psalm 143:8 also work as a prayer for a year you cannot yet see."
+        },
+        {
+          "q": "Is Jeremiah 29:11 about new beginnings?",
+          "a": "Partly. It was written to Jewish exiles in Babylon, promising a future and a hope after a long wait. It is less a quick fix and more a promise that God has not forgotten you."
+        }
+      ]
+    }
+  }
+}

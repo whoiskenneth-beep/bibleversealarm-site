@@ -1,6 +1,13 @@
 {
   "id": "identity-in-christ",
-  "related": ["faith", "strength", "hope", "encouragement", "heart-not-appearance"],
+  "related": [
+    "faith",
+    "strength",
+    "hope",
+    "encouragement",
+    "heart-not-appearance",
+    "new-beginnings"
+  ],
   "locales": {
     "en": {
       "slug": "identity-in-christ",
@@ -14,22 +21,42 @@
         {
           "heading": "Chosen and loved",
           "reflection": "Paul opens Ephesians with praise, and the first thing he names is that God chose believers in Christ before the world began. Jesus told His disciples the same in John 15:16: they did not pick Him first. Peter and Paul then give the result. You are called to live out what is already true of you, not to earn a place.",
-          "refs": ["Ephesians 1:4-5", "John 15:16", "1 Peter 2:9", "Colossians 3:12"]
+          "refs": [
+            "Ephesians 1:4-5",
+            "John 15:16",
+            "1 Peter 2:9",
+            "Colossians 3:12"
+          ]
         },
         {
           "heading": "A child of God",
           "reflection": "John writes that those who receive Jesus are given the right to become God's children, and in his letter he marvels at it. Paul says the Spirit does not leave us afraid, like slaves, but lets us call God Father. Galatians 3 adds that this is offered to everyone who trusts Christ, whatever their background.",
-          "refs": ["John 1:12", "Romans 8:15-16", "1 John 3:1", "Galatians 3:26-28"]
+          "refs": [
+            "John 1:12",
+            "Romans 8:15-16",
+            "1 John 3:1",
+            "Galatians 3:26-28"
+          ]
         },
         {
           "heading": "Made new, no longer condemned",
           "reflection": "Paul wrote to believers in Corinth and Rome who carried real failures. He says anyone in Christ is a new creation, and that for those in Christ there is no condemnation. In Colossians 3 he adds that your life is now held with Christ in God. Your past is real, but it no longer gets the last word.",
-          "refs": ["2 Corinthians 5:17", "Romans 8:1", "Colossians 3:1-3"]
+          "refs": [
+            "2 Corinthians 5:17",
+            "Romans 8:1",
+            "Colossians 3:1-3"
+          ]
         },
         {
           "heading": "Made on purpose, and you belong",
           "reflection": "David praises God in Psalm 139 for how carefully he was made. Paul tells the Ephesians they are God's workmanship, with good works prepared for them, and that they are no longer outsiders but members of His household. To the Philippians he says their citizenship is in heaven. Belonging and purpose both come from God, not from your résumé.",
-          "refs": ["Psalms 139:14", "Ephesians 2:10", "Ephesians 2:19", "Philippians 3:20", "1 Corinthians 6:19-20"]
+          "refs": [
+            "Psalms 139:14",
+            "Ephesians 2:10",
+            "Ephesians 2:19",
+            "Philippians 3:20",
+            "1 Corinthians 6:19-20"
+          ]
         }
       ],
       "faq": [
