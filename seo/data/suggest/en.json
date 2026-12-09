@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 3,
  "suggestions": {
   "bible verses about love": {
    "seed": "bible verses about",
@@ -14301,6 +14301,60 @@
   },
   "bible verses about strength in hard times for woman": {
    "seed": "bible verses about strength",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses about end times": {
+   "seed": "bible verses about",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses about jesus birth": {
+   "seed": "bible verses about",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses about quieting the mind": {
+   "seed": "bible verses about",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses about zechariah": {
+   "seed": "bible verses about",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for job opportunities": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for kids room": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for kids for thanksgiving": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for sisters": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for wisdom": {
+   "seed": "bible verses for",
    "markets": [
     "us"
    ]

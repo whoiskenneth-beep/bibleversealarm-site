@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 3,
  "suggestions": {
   "성경구절": {
    "seed": "성경구절",
@@ -1268,6 +1268,12 @@
   },
   "대림절 말씀 묵상": {
    "seed": "말씀 묵상",
+   "markets": [
+    "naver"
+   ]
+  },
+  "크리스마스 성경구절": {
+   "seed": "성경구절",
    "markets": [
     "naver"
    ]

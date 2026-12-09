@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 3,
  "suggestions": {
   "versículos de la biblia para reflexionar": {
    "seed": "versículos de la biblia para",
@@ -261,7 +261,8 @@
   "versículos de la biblia para buenas noches": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versículos de la biblia para buscar trabajo": {
@@ -273,7 +274,8 @@
   "versículos de la biblia para bebes recien nacidos": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versículos de la biblia para compartir": {
@@ -939,7 +941,8 @@
   "versículos de la biblia para la salud": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos de la biblia para la mujer": {
@@ -1040,7 +1043,8 @@
   "versículos de la biblia para mi novia": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versículos de la biblia para meditar": {
@@ -1592,7 +1596,8 @@
   "versículos de la biblia para trabajo": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos de la biblia para tu hijo": {
@@ -2236,7 +2241,8 @@
   "versículos bíblicos de bendición para los hijos": {
    "seed": "versículos bíblicos de",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos bíblicos de bendiciones para los hijos": {
@@ -3235,7 +3241,8 @@
   "versículos bíblicos de protección para los hijos": {
    "seed": "versículos bíblicos de",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos bíblicos de protección divina": {
@@ -3460,7 +3467,8 @@
   "versículos bíblicos de sanidad física": {
    "seed": "versículos bíblicos de",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versículos bíblicos de sanidad y liberación": {
@@ -4857,7 +4865,8 @@
   "textos bíblicos para los enfermos": {
    "seed": "textos bíblicos para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "textos bíblicos para matrimonios": {
@@ -12132,7 +12141,8 @@
   "textos bíblicos para consolar": {
    "seed": "textos bíblicos para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "textos bíblicos para caballeros": {
@@ -12350,7 +12360,8 @@
   "textos bíblicos para vencer la lujuria": {
    "seed": "textos bíblicos para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículo del día bíblico": {
@@ -12808,7 +12819,8 @@
   "textos bíblicos para feliz cumpleaños": {
    "seed": "textos bíblicos para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "textos bíblicos para levantar el ánimo": {
@@ -13913,7 +13925,8 @@
   "versículos de la biblia para recoger ofrenda": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos de la biblia para salir a evangelizar": {
@@ -14031,7 +14044,8 @@
   "versículos de la biblia para bendecir a la familia": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos de la biblia para cuando te sientes solo": {
@@ -14141,7 +14155,8 @@
   "versículos de la biblia para un velorio": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos de la biblia para visitar": {
@@ -14328,7 +14343,8 @@
   "textos bíblicos para esposos": {
    "seed": "textos bíblicos para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "textos bíblicos para fotos de perfil": {
@@ -14836,7 +14852,8 @@
   "versículos de la biblia para navidad": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos de la biblia para personas que ya fallecieron": {
@@ -14943,7 +14960,8 @@
   "textos bíblicos para iniciar un culto de oración": {
    "seed": "textos bíblicos para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "textos bíblicos para leer": {
@@ -15054,6 +15072,74 @@
    "markets": [
     "mx",
     "co"
+   ]
+  },
+  "versículos de la biblia para cumpleañeros": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos de la biblia para felicitar a alguien": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "versículos de la biblia para pedir sanidad": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos bíblicos de gratitud al señor": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos bíblicos de superación": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx"
+   ]
+  },
+  "textos bíblicos para animar a una hermana": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "co"
+   ]
+  },
+  "textos bíblicos para consagración": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "textos bíblicos para dar la bienvenida en la iglesia": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "textos bíblicos para precursores regulares jw": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "textos bíblicos para que aprendan los niños": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "textos bíblicos para sacar el grupo a predicar jw": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
    ]
   }
  }
