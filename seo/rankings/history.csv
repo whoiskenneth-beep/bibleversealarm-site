@@ -789,7 +789,6 @@ date,locale,keyword,position,clicks,impressions,page,country
 2026-11-28,es,versículos sobre ayuno y oración,53.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/ayuno,gtm
 2026-11-28,zh-hant,基督教 喪禮 慰問 語,5.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/condolence,hkg
 2026-11-28,ko,암송구절,53.0,0,1,https://bibleversealarm.com/ko/seonggu/seonggyeong-amsong-gujeol,kor
-2026-12-03,en,bible alarm,11.0,1,1,https://bibleversealarm.com/,ind
 2026-11-29,en,a bible verse for forgiveness,94.0,0,1,https://bibleversealarm.com/bible-verses-about/forgiveness,usa
 2026-11-29,en,bible alarm app,27.0,0,1,https://bibleversealarm.com/morning-devotional-app,usa
 2026-11-29,en,bible reminder app,28.0,0,1,https://bibleversealarm.com/bible-memory-app,usa
@@ -832,6 +831,8 @@ date,locale,keyword,position,clicks,impressions,page,country
 2026-11-29,es,versículos para mujeres con propósito,70.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/mujeres,usa
 2026-11-29,es,versículos sobre los hijos,79.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/hijos,ven
 2026-11-29,zh-hans,祝福祷告,75.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,mdg
+2026-12-03,en,bible alarm,11.0,1,1,https://bibleversealarm.com/,ind
+2026-12-09,zh-hans,基督教祝福金句,9.0,1,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,sgp
 2026-11-30,en,bible alarm app,31.0,0,1,https://bibleversealarm.com/morning-devotional-app,usa
 2026-11-30,en,bible reminder app,24.0,0,1,https://bibleversealarm.com/bible-memory-app,usa
 2026-11-30,en,bible scriptures on forgiveness,66.0,0,1,https://bibleversealarm.com/bible-verses-about/forgiveness,can
@@ -1192,18 +1193,69 @@ date,locale,keyword,position,clicks,impressions,page,country
 2026-12-08,es,cita biblica para cumpleaños,3.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,usa
 2026-12-08,es,palabra de bendición,57.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,arg
 2026-12-08,es,palabras de bendicion,58.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,arg
-2026-12-08,es,versiculo para dormir,10.7,0,3,https://bibleversealarm.com/es/versiculos-biblicos/dormir,pan
+2026-12-08,es,texto biblico de bendicion,42.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,usa
+2026-12-08,es,texto bíblico antes de dormir,3.0,0,2,https://bibleversealarm.com/es/versiculos-biblicos/dormir,cri
+2026-12-08,es,textos biblicos de consuelo,77.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/consuelo,mex
+2026-12-08,es,versiculo de la mañana,25.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/para-la-manana,usa
+2026-12-08,es,versiculo de la noche,7.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/dormir,arg
+2026-12-08,es,versiculo para dormir,10.8,0,4,https://bibleversealarm.com/es/versiculos-biblicos/dormir,pan
+2026-12-08,es,versiculos de la biblia antes de dormir,19.0,0,2,https://bibleversealarm.com/es/versiculos-biblicos/dormir,usa
 2026-12-08,es,versiculos para leer antes de dormir,27.5,0,2,https://bibleversealarm.com/es/versiculos-biblicos/dormir,col
+2026-12-08,es,versículo de la biblia antes de dormir,17.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/dormir,usa
+2026-12-08,es,versículo de la mañana,28.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/para-la-manana,usa
 2026-12-08,es,versículo para dormir,15.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/dormir,per
+2026-12-08,es,versículos de consolación,75.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/consuelo,usa
+2026-12-08,es,versículos de la mañana,46.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/para-la-manana,usa
 2026-12-08,es,versículos para dormir,19.5,0,2,https://bibleversealarm.com/es/versiculos-biblicos/dormir,per
+2026-12-08,zh-hans,一天的难处一天当就够了,10.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/tomorrow-worry,fin
 2026-12-08,zh-hans,不要為明天憂慮金句,7.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/tomorrow-worry,mys
 2026-12-08,zh-hant,主賜平安經文,10.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/peace,hkg
-2026-12-08,zh-hant,信心的經文,9.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/faith,twn
+2026-12-08,zh-hant,信心的經文,9.5,0,2,https://bibleversealarm.com/zh-hant/jingwen/faith,twn
 2026-12-08,zh-hant,受洗祝福金句,9.0,0,2,https://bibleversealarm.com/zh-hant/jingwen/baptism,hkg
 2026-12-08,zh-hant,受洗祝福金句,10.0,0,2,https://bibleversealarm.com/zh-hant/jingwen/baptism,twn
+2026-12-08,zh-hant,受浸祝福金句,10.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,hkg
+2026-12-08,zh-hant,受浸金句,9.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,hkg
+2026-12-08,zh-hans,圣经金句祝福,9.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,sgp
+2026-12-08,zh-hant,基督徒安慰喪家的話,1.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/condolence,twn
 2026-12-08,zh-hant,基督徒祝福金句,11.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,twn
+2026-12-08,zh-hant,基督教喪禮慰問語,27.5,0,2,https://bibleversealarm.com/zh-hant/jingwen/condolence,hkg
+2026-12-08,zh-hans,基督教祝福短句,3.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,chn
+2026-12-08,zh-hant,基督教祝福短句,11.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,hkg
+2026-12-08,zh-hans,基督教祝福金句,8.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,mys
+2026-12-08,zh-hant,基督教祝福金句,5.5,0,2,https://bibleversealarm.com/zh-hant/jingwen/blessing,hkg
 2026-12-08,zh-hant,安慰喪家的話基督教,1.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/condolence,twn
+2026-12-08,zh-hans,祝福禱告經文,9.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,chn
 2026-12-08,zh-hans,聖經金句信心,8.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/faith,twn
 2026-12-08,zh-hant,聖經金句信心,20.5,0,2,https://bibleversealarm.com/zh-hant/jingwen/faith,twn
+2026-12-08,zh-hans,聖經金句祝福,10.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,hkg
 2026-12-08,ko,사랑 구절,74.0,0,1,https://bibleversealarm.com/ko/seonggu/sarang,kor
 2026-12-08,ko,성경암송 100구절,39.0,0,1,https://bibleversealarm.com/ko/seonggu/seonggyeong-amsong-gujeol,kor
+2026-12-09,es,bendiciones de dios en la biblia,95.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,mex
+2026-12-09,en,bible alarm clock,40.0,0,1,https://bibleversealarm.com/,usa
+2026-12-09,en,bible alarm clock,44.0,0,1,https://bibleversealarm.com/christian-alarm-clock,usa
+2026-12-09,en,bible memory verse app,42.0,0,1,https://bibleversealarm.com/bible-memory-app,bol
+2026-12-09,en,bible verse alarm clock,2.0,0,1,https://bibleversealarm.com/,can
+2026-12-09,en,bible verse alarm clock,4.0,0,1,https://bibleversealarm.com/,usa
+2026-12-09,en,christian devotional app for iphone,60.5,0,2,https://bibleversealarm.com/best-christian-apps-iphone,usa
+2026-12-09,es,citas biblicas cuando estas triste,60.0,0,2,https://bibleversealarm.com/es/versiculos-biblicos/tristeza,mex
+2026-12-09,es,frases de la biblia para dormir,15.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/dormir,col
+2026-12-09,es,salmos de consuelo,45.0,0,2,https://bibleversealarm.com/es/versiculos-biblicos/consuelo,usa
+2026-12-09,es,versiculo para dormir,10.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/dormir,aus
+2026-12-09,es,versiculo para dormir,10.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/dormir,gtm
+2026-12-09,es,versiculo para dormir,10.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/dormir,pri
+2026-12-09,zh-hant,信心的經文,10.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/faith,twn
+2026-12-09,zh-hant,圣经 金 句,85.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/key-verses,mys
+2026-12-09,zh-hans,坚固信心的经文,9.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/faith,mys
+2026-12-09,zh-hans,基督教祝福金句,8.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,mys
+2026-12-09,zh-hant,基督教祝福金句,10.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,hkg
+2026-12-09,zh-hant,基督教祝福金句,9.0,0,2,https://bibleversealarm.com/zh-hant/jingwen/blessing,mys
+2026-12-09,zh-hant,祝福 聖書,6.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,can
+2026-12-09,zh-hant,經文分享,1.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/daily-share,hkg
+2026-12-09,zh-hans,耶和华祝福满满经文,27.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,pak
+2026-12-09,zh-hant,耶和华祝福满满经文,62.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,pak
+2026-12-09,zh-hant,耶和华祝福满满经文,55.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,rus
+2026-12-09,zh-hant,耶和华祝福满满经文,37.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,tun
+2026-12-09,zh-hant,聖經死亡安慰,10.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/condolence,mys
+2026-12-09,zh-hant,聖經祝福金句,18.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,hkg
+2026-12-09,ko,묵상하는 법,45.0,0,1,https://bibleversealarm.com/ko/malsseum-mudsang-bangbeop,kor
+2026-12-09,ko,불안할때 성경구절,50.0,0,1,https://bibleversealarm.com/ko/seonggu/bulan,kor

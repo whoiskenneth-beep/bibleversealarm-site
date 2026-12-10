@@ -1,5 +1,5 @@
 {
- "cursor": 3,
+ "cursor": 6,
  "suggestions": {
   "versículos de la biblia para reflexionar": {
    "seed": "versículos de la biblia para",
@@ -6171,7 +6171,8 @@
   "versículo del día de ayer": {
    "seed": "versículo del día",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versículo del día de hoy reina valera 1960": {
@@ -8536,7 +8537,8 @@
   "oración de la mañana laudes padre carlos yepes": {
    "seed": "oración de la mañana",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "oración de la mañana lunes 29 de junio": {
@@ -14634,7 +14636,8 @@
   "oración de la mañana voz bluna 2023": {
    "seed": "oración de la mañana",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "oración de la mañana viernes 13 de noviembre": {
@@ -14750,7 +14753,8 @@
   "oración de la mañana para pedir la protección de dios": {
    "seed": "oración de la mañana",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "oración de la mañana san benito": {
@@ -15052,7 +15056,8 @@
   "oracion de la mañana judia": {
    "seed": "oración de la mañana",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "oración de la mañana jueves 26 de noviembre": {
@@ -15140,6 +15145,106 @@
    "seed": "textos bíblicos para",
    "markets": [
     "mx"
+   ]
+  },
+  "versículo del día hoy lunes": {
+   "seed": "versículo del día",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "devocional cada mañana con el espíritu santo": {
+   "seed": "devocional de la mañana",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "devocional cada mañana": {
+   "seed": "devocional de la mañana",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "devocional cada mañana con dios": {
+   "seed": "devocional de la mañana",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "devocional de la mañana de hoy": {
+   "seed": "devocional de la mañana",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "el cafe de la mañana devocional 15 de junio 2026": {
+   "seed": "devocional de la mañana",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "devocional para mañana": {
+   "seed": "devocional de la mañana",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "un devocional de la mañana": {
+   "seed": "devocional de la mañana",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "oración de la mañana de hoy 9 de diciembre del 2026": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "oración de la mañana de hoy 9 de diciembre": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "oración de la mañana al levantarse gracias por este día": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "co"
+   ]
+  },
+  "oración de la mañana con el padre pío": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx"
+   ]
+  },
+  "oración de la mañana lunes 5 de octubre": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "co"
+   ]
+  },
+  "oración de la mañana sábado 24 de octubre 2026": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx"
+   ]
+  },
+  "oración de la mañana sábado 31 de octubre": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "co"
    ]
   }
  }

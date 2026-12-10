@@ -1,5 +1,5 @@
 {
- "cursor": 3,
+ "cursor": 6,
  "suggestions": {
   "bible verses about love": {
    "seed": "bible verses about",
@@ -14355,6 +14355,66 @@
   },
   "bible verses for wisdom": {
    "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "morning devotional gospel songs": {
+   "seed": "morning devotional",
+   "markets": [
+    "us"
+   ]
+  },
+  "daily devotional impactus": {
+   "seed": "morning devotional",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day december 9 2026": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day december 8 2026": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day dec 9 2026": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day december 10 2026": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day dec 1": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day for teens": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day in spanish translation": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day jesus calls": {
+   "seed": "verse of the day",
    "markets": [
     "us"
    ]
