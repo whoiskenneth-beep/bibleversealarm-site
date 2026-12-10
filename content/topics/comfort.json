@@ -25,7 +25,8 @@
     "healing",
     "fear",
     "hard-times",
-    "daily-verse-draw"
+    "daily-verse-draw",
+    "rest"
   ],
   "locales": {
     "zh-hant": {
