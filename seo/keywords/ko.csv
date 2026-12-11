@@ -48,7 +48,7 @@ keyword,intent,cluster,target_page,priority,status,serp
 청첩장 성경구절,informational,wedding-verses,/ko/seonggu/cheopjeongjang,low,published,thin
 두려울 때 성경구절,informational,fear,/ko/seonggu/duryeoum,high,published,mid
 힘들 때 성경구절,informational,hard-times,/ko/himdeul-ttae,high,published,mid
-성경 암송 100구절,informational,memorize-100-verses,,medium,planned,
+성경 암송 100구절,informational,memorize-100-verses,/ko/seonggu/seonggyeong-amsong-sijak-22gujeol,medium,published,
 성경 암송 60구절,informational,memorize-60-verses,,medium,planned,
 힘이 되는 성경구절 시편,informational,strength-psalms,/ko/seonggu/himi-sipyeon,medium,published,mid
 세겹줄 성경말씀,informational,threefold-cord,,low,planned,
