@@ -1,5 +1,5 @@
 {
- "cursor": 6,
+ "cursor": 9,
  "suggestions": {
   "bible verses about love": {
    "seed": "bible verses about",
@@ -14415,6 +14415,48 @@
   },
   "verse of the day jesus calls": {
    "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "biblical verses for morning prayer": {
+   "seed": "bible verses for morning",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for worry about money": {
+   "seed": "bible verses for anxiety",
+   "markets": [
+    "us"
+   ]
+  },
+  "motivational bible verses for anxiety": {
+   "seed": "bible verses for anxiety",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible memory verses for anxiety": {
+   "seed": "bible verses for anxiety",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for teen anxiety": {
+   "seed": "bible verses for anxiety",
+   "markets": [
+    "us"
+   ]
+  },
+  "suggest bible verses for anxiety with text and applications": {
+   "seed": "bible verses for anxiety",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible quotes for when your anxious": {
+   "seed": "bible verses for anxiety",
    "markets": [
     "us"
    ]

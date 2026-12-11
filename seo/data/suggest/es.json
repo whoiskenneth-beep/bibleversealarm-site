@@ -1,5 +1,5 @@
 {
- "cursor": 6,
+ "cursor": 9,
  "suggestions": {
   "versículos de la biblia para reflexionar": {
    "seed": "versículos de la biblia para",
@@ -15244,6 +15244,20 @@
   "oración de la mañana sábado 31 de octubre": {
    "seed": "oración de la mañana",
    "markets": [
+    "co"
+   ]
+  },
+  "versículos de fortaleza cuando alguien muere": {
+   "seed": "versículos de fortaleza",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos que hablen de derribar fortalezas": {
+   "seed": "versículos de fortaleza",
+   "markets": [
+    "mx",
     "co"
    ]
   }
