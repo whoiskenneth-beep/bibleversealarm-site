@@ -1,6 +1,12 @@
 {
   "id": "women",
-  "related": ["encouragement", "strength", "family", "comfort"],
+  "related": [
+    "encouragement",
+    "strength",
+    "family",
+    "comfort",
+    "quinceanera"
+  ],
   "locales": {
     "es": {
       "slug": "mujeres",

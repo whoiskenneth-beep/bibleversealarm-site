@@ -1,0 +1,83 @@
+{
+  "id": "quinceanera",
+  "related": ["youth", "birthday", "blessing", "women", "family"],
+  "locales": {
+    "es": {
+      "slug": "quinceanera",
+      "title": "Versículos de la Biblia para quinceañera: 18 textos",
+      "description": "Versículos de la Biblia para quinceañera: textos para la misa o el culto, la tarjeta, el brindis y la oración de los padres. Reina-Valera 1909.",
+      "h1": "Versículos de la Biblia para quinceañera",
+      "intro": "Para los quince años, Salmos 116:12 sirve para dar gracias a Dios, Proverbios 8:17 para animar a la quinceañera a buscar la sabiduría de Dios desde joven e Isaías 43:1 para recordarle quién es ella ante Él. Abajo hay 18 textos agrupados según los uses en la misa o el culto de acción de gracias, la invitación, un mensaje para la festejada o las palabras de sus papás. Todos están en Reina-Valera 1909.",
+      "published": "2026-12-12",
+      "updated": "2026-12-12",
+      "groups": [
+        {
+          "heading": "Dar gracias a Dios por los quince años",
+          "reflection": "Para una misa o un culto de acción de gracias, los salmos de alabanza son la elección más natural. El Salmo 116 es el agradecimiento de alguien que se pregunta qué puede devolverle a Dios por tanto bien recibido. El 100 es un canto para entrar al templo con gratitud, el 92 es un salmo para el día de reposo y el 34 invita a alabar en comunidad, algo ideal con la familia reunida.",
+          "refs": [
+            "Psalms 116:12",
+            "Psalms 100:4-5",
+            "Psalms 92:1-2",
+            "Psalms 34:3"
+          ]
+        },
+        {
+          "heading": "Buscar a Dios desde la juventud",
+          "reflection": "Estos textos animan a una quinceañera a buscar a Dios ahora y no después. En Proverbios 8 es la sabiduría quien habla y promete dejarse encontrar por quien la busca con ganas. El autor de Eclesiastés le dice al joven que disfrute su juventud, pero que recuerde que rendirá cuentas. El Salmo 119 es la oración de alguien que guarda la palabra de Dios en el corazón, y el 148 incluye expresamente a los jóvenes en la alabanza.",
+          "refs": [
+            "Psalms 119:10-11",
+            "Proverbs 8:17",
+            "Ecclesiastes 11:9",
+            "Psalms 148:12-13"
+          ]
+        },
+        {
+          "heading": "Quién eres ante Dios, más allá del vestido",
+          "reflection": "Ante tanta atención a la imagen, estos pasajes recuerdan dónde está el valor de una joven. En Isaías 43 Dios le habla a Israel como quien lo conoce por su nombre y lo hizo suyo. Pedro, escribiendo a esposas, pone el énfasis en lo interior más que en el arreglo externo; el pasaje no trata de quinceañeras, pero el principio aplica también a una joven. Proverbios 31 describe a la mujer sabia y no le da el elogio a la belleza, sino a su temor de Dios.",
+          "refs": [
+            "Isaiah 43:1",
+            "Proverbs 31:25",
+            "1 Peter 3:3-4",
+            "Proverbs 31:30"
+          ]
+        },
+        {
+          "heading": "Palabras de los papás y de la familia",
+          "reflection": "En muchas quinceañeras llega el momento en que los papás toman el micrófono. Proverbios 1 es el consejo de un padre sabio a su hijo, que le pide escuchar la enseñanza de ambos padres. Pablo cita en Efesios 6 el mandamiento de honrar a padre y madre y recuerda que viene con promesa. Proverbios 23:25 expresa la alegría de unos padres y puede cerrar muy bien una dedicatoria.",
+          "refs": [
+            "Proverbs 1:8-9",
+            "Ephesians 6:1-3",
+            "Proverbs 23:25"
+          ]
+        },
+        {
+          "heading": "Para el camino que sigue",
+          "reflection": "Los quince años suelen sentirse como una puerta hacia la vida adulta, y estos textos sirven para encomendar ese camino a Dios. David, en el Salmo 37, aconseja deleitarse en Jehová y encomendarle el camino. El Salmo 25 es una oración pidiendo ser enseñado en sus sendas, y Proverbios 2 explica que la sabiduría no se fabrica sola, sino que Dios la da. Son buenos para una tarjeta o una oración final.",
+          "refs": [
+            "Psalms 37:4-5",
+            "Psalms 25:4-5",
+            "Proverbs 2:6"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué versículo de la Biblia es bueno para una quinceañera?",
+          "a": "Proverbios 8:17 y Eclesiastés 11:9 hablan directamente a los jóvenes. Para dar gracias, Salmos 116:12 funciona muy bien, e Isaías 43:1 recuerda a la quinceañera que Dios la conoce por nombre. Elige uno corto si es para una tarjeta."
+        },
+        {
+          "q": "¿Qué texto bíblico se lee en la misa o el culto de quince años?",
+          "a": "No hay uno obligatorio. Muchas familias eligen Salmos 100 o Salmos 116 para dar gracias, y a veces Proverbios 1:8-9 para los padres. Pregunta a tu pastor o sacerdote, porque cada iglesia tiene su propia liturgia."
+        },
+        {
+          "q": "¿Qué versículo puedo poner en la invitación de quince años?",
+          "a": "Uno breve y de gratitud, como Salmos 34:3 o Salmos 100:4-5, queda bien porque invita a celebrar con Dios. Revisa la cita en tu Biblia y escribe la referencia completa para que los invitados puedan buscarla."
+        },
+        {
+          "q": "¿La Biblia habla de los quince años?",
+          "a": "No menciona los quince años ni la fiesta; es una tradición cultural de Latinoamérica. Pero la Biblia sí habla de la juventud, de honrar a los padres y de dar gracias, y esos temas se aplican bien a la celebración."
+        }
+      ]
+    }
+  }
+}
