@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 3,
  "suggestions": {
   "성경구절": {
    "seed": "성경구절",
@@ -1280,6 +1280,12 @@
   },
   "갓피플 오늘의말씀": {
    "seed": "오늘의 말씀",
+   "markets": [
+    "naver"
+   ]
+  },
+  "성탄 성경구절": {
+   "seed": "성경구절",
    "markets": [
     "naver"
    ]
