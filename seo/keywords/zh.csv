@@ -25,7 +25,7 @@ keyword,intent,cluster,target_page,priority,status,serp
 每日經文 分享,informational,daily-verse-share,daily-share,medium,published,reading
 靈修小品,informational,devotional-essays,/zh-hant/lingxiu-xiaopin,medium,published,thin
 靈修步驟,informational,devotional-howto,/zh-hant/lingxiu-buzhou,medium,published,
-靈修七星步,informational,devotional-seven-star-method,,medium,planned,
+靈修七星步,informational,devotional-seven-star-method,/zh-hant/lingxiu-qixingbu,medium,published,mid
 聖經 安慰 喪家 的話,informational,funeral-condolence,/zh-hant/jingwen/condolence,medium,published,mid
 聖經金句 感恩,informational,gratitude,/zh-hant/jingwen/gratitude,medium,published,
 聖經 安慰 失去親人,informational,grief,/zh-hant/jingwen/grief,medium,published,reading
