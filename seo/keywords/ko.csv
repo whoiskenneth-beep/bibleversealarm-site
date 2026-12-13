@@ -37,7 +37,7 @@ keyword,intent,cluster,target_page,priority,status,serp
 전도 성경구절,informational,evangelism-verses,/ko/seonggu/jeondo,low,published,thin
 성경 구절 찾기,navigational,find-verse,,low,planned,
 말씀 묵상 영어로,informational,meditation-english,,low,planned,
-성경 암송 대회,informational,memorize-contest,,low,planned,
+성경 암송 대회,informational,memorize-contest,/ko/seonggu/seonggyeong-amsong-daehoe,low,published,
 성경 암송 영어로,informational,memorize-english,,low,planned,
 큐티클 제거,informational,rejected-unrelated-cuticle,,low,rejected,
 십일조 성경구절,informational,tithe-verses,/ko/seonggu/sibilcho,low,published,thin
