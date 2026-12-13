@@ -11,7 +11,9 @@
     "christmas",
     "daily-verse-draw",
     "memorize-100-verses",
-    "memorize-kids"
+    "memorize-kids",
+    "memorize-contest",
+    "english-bible-verses"
   ],
   "locales": {
     "ko": {
