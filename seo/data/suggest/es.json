@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 3,
  "suggestions": {
   "versículos de la biblia para reflexionar": {
    "seed": "versículos de la biblia para",
@@ -2146,7 +2146,8 @@
   "versículos bíblicos de animo": {
    "seed": "versículos bíblicos de",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos bíblicos de arrepentimiento": {
@@ -4359,7 +4360,8 @@
   "textos bíblicos para el día del pastor": {
    "seed": "textos bíblicos para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "textos bíblicos para el día de la biblia": {
@@ -12233,7 +12235,8 @@
   "textos bíblicos para hablar en un velorio": {
    "seed": "textos bíblicos para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "textos bíblicos para iniciar un servicio cristiano": {
@@ -13308,7 +13311,8 @@
   "versículos de la biblia para fortalecer el espíritu": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versiculos de la biblia para gym": {
@@ -13398,7 +13402,8 @@
   "versículos de la biblia para tu esposo": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos de la biblia para una boda": {
@@ -14184,7 +14189,8 @@
   "versículos bíblicos de boda": {
    "seed": "versículos bíblicos de",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versículos bíblicos de halloween": {
@@ -15259,6 +15265,110 @@
    "markets": [
     "mx",
     "co"
+   ]
+  },
+  "versículos de la biblia para bautismo": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos de la biblia para mi negocio": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos de la biblia para mujeres con propósito": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos de la biblia para no caer en tentación": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "versículos de la biblia para un devocional": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos bíblicos de dar gracias": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos bíblicos de evangelizar": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx"
+   ]
+  },
+  "versículos bíblicos de fe y fortaleza": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx"
+   ]
+  },
+  "versículos bíblicos de honrar a nuestros padres": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos bíblicos de parejas": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "co"
+   ]
+  },
+  "textos bíblicos para bendecir una casa nueva": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "textos bíblicos para devocional familiar": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "co"
+   ]
+  },
+  "textos biblicos para fin de año": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "textos bíblicos para grupo de alabanza": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "textos bíblicos para la alabanza": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "textos bíblicos para sepelio": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "co"
+   ]
+  },
+  "textos bíblicos para vencer los malos pensamientos": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
    ]
   }
  }

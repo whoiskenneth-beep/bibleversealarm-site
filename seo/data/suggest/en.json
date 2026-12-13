@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 3,
  "suggestions": {
   "bible verses about love": {
    "seed": "bible verses about",
@@ -14463,6 +14463,54 @@
   },
   "bible verses about strength after losing a loved one": {
    "seed": "bible verses about strength",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses about brotherhood": {
+   "seed": "bible verses about",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses about israel": {
+   "seed": "bible verses about",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses about kindness to others": {
+   "seed": "bible verses about",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses about violence against women": {
+   "seed": "bible verses about",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for advent": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for kids to remember": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for overwhelmed moms": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for uncertainty and anxiety": {
+   "seed": "bible verses for",
    "markets": [
     "us"
    ]
