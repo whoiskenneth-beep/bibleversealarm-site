@@ -1,0 +1,145 @@
+{
+  "id": "prayer-reminder-app-christian",
+  "related": [
+    "morning",
+    "anxiety",
+    "encouragement"
+  ],
+  "locales": {
+    "en": {
+      "slug": "prayer-reminder-app-christian",
+      "nav": "Prayer reminder app",
+      "title": "Prayer Reminder App for Christians (iPhone Alarm)",
+      "description": "Looking for a Christian prayer reminder app? Bible Verse Alarm is an iPhone alarm that opens your day with Scripture. See what it does and doesn't do.",
+      "h1": "A Christian prayer reminder app: what Bible Verse Alarm does and doesn't do",
+      "intro": "Bible Verse Alarm is an iPhone alarm that keeps ringing until you complete a short Bible verse. It isn't a prayer journal or a prayer-request tracker. It gives you a reliable daily cue to start with God's Word, and many people use that moment to pray. Here is how it works and who it suits.",
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "sections": [
+        {
+          "heading": "Is Bible Verse Alarm a prayer reminder app?",
+          "body": "Not exactly. It is an alarm built around Scripture, not a prayer-list or prayer-request app. It rings at the time you choose and doesn't stop until you complete a short Bible verse, so your first minute goes to God's Word.\n\nIf you want a daily prompt to pray, that moment works as one: set the alarm for your prayer time, finish the verse, then pray.\n\nIt is an alarm, not a prayer-list app, so it is not built for tracking requests."
+        },
+        {
+          "heading": "How can an alarm help you pray every morning?",
+          "body": "It ties prayer to something you already do: wake up. You set the time, choose the verses that alarm uses, and when it rings you rebuild the verse word by word or type it. Then you are awake, you have read a line of Scripture, and the phone is not yet pulling you toward your feed.\n\n- Step 1: Set an alarm for the time you want to pray.\n- Step 2: Pick verses about prayer in the alarm editor.\n- Step 3: Complete the verse to switch it off.\n- Step 4: Pray before you open anything else."
+        },
+        {
+          "heading": "Which verses about praying morning, noon and night suit an alarm?",
+          "body": "These verses tie prayer to times of day, so they fit a prayer-time alarm. David prays at three points in the day in Psalm 55. The psalmist in Psalm 88 prays at dawn even while in deep distress. Daniel kept his habit of praying at set times when it became dangerous.",
+          "refs": [
+            "Psalms 55:17",
+            "Psalms 88:13",
+            "Daniel 6:10",
+            "Psalms 141:2"
+          ]
+        },
+        {
+          "heading": "Which verses teach how to pray?",
+          "body": "Jesus taught prayer to ordinary listeners in the Sermon on the Mount. He told them to pray privately to the Father, not for show, and gave a short pattern to follow. Philippians 4 is Paul writing to a church he loved, urging them to bring worries to God.",
+          "refs": [
+            "Matthew 6:6",
+            "Matthew 6:9-13",
+            "Philippians 4:6-7",
+            "Jeremiah 33:3"
+          ]
+        },
+        {
+          "heading": "Which verses encourage you to keep praying?",
+          "body": "These are for the days when prayer feels like a grind. Luke tells us Jesus told a parable so that his followers would not lose heart. Paul wrote to churches facing pressure, and each asks for steady, ordinary persistence. Luke 5:16 shows Jesus himself slipping away to pray often.",
+          "refs": [
+            "Luke 18:1",
+            "Romans 12:12",
+            "Colossians 4:2",
+            "1 Thessalonians 5:17",
+            "Luke 5:16"
+          ]
+        },
+        {
+          "heading": "Does it ring on Silent, and does it need an account?",
+          "body": "Yes, it rings on Silent and in Focus modes, and it needs no account. It uses Apple's AlarmKit, so a prayer-time alarm still sounds when your iPhone is muted. There is no login, and the Bible text is stored on your phone, so it works offline. English Bibles included: NIV, WEB, KJV and BSB."
+        },
+        {
+          "heading": "Who is it best for, and who should pick something else?",
+          "body": "It is best for Christians who want Scripture and prayer first each morning but keep reaching for the feed. It is the wrong tool if you need a prayer list or answered-prayer log, Android, or reminders spread through the day.",
+          "table": [
+            [
+              "",
+              "Bible Verse Alarm"
+            ],
+            [
+              "Main job",
+              "Wake you up with a Bible verse"
+            ],
+            [
+              "Reminder style",
+              "Alarm that rings until the verse is done"
+            ],
+            [
+              "Platform",
+              "iPhone only"
+            ],
+            [
+              "Cost",
+              "Free to download, subscription for full use"
+            ],
+            [
+              "Best for",
+              "Starting the day with Scripture, then praying"
+            ],
+            [
+              "Not built for",
+              "Prayer lists or request tracking"
+            ]
+          ]
+        },
+        {
+          "heading": "Where can you learn more about the app and its alternatives?",
+          "body": "You can learn more on the pages below. For how the alarm works in detail, see the [Christian alarm clock](/christian-alarm-clock) page. For a fuller morning routine, read the [morning devotional app](/morning-devotional-app) guide. To memorize what you pray over, see the [Bible memory app](/bible-memory-app) page. To compare other options, see [best Christian apps for iPhone](/best-christian-apps-iphone), or check the [Bible Verse Alarm FAQ](/bible-verse-alarm-faq). It is made by Kenneth Foo, a solo developer in Malaysia. See the [about page](/about)."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is there a Christian prayer reminder app for iPhone?",
+          "a": "Bible Verse Alarm is an iPhone alarm that rings until you complete a short Bible verse. It isn't a prayer-request tracker, but many people set it for prayer time and pray right after the verse."
+        },
+        {
+          "q": "Does Bible Verse Alarm track prayer requests?",
+          "a": "No. It isn't built for prayer lists or tracking requests. It is an alarm that opens your day with Scripture. Use a separate journal or notes app for requests."
+        },
+        {
+          "q": "Will a prayer-time alarm ring on Silent?",
+          "a": "Yes. The app uses Apple's AlarmKit, so it rings even when your iPhone is on Silent or in a Focus mode."
+        },
+        {
+          "q": "Is it free, and is there an Android version?",
+          "a": "It is free to download, and full use needs a subscription; the App Store shows the current price. There is no Android version yet. It is iPhone only."
+        },
+        {
+          "q": "Can I choose which verses my prayer alarm uses?",
+          "a": "Yes. In the alarm editor you pick the verses each alarm uses, so a prayer-time alarm can use only verses about prayer."
+        },
+        {
+          "q": "Does the prayer alarm work offline?",
+          "a": "Yes. The Bible text is bundled in the app, so verses work without a connection. There is no account or login."
+        },
+        {
+          "q": "Which Bible versions can I use for prayer verses?",
+          "a": "English options are NIV, WEB, KJV and BSB. The app also has Spanish, Korean and Chinese Bibles, following your iPhone language."
+        },
+        {
+          "q": "Does Family Sharing work with it?",
+          "a": "Yes, Family Sharing is supported. That can let family members use the app."
+        },
+        {
+          "q": "How do I turn the alarm off?",
+          "a": "You complete a short Bible mission, such as rebuilding the verse word by word or typing it. The alarm keeps ringing until you do."
+        },
+        {
+          "q": "Does it replace my own prayer time?",
+          "a": "No. It only gives you a reliable cue and a verse to start with. The praying is yours."
+        }
+      ]
+    }
+  }
+}

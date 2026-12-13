@@ -79,6 +79,80 @@
           "a": "可以固定一個時間，自己先讀一節再分享。Bible Verse Alarm 是 iPhone 應用程式，鬧鐘響起後要完成一節經文才能停止；完整功能需要訂閱。"
         }
       ]
+    },
+    "es": {
+      "slug": "versiculos-para-whatsapp",
+      "title": "17 versículos de la Biblia para WhatsApp: cortos y listos",
+      "description": "Versículos de la Biblia para WhatsApp: cortos para tu estado o info, y otros para mandar a un amigo o familiar, con una nota sobre cada uno.",
+      "h1": "Versículos de la Biblia para WhatsApp",
+      "intro": "Un buen versículo para WhatsApp es corto, se entiende sin explicación y encaja con quien lo va a recibir. Aquí tienes 17 en cuatro grupos: para tu estado o info, para animar con palabras sanas, para mandar a alguien que lo necesita y para compartir la fe. Cópialos con su cita; el texto va en Reina-Valera 1909.",
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "groups": [
+        {
+          "heading": "Versículos cortos para tu estado o tu info de WhatsApp",
+          "reflection": "Para un estado o la línea de info, conviene una frase que quepa sin recortarse y que diga algo que de verdad creas. El Salmo 23 es de David, que fue pastor antes que rey, y por eso habla de Dios con esa imagen. Proverbios 3:5-6 son consejos de un padre a su hijo. Isaías 40:31 se dirigió a un pueblo cansado en el exilio. Cada uno cabe en pocas líneas.",
+          "refs": [
+            "Psalms 23:1",
+            "Psalms 46:1",
+            "Proverbs 3:5-6",
+            "Joshua 1:9",
+            "Isaiah 40:31"
+          ]
+        },
+        {
+          "heading": "Palabras que edifican: antes de mandar cualquier mensaje",
+          "reflection": "Antes de pulsar enviar, vale la pena preguntarse si el mensaje le hará bien a quien lo lee. Proverbios compara la palabra dicha a tiempo con una joya, y también reconoce que una preocupación abate a la persona y una buena palabra la alegra. Pablo, en Efesios y Colosenses, pide a los creyentes hablar para edificar y con gracia, sabiendo qué conviene decir a cada uno. Sirve para chats de grupo, de familia y de la iglesia.",
+          "refs": [
+            "Proverbs 25:11",
+            "Proverbs 12:25",
+            "Ephesians 4:29",
+            "Colossians 4:6"
+          ]
+        },
+        {
+          "heading": "Para mandar a un amigo o familiar que lo necesita",
+          "reflection": "Cuando alguien viaja, enfrenta una cirugía o anda con el ánimo por el suelo, un versículo breve con tu nombre debajo dice más que un sermón. El Salmo 121 es un canto de peregrinos que subían a Jerusalén, ideal para quien sale de viaje. Isaías 43:1 se dijo a Israel en tiempos difíciles. En 2 Timoteo, Pablo anima a un joven colaborador asustado. Filipenses 4:6-7 los escribió Pablo estando preso.",
+          "refs": [
+            "Psalms 121:7-8",
+            "Isaiah 43:1",
+            "2 Timothy 1:7",
+            "Philippians 4:6-7"
+          ]
+        },
+        {
+          "heading": "¿Es buena idea compartir la Biblia por WhatsApp?",
+          "reflection": "Sí, y la Biblia misma anima a contar lo que Dios ha hecho, aunque sin presumir. El Salmo 78 habla de una generación que cuenta a la siguiente las obras del Señor. El Salmo 96 llama a anunciar su salvación día tras día. Jesús, en el Sermón del Monte, habla de la luz que se ve en las obras buenas, y Pedro pide responder con mansedumbre a quien pregunta por tu esperanza.",
+          "refs": [
+            "Psalms 78:4",
+            "Psalms 96:2-3",
+            "Matthew 5:16",
+            "1 Peter 3:15"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué versículo puedo poner en mi estado de WhatsApp?",
+          "a": "Elige uno corto que tú creas de verdad, como Salmos 23:1, Salmos 46:1 o Josué 1:9. Pon siempre la cita para que otros lo encuentren. Cámbialo cada semana para que no se vuelva rutina."
+        },
+        {
+          "q": "¿Cómo mando un versículo a alguien sin que suene a sermón?",
+          "a": "Escribe primero una línea tuya, como que estás pensando en esa persona, y luego el versículo con su cita. Un solo versículo, sin explicaciones largas. Si la persona responde, ahí puedes conversar."
+        },
+        {
+          "q": "¿Puedo copiar versículos de aquí para mis chats?",
+          "a": "Sí. Usamos Reina-Valera 1909, que es de dominio público, así que puedes copiar y pegar libremente. Conviene incluir libro, capítulo y versículo para que cualquiera pueda buscarlo en su Biblia."
+        },
+        {
+          "q": "¿Cada cuánto es buena idea mandar versículos en grupos?",
+          "a": "No hay regla fija. Un versículo al día en un grupo que lo pidió puede estar bien; en otros, mejor uno a la semana. Prueba, y si nadie responde, baja el ritmo. Proverbios 25:11 habla de la palabra oportuna."
+        },
+        {
+          "q": "¿Cómo leer un versículo yo mismo antes de compartirlo?",
+          "a": "Léelo en tu Biblia con su contexto, no solo el versículo suelto. Bible Verse Alarm es una app para iPhone cuya alarma suena hasta completar un versículo; el uso completo requiere suscripción."
+        }
+      ]
     }
   }
 }
