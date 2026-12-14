@@ -1,5 +1,5 @@
 {
- "cursor": 3,
+ "cursor": 6,
  "suggestions": {
   "versículos de la biblia para reflexionar": {
    "seed": "versículos de la biblia para",
@@ -9289,7 +9289,8 @@
   "oración de la mañana viernes 11 de septiembre": {
    "seed": "oración de la mañana",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "oración de la mañana viernes 31 de julio": {
@@ -12502,7 +12503,8 @@
   "oración de la mañana a dios padre todopoderoso": {
    "seed": "oración de la mañana",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "oración de la mañana amor a jesús": {
@@ -15367,6 +15369,56 @@
   },
   "textos bíblicos para vencer los malos pensamientos": {
    "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "versiculo del dia 23 de noviembre": {
+   "seed": "versículo del día",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculo del dia 28 de noviembre": {
+   "seed": "versículo del día",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "oración de la mañana hoy 13 de diciembre": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "co"
+   ]
+  },
+  "oración de la mañana jueves 3 de diciembre": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "co"
+   ]
+  },
+  "oración de la mañana miércoles 2 de diciembre": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "co"
+   ]
+  },
+  "oración de la mañana san judas tadeo": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx"
+   ]
+  },
+  "oración de la mañana san miguel arcángel para comenzar el día": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx"
+   ]
+  },
+  "oración de la mañana viernes 4 de diciembre": {
+   "seed": "oración de la mañana",
    "markets": [
     "mx"
    ]

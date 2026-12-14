@@ -7,43 +7,43 @@
       "new_pages_per_day": 1,
       "optimizations_per_day": 2,
       "status": "grow",
-      "published": 48,
+      "published": 49,
       "indexed": 32,
-      "indexation_rate": 0.67
+      "indexation_rate": 0.65
     },
     "es": {
       "new_pages_per_day": 1,
       "optimizations_per_day": 2,
       "status": "grow",
-      "published": 42,
+      "published": 43,
       "indexed": 26,
-      "indexation_rate": 0.62
+      "indexation_rate": 0.6
     },
     "zh-hant": {
       "new_pages_per_day": 1,
       "optimizations_per_day": 2,
       "status": "grow",
-      "published": 43,
+      "published": 44,
       "indexed": 29,
-      "indexation_rate": 0.67
+      "indexation_rate": 0.66
     },
     "zh-hans": {
       "derived_from": "zh-hant",
       "status": "follows zh-hant",
-      "published": 43,
+      "published": 44,
       "indexed": 25,
-      "indexation_rate": 0.58
+      "indexation_rate": 0.57
     },
     "ko": {
       "new_pages_per_day": 1,
       "optimizations_per_day": 2,
       "status": "grow",
-      "published": 43,
+      "published": 44,
       "indexed": 29,
-      "indexation_rate": 0.67
+      "indexation_rate": 0.66
     }
   },
-  "indexation_updated": "2026-12-13",
+  "indexation_updated": "2026-12-14",
   "history": [
     {
       "date": "2026-10-22",

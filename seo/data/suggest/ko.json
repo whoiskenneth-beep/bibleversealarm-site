@@ -1,5 +1,5 @@
 {
- "cursor": 6,
+ "cursor": 0,
  "suggestions": {
   "성경구절": {
    "seed": "성경구절",
@@ -1292,6 +1292,12 @@
   },
   "말씀 묵상 스티커": {
    "seed": "말씀 묵상",
+   "markets": [
+    "naver"
+   ]
+  },
+  "성경 암송 프로그램": {
+   "seed": "성경 암송",
    "markets": [
     "naver"
    ]
