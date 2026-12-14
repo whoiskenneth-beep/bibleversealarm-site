@@ -35,6 +35,7 @@ keyword,intent,cluster,target_page,priority,status,serp
 聖經金句 結婚祝福,informational,wedding,/zh-hant/jingwen/wedding,medium,published,mid
 每日靈修祷告,informational,devotional-prayer,,low,planned,
 靈修日程,informational,devotional-schedule,,low,planned,
+靈修默想,informational,devotional-meditation,,low,planned,
 靈修材料,commercial,devotional-materials,,low,planned,
 靈修版聖經,commercial,devotional-bible,,low,planned,
 靈修 英文,informational,devotional-english-term,,low,planned,
