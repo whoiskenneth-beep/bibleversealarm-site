@@ -19,12 +19,12 @@
   "locales": {
     "zh-hant": {
       "slug": "blessing",
-      "title": "聖經祝福金句：19節基督教祝福經文與用法",
-      "description": "找聖經祝福金句？19節和合本經文，含民數記6章的祝福禱告、書信祝願與蒙福的人，說明各節的背景，可用在賀卡與代禱。",
-      "h1": "聖經金句：祝福與蒙福的經文",
+      "title": "基督教祝福金句：19節聖經祝福經文與用法",
+      "description": "基督教祝福金句與聖經祝福經文：19節和合本經文，含民數記6章的祝福禱告、書信祝願與蒙福的人，說明背景，可用在賀卡與代禱。",
+      "h1": "基督教祝福金句：聖經裡祝福與蒙福的經文",
       "intro": "聖經祝福金句最常用的是民數記 6:24-26，這是神吩咐祭司為以色列人所作的祝福禱告，內容是求神賜福、保護、施恩與賜平安。基督教的祝福是把人交在神手中，並不是保證事事順利。下面 19 節分四組：神親自賜的福、書信裡的祝願、蒙福之人的樣子，以及怎樣為別人帶來益處，可用在賀卡、道別與代禱。經文引自和合本。",
       "published": "2026-11-14",
-      "updated": "2026-11-26",
+      "updated": "2026-12-14",
       "groups": [
         {
           "heading": "神怎樣賜福給人？祂親自應許與守護",
@@ -95,12 +95,12 @@
     },
     "es": {
       "slug": "bendicion",
-      "title": "Versículos de bendición: 19 textos bíblicos con reflexión",
-      "description": "Versículos de bendición de la Biblia (RV1909): Números 6:24-26, promesas a Abraham, bienaventuranzas y textos para bendecir a otros.",
+      "title": "Versículos de bendición: 19 textos bíblicos para bendecir",
+      "description": "Textos bíblicos de bendición (RV1909): Números 6:24-26, promesas a Abraham, bienaventuranzas y versículos para bendecir a una persona.",
       "h1": "Versículos de bendición de la Biblia",
       "intro": "Un versículo de bendición es un texto bíblico que pide a Dios su favor, su cuidado y su paz para alguien. El más conocido es Números 6:24-26, la bendición que Dios mandó a los sacerdotes de Israel. Aquí tienes 19 versículos de bendición de la Reina-Valera 1909, con una reflexión en cada grupo, para una tarjeta, un mensaje o una oración.",
       "published": "2026-11-19",
-      "updated": "2026-11-26",
+      "updated": "2026-12-14",
       "groups": [
         {
           "heading": "Bendiciones que Dios promete a su pueblo",

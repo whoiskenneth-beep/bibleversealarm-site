@@ -5,7 +5,7 @@
   "locales": {
     "en": {
       "new_pages_per_day": 1,
-      "optimizations_per_day": 1,
+      "optimizations_per_day": 2,
       "status": "grow",
       "published": 48,
       "indexed": 32,
@@ -13,7 +13,7 @@
     },
     "es": {
       "new_pages_per_day": 1,
-      "optimizations_per_day": 1,
+      "optimizations_per_day": 2,
       "status": "grow",
       "published": 42,
       "indexed": 26,
@@ -21,7 +21,7 @@
     },
     "zh-hant": {
       "new_pages_per_day": 1,
-      "optimizations_per_day": 1,
+      "optimizations_per_day": 2,
       "status": "grow",
       "published": 43,
       "indexed": 29,
@@ -36,7 +36,7 @@
     },
     "ko": {
       "new_pages_per_day": 1,
-      "optimizations_per_day": 1,
+      "optimizations_per_day": 2,
       "status": "grow",
       "published": 43,
       "indexed": 29,
@@ -54,6 +54,11 @@
       "date": "2026-11-13",
       "change": "ko status feature-only -> grow; optimizations 0 -> 1",
       "reason": "Kenneth approved 개역한글 (Korean Bible Society allows use with credit + unaltered text); Korean topic pages unlocked"
+    },
+    {
+      "date": "2026-12-14",
+      "change": "optimizations_per_day 1 -> 2 (en, es, zh-hant, ko)",
+      "reason": "indexation 58-67% (50-80% band: shift effort to improving existing pages); clicks now come from pages at positions 4-20"
     }
   ]
 }

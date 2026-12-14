@@ -2,6 +2,7 @@
 
 Newest first. One line per shipped change: date, run, locale, what, why.
 
+- 2026-12-14 manual: GSC-driven pass on 10 pages (es dormir/cumpleaños/mañana/bendición, zh-hant condolence/blessing/baptism/gratitude, ko himi, en christian-alarm-clock): titles/H1/meta matched to queries at pos 4-40; experiments logged. New daily seo/data/opportunities.md (scripts/opportunities.mjs) is the bot's optimization queue; optimizations 1->2/day; 'bible reminder app' page top priority.
 - 2026-11-28 manual: weekly report now automatic (scripts/weekly_report.mjs in the daily data workflow, Monday MYT, self-catching-up); the bot only appends notes. It had been skipped 3 of 5 weeks.
 - 2026-11-13 manual (en): /bible-app-statistics gains the 2026 Bible Verse Alarm Morning Index (app-user totals approved by Kenneth: 55% phone-to-social-first, 40% snooze, median 35s to complete the verse, ≥72% no backup alarm; n=169–1,186, June–Nov 2026). Bot may not edit these figures.
 - 2026-11-13 manual (en): /bible-app-statistics statistics page ("black hole" linkable asset): our own 2026 Bible Verse Alarm AI Recommendation Index (270 Gemini answers, 4 languages, via scripts/ai_index.mjs) + sourced State of the Bible 2026, YouGov 2025, Reviews.org 2025. Monthly refresh rule in RUN.md; named-statistic rules in PLAYBOOK §3b; es/zh/ko stats pages queued at top priority.
