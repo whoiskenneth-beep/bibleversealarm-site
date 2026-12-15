@@ -30,5 +30,21 @@ es 112 impressions / 0 clicks (`seo/reports/weekly/2026-12-14.md`).
 **On 2026-12-29:** the first Run A that day compares the metric to the baseline in its daily report and recommends
 continue / stop. The order stays active until Marketing HQ moves it to "Finished orders".
 
+### HQ-1 update, 2026-12-15: what to work on when the top rows are blocked, and how to count clicks
+**Why:** the first HQ-1 run skipped Spanish, because every position 4-20 Spanish query sits on `/es/versiculos-biblicos/dormir`,
+which changed on 2026-12-14. Most other top pages also changed that day, so without a fallback Run A could idle until 12-28.
+**1. Fallback pages for Run A** (none logged as changed in the last 14 days in `seo/experiments.csv`, checked 2026-12-15). When section A
+has no eligible row for a locale, work down this list, then continue with sections B and C. "Position 50+" is not a reason to skip:
+- en: `/bible-memory-app` (60 impressions, pos 32.3; "verses app" pos 18.6), then `/best-christian-apps-iphone`
+  ("christian devotional app for iphone" pos 41, "christian iphone app" pos 51). Install-intent pages come first.
+- es: `/es/versiculos-biblicos/mujeres` ("versículos para mujeres con propósito" pos 54), then `/es/versiculos-biblicos/consuelo`
+  ("versiculos para la tristeza" pos 41), then `/es/versiculos-biblicos/jovenes` (47 impressions, pos 49.8).
+Re-check the 14-day rule before each edit. Same budget and same QA as HQ-1.
+**2. Count clicks per page, not per query.** `seo/rankings/history.csv` is split by query, and Search Console leaves rare queries out of that
+view. For 9 pages, 2026-11-14 to 12-12, it shows 2 clicks / 570 impressions, while the page-level baselines logged in
+`seo/experiments.csv` on 2026-12-14 add up to 33 clicks / 2,156 impressions. On 2026-12-29 judge HQ-1 on page-level totals if the run
+has them; if it only has query-level data, say so in the report and compare like with like.
+**Until:** same window as HQ-1 (decide 2026-12-29).
+
 ## Finished orders
 (none yet)
