@@ -10,10 +10,10 @@
   "locales": {
     "es": {
       "slug": "mujeres",
-      "title": "19 versículos de la Biblia para mujeres: valor y fe",
-      "description": "Versículos de la Biblia para mujeres: Débora, Rut, Ester, identidad, sabiduría y descanso. Reina-Valera 1909, con una reflexión breve en cada grupo.",
-      "h1": "Versículos de la Biblia para mujeres: identidad, fe, sabiduría y descanso",
-      "intro": "¿Qué versículos de la Biblia sirven para una mujer? Los que muestran cómo Dios trató a las mujeres de la Escritura y lo que dice de ti. Aquí hay diecinueve textos en cuatro grupos: mujeres que Dios usó, identidad y valor, sabiduría para el día a día, y descanso. Puedes leerlos con calma, guardar uno en el celular o compartirlo con tu mamá, tu hermana o una amiga. Todo está en la Reina-Valera 1909.",
+      "title": "Versículos para mujeres: 22 textos de fe y propósito",
+      "description": "Versículos para mujeres con propósito, valor y descanso: Débora, Rut, Ester y más. 22 textos en Reina-Valera 1909 con una reflexión en cada grupo.",
+      "h1": "Versículos para mujeres: propósito, identidad, fe y descanso",
+      "intro": "Los mejores versículos de la Biblia para mujeres son los que muestran cómo Dios usó a mujeres como Débora, Rut y Ester, y lo que dice de tu identidad y tu propósito. Aquí tienes 22 textos en cinco grupos, en Reina-Valera 1909. Léelos con calma, guarda uno en el celular o compártelo con tu mamá, tu hermana o una amiga.",
       "published": "2026-11-21",
       "updated": "2026-11-21",
       "groups": [
@@ -42,6 +42,15 @@
           ]
         },
         {
+          "heading": "Versículos para mujeres con propósito",
+          "reflection": "Efesios 2 lo escribe Pablo a creyentes, y dice que fueron creados en Cristo para buenas obras que Dios preparó de antemano. El Salmo 138 es una oración de David, que confía en que Jehová cumplirá su propósito en él. Proverbios 19:21 reconoce que el corazón hace muchos planes, pero permanece el consejo de Jehová. Juntos invitan a buscar tu propósito con humildad, un paso a la vez, sin exigirte tenerlo todo claro hoy.",
+          "refs": [
+            "Ephesians 2:10",
+            "Psalms 138:8",
+            "Proverbs 19:21"
+          ]
+        },
+        {
           "heading": "Sabiduría y servicio en el día a día",
           "reflection": "La sabiduría bíblica se nota en lo cotidiano: cómo hablas, a quién ayudas y qué enseñas. Proverbios 31 abre diciendo que son palabras que la madre del rey Lemuel le enseñó, y después describe a una mujer fuerte con un poema. Ahí aparecen su generosidad con el pobre, su fortaleza y su manera de hablar con sabiduría. En Hechos, Priscila y su esposo Aquila escucharon a Apolos y le explicaron con más detalle el camino de Dios.",
           "refs": [
@@ -62,6 +71,10 @@
         }
       ],
       "faq": [
+        {
+          "q": "¿Qué versículos hablan del propósito de una mujer?",
+          "a": "Efesios 2:10 dice que Dios preparó buenas obras para quienes están en Cristo. Salmo 138:8 confía en que Jehová cumplirá su propósito. Proverbios 19:21 completa el grupo de propósito, y Ester 4:14 aparece en el grupo de mujeres que Dios usó."
+        },
         {
           "q": "¿Qué versículo de la Biblia es bueno para una mujer que se siente sin valor?",
           "a": "Génesis 1:27 es un buen punto de partida: enseña que Dios creó al ser humano a su imagen. Lucas 13:12-13 muestra cómo Jesús se detuvo ante una mujer que sufría y la llamó. Ambos textos están en el grupo de identidad de esta página."
