@@ -96,12 +96,12 @@
     },
     "es": {
       "slug": "consuelo",
-      "title": "16 versículos bíblicos de consuelo para días de tristeza",
-      "description": "16 textos de la Biblia (Reina-Valera 1909) para cuando lloras, estás de duelo o te sientes solo, en cuatro grupos con una reflexión breve.",
-      "h1": "Versículos bíblicos de consuelo para cuando el corazón duele",
-      "intro": "Los versículos de consuelo son pasajes de la Biblia que recuerdan que Dios está cerca de quien sufre, que no olvida sus lágrimas y que promete un día sin llanto. Aquí tienes dieciséis, en cuatro grupos: Dios cerca del quebrantado, el Dios que acompaña, lágrimas con esperanza y cómo acompañar a otro que llora. Escoge el grupo que se parezca a tu día y léelo despacio, con una oración corta al final. Si estás de duelo por alguien que murió, no cargues solo con eso: busca a tu familia, a tu pastor o a un consejero.",
+      "title": "Versículos de consuelo: 20 textos bíblicos para el dolor",
+      "description": "Versículos de consuelo de la Biblia (Reina-Valera 1909): 20 textos, con salmos de consolación, para cuando lloras, sufres una pérdida o te sientes solo.",
+      "h1": "Versículos de consuelo: palabras de la Biblia para cuando el corazón duele",
+      "intro": "Los versículos de consuelo más usados son el Salmo 34:18, 2 Corintios 1:3-4 y Apocalipsis 21:4: dicen que Dios está cerca de quien sufre y que enjugará toda lágrima. Aquí tienes veinte textos en cinco grupos, con salmos de consolación incluidos. Escoge el grupo que se parezca a tu día y léelo despacio, con una oración corta al final. Si estás de duelo, no cargues solo: busca a tu familia, a tu pastor o a un consejero.",
       "published": "2026-11-03",
-      "updated": "2026-11-03",
+      "updated": "2026-12-16",
       "groups": [
         {
           "heading": "Dios está cerca de los quebrantados",
@@ -121,6 +121,16 @@
             "Psalms 23:4",
             "Isaiah 66:13",
             "Isaiah 49:15-16"
+          ]
+        },
+        {
+          "heading": "Salmos de consolación",
+          "reflection": "Los salmos son oraciones de personas que sufrían de verdad, y varios usan la palabra consolar. El autor del Salmo 94 llena su mente de preocupaciones, y aun así dice que las consolaciones de Dios alegraban su alma. El Salmo 119 pide que la misericordia de Dios venga a consolar. En el Salmo 71, un anciano que ha visto muchas angustias confía en que Dios volverá a consolarlo. Puedes orar estas mismas palabras como tuyas, aunque no tengas más que una frase.",
+          "refs": [
+            "Psalms 94:19",
+            "Psalms 119:76",
+            "Psalms 71:20-21",
+            "Psalms 86:17"
           ]
         },
         {
@@ -146,20 +156,20 @@
       ],
       "faq": [
         {
+          "q": "¿Qué salmos sirven como palabras de consuelo?",
+          "a": "El Salmo 23 y el 34:18 son los más conocidos. Para consolación puntual, lee el Salmo 94:19, el 119:76 y el 71:20-21, que hablan de Dios consolando. Si lo que sientes es tristeza profunda, también tenemos una página de versículos para la tristeza."
+        },
+        {
           "q": "¿Qué versículo de la Biblia sirve para consolar a alguien?",
           "a": "El Salmo 34:18 es de los más usados, porque dice que Jehová está cercano a los quebrantados de corazón. También ayudan 2 Corintios 1:3-4 y Apocalipsis 21:4. Acompaña el versículo con tu presencia, más que con muchas palabras."
         },
         {
-          "q": "¿Qué versículo se puede leer cuando muere un ser querido?",
-          "a": "1 Tesalonicenses 4:13-14 fue escrito justo para creyentes en duelo, y habla de esperanza en la resurrección. El Salmo 23:4 y Apocalipsis 21:4 también suelen leerse en velorios y misas. No hay prisa: el duelo toma tiempo."
+          "q": "¿Cuál es un buen versículo de consuelo corto para enviar por celular?",
+          "a": "Salmo 34:18 o Isaías 66:13 caben en un mensaje y se entienden solos. Agrega una línea tuya, como «estoy orando por ti». Si la persona perdió a un ser querido, 1 Tesalonicenses 4:13-14 le habla directamente."
         },
         {
           "q": "¿Qué hago si leo la Biblia y sigo triste?",
           "a": "Es normal. Los salmistas lloraron y preguntaron «¿hasta cuándo?» ante Dios. Léelo despacio, cuéntale a Dios cómo te sientes y habla con alguien de confianza. Si la tristeza no se va o te cuesta funcionar, busca ayuda profesional."
-        },
-        {
-          "q": "¿Qué versión de la Biblia se usa en esta página?",
-          "a": "Los textos se toman de la Reina-Valera 1909, que es de dominio público. Su lenguaje es antiguo, pero puedes comparar con la versión que uses en tu iglesia."
         }
       ]
     },
