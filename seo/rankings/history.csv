@@ -1074,8 +1074,6 @@ date,locale,keyword,position,clicks,impressions,page,country
 2026-12-04,zh-hant,聖經金句祝福,57.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,twn
 2026-12-04,zh-hant,聖經靈修,86.0,0,1,https://bibleversealarm.com/zh-hant/lingxiu-shi-shenme,hkg
 2026-12-04,zh-hant,詩篇金句,76.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/key-verses,hkg
-2026-12-09,zh-hans,基督教祝福金句,9.0,1,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,sgp
-2026-12-13,zh-hans,圣经祝福金句,7.0,1,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,chn
 2026-12-05,en,alarm bible app,23.0,0,1,https://bibleversealarm.com/best-christian-apps-iphone,usa
 2026-12-05,en,alarm bible app,22.0,0,1,https://bibleversealarm.com/bible-memory-app,usa
 2026-12-05,es,ayunar en la biblia,74.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/ayuno,gtm
@@ -1120,6 +1118,8 @@ date,locale,keyword,position,clicks,impressions,page,country
 2026-12-05,zh-hans,聖經祝福金句,78.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,twn
 2026-12-05,zh-hant,聖經祝福金句,56.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,twn
 2026-12-05,ko,환자 에게 힘이 되는 말씀,43.0,0,1,https://bibleversealarm.com/ko/seonggu/hwanja-wiro,kor
+2026-12-09,zh-hans,基督教祝福金句,9.0,1,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,sgp
+2026-12-13,zh-hans,圣经祝福金句,7.0,1,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,chn
 2026-12-06,es,ayuno en la biblia,71.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/ayuno,ecu
 2026-12-06,es,ayuno y oracion versiculo,71.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/ayuno,mex
 2026-12-06,en,bible reminder app,40.0,0,1,https://bibleversealarm.com/bible-memory-app,usa
@@ -1454,6 +1454,7 @@ date,locale,keyword,position,clicks,impressions,page,country
 2026-12-14,en,bible verse about grief and loss,96.0,0,1,https://bibleversealarm.com/bible-verses-about/grief,usa
 2026-12-14,en,bible verses for grief,90.5,0,2,https://bibleversealarm.com/bible-verses-about/grief,usa
 2026-12-14,en,bible verses of grief and loss,89.0,0,1,https://bibleversealarm.com/bible-verses-about/grief,usa
+2026-12-14,es,biblia palabras de consuelo,76.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/consuelo,usa
 2026-12-14,en,christian devotional app for iphone,38.0,0,1,https://bibleversealarm.com/best-christian-apps-iphone,usa
 2026-12-14,en,christian iphone app,66.0,0,1,https://bibleversealarm.com/best-christian-apps-iphone,usa
 2026-12-14,es,frases biblicas de bendicion,57.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,mex
@@ -1470,6 +1471,7 @@ date,locale,keyword,position,clicks,impressions,page,country
 2026-12-14,es,versículo de bendición,44.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,per
 2026-12-14,es,versículo de consuelo,76.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/consuelo,gtm
 2026-12-14,es,versículo para la tristeza,78.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/tristeza,ven
+2026-12-14,es,versículos bíblicos para empezar la mañana,76.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/para-la-manana,arg
 2026-12-14,es,versículos de bendición,39.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,slv
 2026-12-14,zh-hans,不要憂慮經文,8.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/tomorrow-worry,hkg
 2026-12-14,zh-hant,信心的經文,10.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/faith,twn
@@ -1487,6 +1489,7 @@ date,locale,keyword,position,clicks,impressions,page,country
 2026-12-14,zh-hans,洗禮祝福金句,55.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,hkg
 2026-12-14,zh-hant,洗禮祝福金句,13.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,hkg
 2026-12-14,zh-hant,洗禮祝福金句,42.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,hkg
+2026-12-14,zh-hant,焦慮 經文,17.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/anxiety,twn
 2026-12-14,zh-hant,祝福禱告,38.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,twn
 2026-12-14,zh-hans,祝福禱告經文,6.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,chn
 2026-12-14,zh-hant,聖經金句,39.5,0,2,https://bibleversealarm.com/zh-hant/jingwen/blessing,hkg
@@ -1495,3 +1498,44 @@ date,locale,keyword,position,clicks,impressions,page,country
 2026-12-14,zh-hant,靈修七星步,10.0,0,1,https://bibleversealarm.com/zh-hant/lingxiu-qixingbu,twn
 2026-12-14,ko,성탄절 성경구절,40.0,0,4,https://bibleversealarm.com/ko/seonggu/seongtanjeol,kor
 2026-12-14,ko,오늘의 말씀 뽑기,9.0,0,5,https://bibleversealarm.com/ko/seonggu/daily-verse-draw,kor
+2026-12-15,en,bible alarm,10.0,0,1,https://bibleversealarm.com/what-is-a-bible-verse-alarm,usa
+2026-12-15,en,bible alarm,8.0,0,1,https://bibleversealarm.com/what-is-a-bible-verse-alarm,vnm
+2026-12-15,en,bible alarm app,20.0,0,1,https://bibleversealarm.com/best-christian-apps-iphone,usa
+2026-12-15,en,bible alarm app,19.0,0,1,https://bibleversealarm.com/bible-memory-app,usa
+2026-12-15,en,bible alarm app,18.0,0,1,https://bibleversealarm.com/morning-devotional-app,usa
+2026-12-15,en,bible scriptures on grief,95.0,0,1,https://bibleversealarm.com/bible-verses-about/grief,usa
+2026-12-15,en,bible verse about grief,69.0,0,1,https://bibleversealarm.com/bible-verses-about/grief,usa
+2026-12-15,en,bible verses about grief,91.0,0,1,https://bibleversealarm.com/bible-verses-about/grief,usa
+2026-12-15,en,bible verses mourning,73.0,0,1,https://bibleversealarm.com/bible-verses-about/grief,usa
+2026-12-15,en,christian alarm clock,11.0,0,1,https://bibleversealarm.com/christian-alarm-clock,usa
+2026-12-15,en,christian devotional app for iphone,60.0,0,1,https://bibleversealarm.com/best-christian-apps-iphone,usa
+2026-12-15,en,christian iphone app,56.0,0,1,https://bibleversealarm.com/best-christian-apps-iphone,usa
+2026-12-15,es,citas biblicas de cumpleaños,33.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,mex
+2026-12-15,es,palabra de dios para una mujer triste,65.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/tristeza,mex
+2026-12-15,en,scripture for grief and loss,87.0,0,1,https://bibleversealarm.com/bible-verses-about/grief,usa
+2026-12-15,es,textos biblicos de bendicion,76.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,usa
+2026-12-15,es,versiculos de la biblia de cumpleaños,64.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,mex
+2026-12-15,es,versiculos para bendecir,48.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,usa
+2026-12-15,es,versículo de consuelo,79.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/consuelo,arg
+2026-12-15,es,versículos de consuelo,69.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/consuelo,arg
+2026-12-15,zh-hans,不要為明天憂慮金句,9.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/tomorrow-worry,gbr
+2026-12-15,zh-hant,受洗祝福金句,9.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,mac
+2026-12-15,zh-hant,圣经 金 句,88.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/key-verses,usa
+2026-12-15,zh-hans,圣经金句祝福,10.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,can
+2026-12-15,zh-hans,圣经金句祝福,15.0,0,2,https://bibleversealarm.com/zh-hans/jingwen/blessing,hkg
+2026-12-15,zh-hant,圣经金句祝福,41.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,hkg
+2026-12-15,zh-hans,坚固信心的经文,10.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/faith,sgp
+2026-12-15,zh-hant,基督教喪禮慰問語,41.3,0,3,https://bibleversealarm.com/zh-hant/jingwen/condolence,hkg
+2026-12-15,zh-hant,基督教安慰死者家屬的話,32.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/condolence,twn
+2026-12-15,zh-hant,感恩经文,17.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/gratitude,sgp
+2026-12-15,zh-hant,每日經文分享,9.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/daily-share,twn
+2026-12-15,zh-hans,经文分享,5.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/daily-share,can
+2026-12-15,zh-hant,聖經金句平安,11.0,0,2,https://bibleversealarm.com/zh-hant/jingwen/peace,hkg
+2026-12-15,zh-hans,聖經金句祝福,28.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,hkg
+2026-12-15,zh-hant,聖經金句祝福,45.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,hkg
+2026-12-15,zh-hant,聖經靈修,81.0,0,2,https://bibleversealarm.com/zh-hant/lingxiu-shi-shenme,hkg
+2026-12-15,zh-hant,還有其他的嗎,2.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/comfort,twn
+2026-12-15,ko,두려울때 성경구절,79.0,0,1,https://bibleversealarm.com/ko/seonggu/bulan,kor
+2026-12-15,ko,성경 암송,42.0,0,1,https://bibleversealarm.com/ko/seonggu/seonggyeong-amsong-gujeol,kor
+2026-12-15,ko,오늘의 말씀 뽑기,6.7,0,3,https://bibleversealarm.com/ko/seonggu/daily-verse-draw,kor
+2026-12-15,ko,오늘의 말씀뽑기,10.0,0,2,https://bibleversealarm.com/ko/seonggu/daily-verse-draw,kor
