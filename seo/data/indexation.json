@@ -63,9 +63,9 @@
   "checked": "2026-12-17"
  },
  "https://bibleversealarm.com/bible-verse-alarm-vs-alarmy": {
-  "verdict": "NEUTRAL",
-  "coverage": "URL is unknown to Google",
-  "lastCrawl": null,
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-12-17T07:34:26Z",
   "firstSeen": "2026-11-25",
   "checked": "2026-12-17"
  },
@@ -98,9 +98,9 @@
   "checked": "2026-12-17"
  },
  "https://bibleversealarm.com/prayer-reminder-app-christian": {
-  "verdict": "NEUTRAL",
-  "coverage": "URL is unknown to Google",
-  "lastCrawl": null,
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-12-17T17:36:08Z",
   "firstSeen": "2026-12-14",
   "checked": "2026-12-17"
  },
@@ -226,7 +226,7 @@
  "https://bibleversealarm.com/bible-verses-about/healing": {
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-11-15T13:15:37Z",
+  "lastCrawl": "2026-12-17T07:37:06Z",
   "firstSeen": "2026-11-08",
   "checked": "2026-12-17"
  },
@@ -259,9 +259,9 @@
   "checked": "2026-12-17"
  },
  "https://bibleversealarm.com/bible-verses-about/loneliness": {
-  "verdict": "NEUTRAL",
-  "coverage": "URL is unknown to Google",
-  "lastCrawl": null,
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-12-17T17:17:16Z",
   "firstSeen": "2026-11-10",
   "checked": "2026-12-17"
  },
@@ -483,9 +483,9 @@
   "checked": "2026-12-17"
  },
  "https://bibleversealarm.com/es/versiculos-biblicos/miedo": {
-  "verdict": "NEUTRAL",
-  "coverage": "URL is unknown to Google",
-  "lastCrawl": null,
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-12-17T21:46:31Z",
   "firstSeen": "2026-11-07",
   "checked": "2026-12-17"
  },
@@ -520,7 +520,7 @@
  "https://bibleversealarm.com/es/versiculos-biblicos/sanidad": {
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-11-14T19:21:00Z",
+  "lastCrawl": "2026-12-17T00:59:45Z",
   "firstSeen": "2026-11-10",
   "checked": "2026-12-17"
  },
@@ -1092,9 +1092,9 @@
   "checked": "2026-12-17"
  },
  "https://bibleversealarm.com/zh-hans/jingwen/encourage-the-sick": {
-  "verdict": "NEUTRAL",
-  "coverage": "URL is unknown to Google",
-  "lastCrawl": null,
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-12-17T22:46:10Z",
   "firstSeen": "2026-11-10",
   "checked": "2026-12-17"
  },
@@ -1136,7 +1136,7 @@
  "https://bibleversealarm.com/zh-hans/jingwen/grief": {
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-12-05T14:18:54Z",
+  "lastCrawl": "2026-12-16T08:27:32Z",
   "firstSeen": "2026-11-15",
   "checked": "2026-12-17"
  },
@@ -1260,9 +1260,9 @@
   "checked": "2026-12-17"
  },
  "https://bibleversealarm.com/zh-hans/jingwen/youth": {
-  "verdict": "NEUTRAL",
-  "coverage": "URL is unknown to Google",
-  "lastCrawl": null,
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-12-17T19:48:35Z",
   "firstSeen": "2026-11-11",
   "checked": "2026-12-17"
  },
@@ -1374,7 +1374,7 @@
  "https://bibleversealarm.com/zh-hant/jingwen/blessing": {
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-12-14T04:50:13Z",
+  "lastCrawl": "2026-12-17T12:37:51Z",
   "firstSeen": "2026-11-14",
   "checked": "2026-12-17"
  },
@@ -1400,9 +1400,9 @@
   "checked": "2026-12-17"
  },
  "https://bibleversealarm.com/zh-hant/jingwen/encourage-the-sick": {
-  "verdict": "NEUTRAL",
-  "coverage": "URL is unknown to Google",
-  "lastCrawl": null,
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-12-17T20:59:03Z",
   "firstSeen": "2026-11-10",
   "checked": "2026-12-17"
  },
