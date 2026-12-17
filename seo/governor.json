@@ -31,19 +31,19 @@
       "derived_from": "zh-hant",
       "status": "follows zh-hant",
       "published": 44,
-      "indexed": 25,
-      "indexation_rate": 0.57
+      "indexed": 26,
+      "indexation_rate": 0.59
     },
     "ko": {
       "new_pages_per_day": 1,
       "optimizations_per_day": 2,
       "status": "grow",
-      "published": 44,
+      "published": 45,
       "indexed": 29,
-      "indexation_rate": 0.66
+      "indexation_rate": 0.64
     }
   },
-  "indexation_updated": "2026-12-16",
+  "indexation_updated": "2026-12-17",
   "history": [
     {
       "date": "2026-10-22",

@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 3,
  "suggestions": {
   "versículos de la biblia para reflexionar": {
    "seed": "versículos de la biblia para",
@@ -2940,7 +2940,8 @@
   "versículos bíblicos de la mañana": {
    "seed": "versículos bíblicos de",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos bíblicos de la obediencia": {
@@ -4047,7 +4048,8 @@
   "textos bíblicos para agradecer a dios": {
    "seed": "textos bíblicos para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "textos bíblicos para alabar a dios": {
@@ -13201,7 +13203,8 @@
   "versiculos de la biblia para niñas": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "oración de la mañana de hoy martes 3 de noviembre": {
@@ -15421,6 +15424,38 @@
    "seed": "oración de la mañana",
    "markets": [
     "mx"
+   ]
+  },
+  "versículos de la biblia para motivar": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos de la biblia para orar por un enfermo": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versiculos biblicos de testimonio": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "textos bíblicos para evangelizar a una persona": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "textos bíblicos para hogar": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx",
+    "co"
    ]
   }
  }
