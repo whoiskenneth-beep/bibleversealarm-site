@@ -1,1 +1,25 @@
 date,engine,locale,prompt_id,mentioned,cited_url,competitors,notes
+2026-12-17,"chatgpt (web search, temporary + unpersonalized chat)",en,en01,n,,Shine|Bible Wake Up|Bible Alarm: Christian Clock,
+2026-12-17,"chatgpt (web search, temporary + unpersonalized chat)",en,en03,n,,WAKE with the Bible|AwakeWithFaith|Amen Clock,
+2026-12-17,"chatgpt (web search, temporary + unpersonalized chat)",en,en05,n,,YouVersion|Lectio 365|Glorify|Dwell|BibleProject|Echo Prayer,
+2026-12-17,"chatgpt (web search, temporary + unpersonalized chat)",es,es01,n,,WAKE with the Bible|Bible Wake Up|Bible Alarm: Daily Verse Alarm|Shine,
+2026-12-17,"chatgpt (web search, temporary + unpersonalized chat)",es,es03,n,,WAKE with the Bible|Bible Wake Up|AmenAlarm,
+2026-12-17,"chatgpt (web search, temporary + unpersonalized chat)",zh,zh01,n,,WAKE with the Bible|Bible Wake Up|AmenAlarm|Bible Alarm: Christian Clock,
+2026-12-17,"chatgpt (web search, temporary + unpersonalized chat)",zh,zh15,n,,WAKE with the Bible|Bible Wake Up|Amen Clock|Dawn|Bible Alarm (Android),
+2026-12-17,"chatgpt (web search, temporary + unpersonalized chat)",ko,ko01,n,,나만의 말씀|Bible Wake Up|Morning Word|WAKE with the Bible,
+2026-12-17,"google_ai_mode (signed in, may be personalized)",en,en01,y,bibleversealarm.com/morning-devotional-app,Rise in Grace|Shine|Bible Alarm: Wake Up with God,
+2026-12-17,"google_ai_mode (signed in, may be personalized)",en,en03,n,,Bible Wake|Bible Alarm: Wake Up with God|Shine|Christian Alarm Clock 2,
+2026-12-17,"google_ai_mode (signed in, may be personalized)",en,en05,n,,Lectio 365|Glorify|Hallow,
+2026-12-17,"google_ai_mode (signed in, may be personalized)",es,es01,n,,WakeVerse|BitBiblia|Alarma Biblia: Estudio Sagrado,
+2026-12-17,"google_ai_mode (signed in, may be personalized)",es,es03,n,,Bible Alarm: Wake Up with God,
+2026-12-17,"google_ai_mode (signed in, may be personalized)",zh,zh01,y,bibleversealarm.com/zh-hant/shengjing-naozhong,WAKE with the Bible|YouVersion,
+2026-12-17,"google_ai_mode (signed in, may be personalized)",zh,zh15,y,App Store listing,WAKE with the Bible|MorningManna|YouVersion,
+2026-12-17,"google_ai_mode (signed in, may be personalized)",ko,ko01,y,bibleversealarm.com/ko,Prayd|Drama Bible,
+2026-12-17,"bing_ai (Copilot Search page, stands in for Copilot)",en,en01,y,,Rise in Grace|Shine,ranked #1
+2026-12-17,"bing_ai (Copilot Search page, stands in for Copilot)",en,en03,n,,WAKE with the Bible|Christian Alarm Clock 2|Amen AM,
+2026-12-17,"bing_ai (Copilot Search page, stands in for Copilot)",en,en05,n,,Bible Alarm|YouVersion|Lectio 365|Glorify|Abide,
+2026-12-17,"bing_ai (Copilot Search page, stands in for Copilot)",es,es01,y,bibleversealarm.com,,ranked #1
+2026-12-17,"bing_ai (Copilot Search page, stands in for Copilot)",es,es03,y,bibleversealarm.com,Koum|Amen Clock,ranked #1
+2026-12-17,"bing_ai (Copilot Search page, stands in for Copilot)",zh,zh01,y,,Shine|WAKE with the Bible|Rise in Grace,brief mention only
+2026-12-17,"bing_ai (Copilot Search page, stands in for Copilot)",zh,zh15,n,,YouVersion|WeDevote,
+2026-12-17,"bing_ai (Copilot Search page, stands in for Copilot)",ko,ko01,error,,,"Bing error page twice, not counted"

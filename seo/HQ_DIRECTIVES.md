@@ -46,5 +46,42 @@ view. For 9 pages, 2026-11-14 to 12-12, it shows 2 clicks / 570 impressions, whi
 has them; if it only has query-level data, say so in the report and compare like with like.
 **Until:** same window as HQ-1 (decide 2026-12-29).
 
+### HQ-2: get named by ChatGPT (2026-12-17, HQ re-checks around 2027-01-16)
+Approved by Kenneth 2026-12-17 (relayed by Marketing HQ). **HQ-1 stays in charge until it is decided on 2026-12-29.**
+**Why:** on 2026-12-17 ChatGPT named us in 0 of 8 app prompts (en01, en03, en05, es01, es03, zh01, zh15, ko01), one run each.
+Google AI Mode named us in 4 of 8 and Bing's AI in 4 of 7. Rows are in `geo/manual.csv`. One run per prompt is a hint, not a trend.
+
+**What we confirmed (2026-12-17)**
+- Access is not the problem. Ten key pages answer 200 to the OAI-SearchBot and ChatGPT-User user agents, robots.txt allows both, and
+  ChatGPT itself opened `/christian-alarm-clock` and `/best-christian-apps-iphone` when asked.
+- ChatGPT read **old copies**: "Updated 2026-11-25" for a page changed 2026-12-14, and the pre-2026-12-16 H1 of the other.
+- Bing is not the problem: 93 pages in its index, no crawl errors. It also still shows the old `/christian-alarm-clock` title.
+- For "christian alarm clock app" on Bing, WAKE's page is the 2nd web result and ours is the 8th. Its title is "Christian Alarm Clock App
+  for iPhone and Android". Our title gained "App" only on 2026-12-14, and our H1 still lacks it.
+- Our homepage has about 90 words. Its title and H1 say neither "app", "iPhone" nor "Christian alarm clock".
+- At least two other apps are called "Bible Verse Alarm" or "Bible Verse Alarm Clock". Our own store name changes by country
+  (Mexico: "Alarma Bíblica: Dios Primero"; Taiwan: "經文鬧鐘：每天以神為先"; Korea: "성경 말씀 알람: 하나님 먼저"), and our pages don't mention those names.
+- WAKE is also on Android. We are iPhone only, and en03 and en05 don't say "iPhone".
+- Pages edited on 2026-12-15 and 2026-12-16 kept their old `updated` date.
+**What we are guessing:** that clearer wording, one clear identity and fresher copies will get us named. Not proven.
+
+**Fixes: existing pages only, no new pages in any language for this order, no extra slots.** An HQ-2 fix uses a normal optimization slot
+on a page that passes the 14-day rule in `seo/experiments.csv`. Log each one there with `HQ-2` in `change`.
+1. **Run A, next run: `/`** (`static/index.html`). It is also an eligible HQ-1 section A row ("bible verse alarm clock", pos 6.7).
+   Put "Christian alarm clock app for iPhone" in the title and description, and the `seo/entity.json` one-liner in the visible text.
+   Add a short plain section: what it is, how it stops, who it is for, iPhone only. Keep the hero H1, design and App Store link.
+2. **Run B, one per run:** `/zh-hant/shengjing-naozhong`, then `/ko/seonggyeong-allam-app`. Answer-first opening that matches zh01/zh15
+   and ko01, and one line giving the app's local App Store name.
+3. **Run A, es, after the HQ-1 fallback pages:** `/es/alarma-cristiana`, same treatment for es01/es03.
+4. **From 2026-12-28, after its experiment verdict:** `/christian-alarm-clock`. Put "app" in the H1 and make the opening answer en03 directly.
+5. **Every changed page, both runs, from now on:** set `updated` to the day of the edit. `/bible-memory-app` and
+   `/best-christian-apps-iphone` get theirs corrected at their next eligible edit, not before.
+Don't chase en05 ("Christian morning routine"): it is won by large devotional apps.
+Check every local store name against the live App Store page before writing it.
+**Limits:** QA, APP_FACTS, LICENSES, Pro caps and all RUN.md hard limits stand. Store listing changes, outreach, posting and accounts are
+Kenneth's to decide: recommend only.
+**Metric:** ChatGPT mentions on the same 8 prompts, baseline 0 of 8. Count our local store names as mentions too.
+**Report:** list HQ-2 fixes under "HQ orders" in the daily report.
+
 ## Finished orders
 (none yet)
