@@ -168,12 +168,12 @@
     },
     "es": {
       "slug": "fe",
-      "title": "16 versículos de la Biblia para fortalecer la fe",
-      "description": "Textos bíblicos para fortalecer la fe cuando dudas o te sientes débil: 16 citas en Reina-Valera 1909, en 4 grupos con una reflexión breve.",
-      "h1": "Versículos de la Biblia para fortalecer la fe",
-      "intro": "La fe se fortalece escuchando la Palabra de Dios y confiando en Él un día a la vez (Romanos 10:17). Aquí tienes 16 textos bíblicos en Reina-Valera 1909, en cuatro grupos: qué es la fe, qué hacer cuando es pequeña, cómo se fortalece en la prueba y cómo sostenerla cada día. Lee un grupo por día, despacio, y termina con una oración sencilla.",
+      "title": "Versículos sobre la fe: 16 textos de la Biblia",
+      "description": "Versículos de la Biblia sobre la fe: 16 citas en Reina-Valera 1909 con una reflexión breve para cuando dudas, pasas una prueba o quieres creer más.",
+      "h1": "Versículos de la Biblia sobre la fe",
+      "intro": "Los versículos sobre la fe más conocidos son Hebreos 11:1, Romanos 10:17 y 2 Corintios 5:7: la fe es confiar en lo que Dios dice y nace de oír su Palabra. Aquí tienes 16 textos en Reina-Valera 1909, en cuatro grupos, para leer uno por día.",
       "published": "2026-11-22",
-      "updated": "2026-11-22",
+      "updated": "2026-12-17",
       "groups": [
         {
           "heading": "¿Qué es la fe según la Biblia?",
@@ -232,6 +232,14 @@
         {
           "q": "¿Qué significa tener fe como un grano de mostaza?",
           "a": "En Mateo 17:20 y Lucas 17:6, Jesús usa la semilla de mostaza, muy pequeña, para decir que lo importante no es la cantidad de fe, sino confiar en Dios."
+        },
+        {
+          "q": "¿Qué dice Hebreos 11:1 sobre la fe?",
+          "a": "Hebreos 11:1 es el pasaje que define la fe: confiar en lo que Dios promete aunque todavía no lo veas. El capítulo 11 sigue con ejemplos de creyentes del Antiguo Testamento que vivieron así."
+        },
+        {
+          "q": "¿Dónde habla la Biblia de la fe?",
+          "a": "Sobre todo en el Nuevo Testamento. Hebreos 11 es el capítulo dedicado a la fe; Romanos 10:17 explica de dónde viene; Santiago 2:17 y Efesios 2:8-9 hablan de su fruto y su origen."
         }
       ]
     }
