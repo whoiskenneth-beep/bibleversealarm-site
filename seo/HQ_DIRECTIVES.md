@@ -83,5 +83,37 @@ Kenneth's to decide: recommend only.
 **Metric:** ChatGPT mentions on the same 8 prompts, baseline 0 of 8. Count our local store names as mentions too.
 **Report:** list HQ-2 fixes under "HQ orders" in the daily report.
 
+### HQ-2 update, 2026-12-18: a fixed queue, plus 2 how-to pages in buyers' own words
+**Why:** the 2026-12-17 runs read HQ-2 but did none of it. Run A optimized forgiveness and fe; Run B did nothing ("no 4-20 query").
+HQ-2 pages **do not need a position 4-20 query**. "No 4-20 query" or "no GSC data" is not a reason to skip them.
+Also, on 2026-12-18 an AI check using customers' own words scored 0 of 20. ChatGPT named no app in 7 of 8 answers, and Google linked articles,
+not apps. Our two how-to pages answer exactly these questions, but neither was cited.
+**Queue: each run does its next unfinished item first, in the run's own optimization slot.** HQ-1's extra en/es slot still goes to section A.
+If an item is done, take the next one. If a run skips an item, it must say why under "HQ orders".
+
+| Run | Locale | Page | Do |
+|---|---|---|---|
+| A | en | `/` (`static/index.html`) | HQ-2 fix 1 above (overdue since 2026-12-18) |
+| A | en | `/stop-checking-phone-first-thing` | buyer-words pass (below) |
+| A | en | `/how-to-read-the-bible-every-morning` | buyer-words pass (below) |
+| A | es | `/es/alarma-cristiana` | HQ-2 fix 3, after the HQ-1 es fallback list |
+| B | zh-hant | `/zh-hant/shengjing-naozhong` | HQ-2 fix 2 |
+| B | ko | `/ko/seonggyeong-allam-app` | HQ-2 fix 2 |
+
+Expected order: Run A on 2026-12-19 MYT does `/`, 2026-12-20 does `/stop-checking-phone-first-thing`, and 2026-12-21 does
+`/how-to-read-the-bible-every-morning`. Run B on 2026-12-18 MYT does `/zh-hant/shengjing-naozhong` and `/ko/seonggyeong-allam-app`.
+Run A is allowed 2 en optimizations per day, so `/` and the first how-to page may share a run.
+
+**Buyer-words pass (the two how-to pages):** use these customer sentences as H2 or FAQ questions where they read naturally, with light
+edits only (no stuffing; skip any that don't fit the page):
+- `/stop-checking-phone-first-thing`: "My phone goes straight to social media every morning. How do I read my Bible first instead?",
+  "How do I stop scrolling in bed and pray first thing in the morning?", "I hit snooze until I'm out of time. What helps?"
+- `/how-to-read-the-bible-every-morning`: "How can I start my day anchored in God's Word?", "How do I make a daily quiet time that actually
+  sticks?", "My time with God depends on my mood. How do I make it consistent?", "I'm a busy mom with no time for devotions in the morning. What helps?"
+Answer each one first in 40-60 words: a short, practical routine. Any statistic needs a named, dated source, never invented. Mention
+Bible Verse Alarm once or twice as one practical option, never as a pitch. Keep the rest of each page; set `updated`; log it in
+`seo/experiments.csv` with `HQ-2 buyer words` in `change` and baseline "not cited in 2026-12-18 buyer-words AI check (0/20)".
+**Metric for this part:** the same 10 buyer-words prompts (Marketing HQ keeps them), baseline 0 of 20, re-run with the ChatGPT check around 2027-01-16.
+
 ## Finished orders
 (none yet)
