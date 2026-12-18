@@ -1,4 +1,4 @@
-# SEO opportunities (2026-11-19 to 2026-12-16)
+# SEO opportunities (2026-11-20 to 2026-12-17)
 
 Generated daily by scripts/opportunities.mjs from Search Console data. Optimizations come from here, top first,
 for the run's own locales. Skip a row only if experiments.csv shows the same page was changed in the last 14 days.
@@ -7,19 +7,19 @@ for the run's own locales. Skip a row only if experiments.csv shows the same pag
 
 | Impr | Clicks | Pos | Locale | Query | Page |
 |---|---|---|---|---|---|
-| 32 | 0 | 15.5 | en | bible alarm app | /morning-devotional-app |
+| 31 | 0 | 15.7 | en | bible alarm app | /morning-devotional-app |
 | 26 | 0 | 7.4 | ko | 힘이 되는 짧은 성경구절 | /ko/seonggu/himi |
 | 25 | 0 | 10.4 | es | versiculo para dormir | /es/versiculos-biblicos/dormir |
-| 19 | 0 | 13.0 | zh-hant | 基督教祝福金句 | /zh-hant/jingwen/blessing |
-| 16 | 0 | 8.9 | ko | 오늘의 말씀 뽑기 | /ko/seonggu/daily-verse-draw |
+| 23 | 0 | 8.4 | ko | 오늘의 말씀 뽑기 | /ko/seonggu/daily-verse-draw |
+| 20 | 0 | 13.3 | zh-hant | 基督教祝福金句 | /zh-hant/jingwen/blessing |
 | 15 | 0 | 12.8 | es | versículo para dormir | /es/versiculos-biblicos/dormir |
 | 14 | 1 | 10.2 | zh-hant | 受洗祝福金句 | /zh-hant/jingwen/baptism |
-| 14 | 0 | 15.7 | es | versículos para dormir | /es/versiculos-biblicos/dormir |
+| 12 | 0 | 14.4 | es | versículos para dormir | /es/versiculos-biblicos/dormir |
 | 11 | 0 | 6.7 | en | bible verse alarm clock | / |
+| 11 | 1 | 8.1 | zh-hans | 基督教祝福金句 | /zh-hans/jingwen/blessing |
 | 11 | 0 | 14.7 | es | versiculos para dormir | /es/versiculos-biblicos/dormir |
-| 10 | 0 | 11.2 | zh-hans | 圣经金句祝福 | /zh-hans/jingwen/blessing |
-| 10 | 0 | 12.2 | zh-hant | 感恩節經文 | /zh-hant/jingwen/gratitude |
-| 9 | 1 | 7.0 | zh-hans | 基督教祝福金句 | /zh-hans/jingwen/blessing |
+| 9 | 0 | 13.4 | zh-hant | 感恩節經文 | /zh-hant/jingwen/gratitude |
+| 8 | 0 | 11.3 | zh-hans | 圣经金句祝福 | /zh-hans/jingwen/blessing |
 | 7 | 0 | 9.9 | zh-hant | 聖經金句平安 | /zh-hant/jingwen/peace |
 | 7 | 0 | 10.3 | es | versiculos de la biblia para dormir | /es/versiculos-biblicos/dormir |
 | 7 | 0 | 11.0 | zh-hant | 洗禮祝福經文 | /zh-hant/jingwen/baptism |
@@ -42,37 +42,37 @@ for the run's own locales. Skip a row only if experiments.csv shows the same pag
 
 | Impr | Pos | Locale | Page |
 |---|---|---|---|
-| 144 | 12.9 | es | /es/versiculos-biblicos/dormir |
-| 123 | 48.3 | es | /es/versiculos-biblicos/cumpleanos |
-| 114 | 54.5 | es | /es/versiculos-biblicos/bendicion |
-| 64 | 35.4 | zh-hant | /zh-hant/jingwen/condolence |
+| 143 | 12.8 | es | /es/versiculos-biblicos/dormir |
+| 122 | 48.0 | es | /es/versiculos-biblicos/cumpleanos |
+| 118 | 53.6 | es | /es/versiculos-biblicos/bendicion |
+| 65 | 36.1 | zh-hant | /zh-hant/jingwen/condolence |
 | 58 | 79.4 | es | /es/versiculos-biblicos/fe |
-| 57 | 32.8 | en | /bible-memory-app |
+| 55 | 32.7 | en | /bible-memory-app |
+| 50 | 81.0 | en | /bible-verses-about/grief |
 | 48 | 84.9 | en | /bible-verses-about/forgiveness |
-| 47 | 64.1 | es | /es/versiculos-biblicos/consuelo |
 | 47 | 49.8 | es | /es/versiculos-biblicos/jovenes |
 | 46 | 66.4 | es | /es/versiculos-biblicos/mujeres |
-| 45 | 82.4 | en | /bible-verses-about/grief |
-| 35 | 67.5 | en | /bible-verses-about/peace |
+| 45 | 65.7 | es | /es/versiculos-biblicos/consuelo |
+| 37 | 50.1 | en | /best-christian-apps-iphone |
 | 35 | 75.2 | es | /es/versiculos-biblicos/tristeza |
-| 35 | 49.9 | en | /best-christian-apps-iphone |
 | 34 | 73.3 | es | /es/versiculos-biblicos/hijos |
+| 33 | 19.7 | en | /christian-alarm-clock |
 
 ## C. Demand where our best page is below position 30: deepen that page, or plan a dedicated page if the intent differs
 
 | Impr | Best pos | Locale | Query | Best page |
 |---|---|---|---|---|
-| 13 | 38 | en | christian devotional app for iphone | /best-christian-apps-iphone |
+| 14 | 38 | en | christian devotional app for iphone | /best-christian-apps-iphone |
 | 11 | 54 | es | versículos para mujeres con propósito | /es/versiculos-biblicos/mujeres |
-| 10 | 51 | en | christian iphone app | /best-christian-apps-iphone |
+| 11 | 51 | en | christian iphone app | /best-christian-apps-iphone |
 | 9 | 50 | es | versiculos de fe | /es/versiculos-biblicos/fe |
 | 9 | 47 | zh-hant | 聖經靈修 | /zh-hant/lingxiu-shi-shenme |
 | 8 | 62 | es | versiculo sobre la tristeza | /es/versiculos-biblicos/consuelo |
 | 7 | 41 | es | versiculos para la tristeza | /es/versiculos-biblicos/consuelo |
 | 7 | 52 | es | textos biblicos cumpleaños | /es/versiculos-biblicos/cumpleanos |
-| 6 | 40 | zh-hant | 聖經金句 | /zh-hant/jingwen/blessing |
 | 6 | 47 | es | versiculo biblico para cumpleaños | /es/versiculos-biblicos/cumpleanos |
 | 6 | 34 | es | versículos para cumpleaños | /es/versiculos-biblicos/cumpleanos |
+| 6 | 40 | zh-hant | 聖經金句 | /zh-hant/jingwen/blessing |
 | 6 | 43 | es | versículo de cumpleaños | /es/versiculos-biblicos/cumpleanos |
 | 6 | 42 | es | versículo para cumpleaños | /es/versiculos-biblicos/cumpleanos |
 | 6 | 58 | es | versiculos para mujeres | /es/versiculos-biblicos/mujeres |

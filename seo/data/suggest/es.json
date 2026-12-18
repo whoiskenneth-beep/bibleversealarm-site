@@ -1,5 +1,5 @@
 {
- "cursor": 6,
+ "cursor": 9,
  "suggestions": {
   "versículos de la biblia para reflexionar": {
    "seed": "versículos de la biblia para",
@@ -15592,6 +15592,13 @@
   },
   "oración de la mañana viernes 23 de octubre del 2026": {
    "seed": "oración de la mañana",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos de fortaleza dios": {
+   "seed": "versículos de fortaleza",
    "markets": [
     "mx",
     "co"
