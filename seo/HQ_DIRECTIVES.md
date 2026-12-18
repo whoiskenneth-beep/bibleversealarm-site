@@ -4,7 +4,7 @@ Marketing HQ (`~/bva-marketing-hq`, Kenneth's command center) owns the business 
 100 paid subscriptions/month. It writes orders for this bot here. **Every run reads this file after STATE.md** and
 follows the active orders, inside the hard limits of RUN.md and the governor (orders never raise the Pro-plan caps,
 never override QA, APP_FACTS or LICENSES). If an order conflicts with those, skip it and say why in the daily report.
-Report progress on each active order in the daily report under "HQ orders".
+Report progress on **each** active order, by name (HQ-1, HQ-2, ...), in the daily report under "HQ orders": what was done or why it was skipped.
 
 ## Active orders
 
@@ -47,7 +47,7 @@ has them; if it only has query-level data, say so in the report and compare like
 **Until:** same window as HQ-1 (decide 2026-12-29).
 
 ### HQ-2: get named by ChatGPT (2026-12-17, HQ re-checks around 2027-01-16)
-Approved by Kenneth 2026-12-17 (relayed by Marketing HQ). **HQ-1 stays in charge until it is decided on 2026-12-29.**
+Approved by Kenneth 2026-12-17 (relayed by Marketing HQ). **HQ-2 is active now, for both runs, alongside HQ-1.** HQ-1 only decides what en/es do with the new-page slot until 2026-12-29; it does not block HQ-2.
 **Why:** on 2026-12-17 ChatGPT named us in 0 of 8 app prompts (en01, en03, en05, es01, es03, zh01, zh15, ko01), one run each.
 Google AI Mode named us in 4 of 8 and Bing's AI in 4 of 7. Rows are in `geo/manual.csv`. One run per prompt is a hint, not a trend.
 
@@ -88,6 +88,7 @@ Kenneth's to decide: recommend only.
 HQ-2 pages **do not need a position 4-20 query**. "No 4-20 query" or "no GSC data" is not a reason to skip them.
 Also, on 2026-12-18 an AI check using customers' own words scored 0 of 20. ChatGPT named no app in 7 of 8 answers, and Google linked articles,
 not apps. Our two how-to pages answer exactly these questions, but neither was cited.
+**2026-12-18 Run B skipped both items without a reason and did not mention HQ-2 (pages were eligible: no change in 14 days). Do them on the next Run B. `seo/RUN.md` §2.1 now puts this queue first.**
 **Queue: each run does its next unfinished item first, in the run's own optimization slot.** HQ-1's extra en/es slot still goes to section A.
 If an item is done, take the next one. If a run skips an item, it must say why under "HQ orders".
 
