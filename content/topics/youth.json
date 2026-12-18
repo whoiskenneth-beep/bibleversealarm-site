@@ -15,12 +15,12 @@
   "locales": {
     "es": {
       "slug": "jovenes",
-      "title": "Versículos para jóvenes: 19 textos bíblicos con reflexión",
-      "description": "Versículos para jóvenes de la Biblia (Reina-Valera 1909): ánimo si te subestiman, presión de amigos, decisiones y miedo, con reflexión breve.",
-      "h1": "Versículos bíblicos para jóvenes: ánimo, decisiones y valentía",
+      "title": "Versículos bíblicos para jóvenes: 19 textos con reflexión",
+      "description": "Versículos de la Biblia para jóvenes cristianos (Reina-Valera 1909): ánimo cuando te subestiman, presión de grupo, decisiones y valentía, con reflexión breve.",
+      "h1": "Versículos de la Biblia para jóvenes: ánimo, decisiones y valentía",
       "intro": "Los versículos para jóvenes más directos son 1 Timoteo 4:12, Salmo 119:9 y Eclesiastés 12:1: hablan de dar ejemplo, de vivir con pureza y de acordarse de Dios desde temprano. Abajo hay 19 textos bíblicos en cuatro grupos: cuando te subestiman, te presionan, no sabes qué camino tomar o te falta valor. Todos en Reina-Valera 1909.",
       "published": "2026-11-15",
-      "updated": "2026-11-25",
+      "updated": "2026-12-18",
       "groups": [
         {
           "heading": "Cuando te subestiman por tu edad",
@@ -57,10 +57,10 @@
         },
         {
           "heading": "Cuando sientes que no puedes con todo",
-          "reflection": "Tras la muerte de Moisés, Dios le dijo a Josué que fuera valiente, y la razón no era su talento sino que Dios iría con él. Isaías 40 se dirigió a un pueblo desterrado y cansado, y reconoce con franqueza que hasta los jóvenes se agotan; las fuerzas nuevas vienen de esperar en Dios. El Salmo 139 lleva a alabar a Dios por sus obras, y Juan, en su primera carta, les dice a los jóvenes que son fuertes porque la palabra de Dios permanece en ellos.",
+          "reflection": "Tras la muerte de Moisés, Dios le dijo a Josué que fuera valiente, y la razón no era su talento sino que Dios iría con él. Isaías 40 se dirigió a un pueblo desterrado y cansado, y reconoce con franqueza que hasta los jóvenes se agotan; las fuerzas nuevas vienen de esperar en Dios. Pablo escribe en Filipenses 4:13, desde la cárcel, que todo lo puede en Cristo que lo fortalece: la fuerza no es propia. Juan, en su primera carta, les dice a los jóvenes que son fuertes porque la palabra de Dios permanece en ellos.",
           "refs": [
             "Joshua 1:9",
-            "Psalms 139:14",
+            "Philippians 4:13",
             "Isaiah 40:30-31",
             "1 John 2:14"
           ]
@@ -76,6 +76,10 @@
           "a": "Proverbios 3:5-6 es una opción clásica: invita a confiar en Dios sin dejar de usar la cabeza. Si lo que necesita es ánimo, Josué 1:9 también funciona bien. Puedes escribirlo en una tarjeta o mandarlo por mensaje."
         },
         {
+          "q": "¿Qué versículos de la Biblia sirven para jóvenes cristianos?",
+          "a": "Para un joven cristiano, los más útiles suelen ser 1 Timoteo 4:12 (dar ejemplo), Salmo 119:9 (cómo mantener limpio el camino) y Proverbios 3:5-6 (confiar en Dios al decidir). Elige uno, apréndelo de memoria esta semana y repásalo cada mañana."
+        },
+        {
           "q": "¿Qué versículos hablan directamente a los jóvenes?",
           "a": "Los más directos son 1 Timoteo 4:12, Salmo 119:9, Eclesiastés 12:1 y 1 Juan 2:14. Los cuatro mencionan la juventud, y cada uno fue escrito en un contexto distinto: una carta pastoral, un salmo, un libro de sabiduría y una carta apostólica."
         },
@@ -86,6 +90,10 @@
         {
           "q": "¿Cómo puedo leer la Biblia todos los días siendo joven?",
           "a": "Empieza con un solo versículo y a la misma hora. Bible Verse Alarm es una app para iPhone cuya alarma suena hasta que completas un versículo que tú elegiste; así tu primer minuto del día es para la Palabra y no para las redes."
+        },
+        {
+          "q": "¿Qué versículo puedo compartir con un joven que se siente solo?",
+          "a": "Josué 1:9 es una buena opción: Dios promete estar con él dondequiera que vaya. Isaías 40:30-31 también ayuda, porque admite que hasta los jóvenes se cansan y señala dónde se renuevan las fuerzas."
         }
       ]
     },
