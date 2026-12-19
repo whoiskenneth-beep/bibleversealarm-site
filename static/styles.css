@@ -186,3 +186,11 @@ footer { background: #14112C; color: rgba(255, 255, 255, 0.6); padding: 34px 0; 
   .brand img { width: 30px; height: 30px; }
   .nav { height: 60px; }
 }
+
+/* Homepage about section */
+.about-home { padding: 56px 0; }
+.about-home h2 { font-size: 32px; margin: 8px 0 14px; }
+.about-home p, .about-home li { max-width: 720px; margin-bottom: 12px; }
+.about-home ul { padding-left: 22px; margin: 14px 0; }
+.about-home .about-link { color: var(--indigo); font-weight: 600; text-decoration: underline; }
+.about-home .about-date { font-size: 14px; color: var(--secondary); }
