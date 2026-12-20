@@ -233,12 +233,12 @@
     "es": {
       "slug": "alarma-cristiana",
       "nav": "Alarma cristiana",
-      "title": "Alarma cristiana con versículos para iPhone",
-      "description": "Bible Verse Alarm es una alarma cristiana para iPhone: sigue sonando hasta que completas un versículo de la Biblia Reina-Valera 1909.",
-      "h1": "Alarma cristiana con versículos: despierta con la Palabra de Dios",
-      "intro": "Bible Verse Alarm es una alarma cristiana para iPhone. Sigue sonando hasta que completas un versículo corto de la Biblia, para que tu primer minuto del día sea para la Palabra de Dios y no para el celular.",
+      "title": "Alarma cristiana con versículos para iPhone (app)",
+      "description": "Alarma cristiana con versículos para iPhone: Bible Verse Alarm («Alarma Bíblica: Dios Primero» en la App Store) suena hasta que completas un versículo.",
+      "h1": "Alarma cristiana con versículos para iPhone: despierta con la Palabra de Dios",
+      "intro": "Bible Verse Alarm es una alarma cristiana con versículos, solo para iPhone. En la App Store de México, España y Colombia la encuentras como «Alarma Bíblica: Dios Primero». Sigue sonando hasta que completas un versículo corto de la Biblia, para que tu primer minuto del día sea para la Palabra de Dios y no para el celular.",
       "published": "2026-10-23",
-      "updated": "2026-10-23",
+      "updated": "2026-12-20",
       "sections": [
         {
           "heading": "¿Cómo funciona una alarma cristiana con versículos?",
@@ -257,15 +257,43 @@
           ]
         },
         {
-          "heading": "¿Cómo me ayuda a aprender versículos de memoria?",
-          "body": "Como tú mismo armas cada versículo, lo repites y se te queda. En la pestaña Verses se guardan los versículos con los que has despertado, junto con escenas que se desbloquean cuando te levantas. En la pestaña Practice puedes repasar cualquier versículo cuando quieras.",
-          "refs": [
-            "Psalms 119:11"
+          "heading": "¿Puedo elegir los versículos y practicarlos?",
+          "body": "Sí. Cada alarma tiene sus propios versículos, que eliges en el editor de la alarma; puedes poner los que estás meditando por temporada. Como armas o escribes cada versículo tú mismo, pasas por cada palabra. Es una alarma, no un curso de memorización. En la pestaña Verses están las escenas que desbloqueas al despertar, y en la pestaña Practice puedes repasar versículos cuando quieras."
+        },
+        {
+          "heading": "¿Para quién es y qué limitaciones tiene?",
+          "body": "Es para ti si lo primero que haces al apagar la alarma es abrir redes sociales, si duermes profundo y silencias las alarmas normales, o si quieres que tu primer minuto sea para la Palabra. Puede que no sea lo tuyo en estos casos:\n\n\nUsas Android: por ahora es solo para iPhone.\n\nQuieres apagarla con un toque: hay que completar el versículo.\n\nBuscas planes de lectura o una Biblia completa: esta app es una alarma; para leer más, úsala junto con otra app bíblica.\n\nPrecio: la descarga es gratis y el uso completo requiere una suscripción; la App Store muestra el precio actual.",
+          "table": [
+            [
+              "",
+              "Bible Verse Alarm",
+              "Alarma normal"
+            ],
+            [
+              "Cómo se apaga",
+              "Completando un versículo corto",
+              "Con un toque"
+            ],
+            [
+              "Lo primero que lees",
+              "La Escritura",
+              "Lo que abras después"
+            ],
+            [
+              "Silencio / Concentración",
+              "Suena (AlarmKit de Apple)",
+              "Depende de la configuración"
+            ],
+            [
+              "Plataforma",
+              "Solo iPhone",
+              "Depende del celular"
+            ]
           ]
         },
         {
           "heading": "¿Qué Biblia usa y qué más debo saber?",
-          "body": "En español usa la Reina-Valera 1909, guardada en el celular, así que funciona sin internet. No necesitas cuenta ni inicio de sesión. La app sigue el idioma de tu iPhone y admite Compartir en familia. Por ahora es solo para iPhone."
+          "body": "En español usa la Reina-Valera 1909, guardada en el celular, así que funciona sin internet. No necesitas cuenta ni inicio de sesión. La app sigue el idioma de tu iPhone y admite Compartir en familia. Busca «Alarma Bíblica: Dios Primero» en la App Store. Su creador es Kenneth Foo, desarrollador independiente en Malasia; más en [Acerca de](/es/acerca-de)."
         }
       ],
       "faq": [
@@ -274,16 +302,40 @@
           "a": "Sí. Bible Verse Alarm sigue sonando hasta que completas un versículo corto, ya sea armándolo palabra por palabra o escribiéndolo. Es una app para iPhone disponible en la App Store."
         },
         {
-          "q": "¿Suena si mi iPhone está en silencio?",
+          "q": "¿Cómo se llama la app en la App Store en español?",
+          "a": "Se llama «Alarma Bíblica: Dios Primero» en las tiendas de México, España y Colombia. Su nombre general es Bible Verse Alarm. Es solo para iPhone."
+        },
+        {
+          "q": "¿Suena si mi iPhone está en Silencio o en Concentración?",
           "a": "Sí. Usa AlarmKit de Apple, así que suena aunque el iPhone esté en modo Silencio o en un modo de Concentración."
         },
         {
-          "q": "¿Qué versión de la Biblia en español incluye?",
-          "a": "Incluye la Reina-Valera 1909. El texto está guardado en el celular y funciona sin conexión a internet."
+          "q": "¿Necesita cuenta o internet?",
+          "a": "No. No hay cuenta ni inicio de sesión, y la Biblia está guardada en tu iPhone, así que las alarmas y los versículos funcionan sin conexión."
         },
         {
           "q": "¿Hay alarma cristiana para Android?",
           "a": "Todavía no. Por ahora Bible Verse Alarm solo está disponible para iPhone, en la App Store."
+        },
+        {
+          "q": "¿Es gratis o necesito suscripción?",
+          "a": "La descarga es gratis y el uso completo requiere una suscripción. La App Store muestra el precio actual en tu país."
+        },
+        {
+          "q": "¿Funciona con Compartir en familia?",
+          "a": "Sí, la app admite Compartir en familia de Apple."
+        },
+        {
+          "q": "¿En qué se diferencia de una alarma normal?",
+          "a": "Una alarma normal se apaga con un toque. Esta sigue sonando hasta que completas un versículo corto, así que lo primero que lees al despertar es la Escritura."
+        },
+        {
+          "q": "¿Puedo elegir los versículos con los que despierto?",
+          "a": "Sí. Cada alarma tiene sus propios versículos, que eliges en el editor de la alarma, y puedes cambiarlos cuando quieras."
+        },
+        {
+          "q": "¿Qué versión de la Biblia en español incluye?",
+          "a": "Incluye la Reina-Valera 1909. El texto está guardado en el celular y funciona sin conexión a internet."
         }
       ]
     },
