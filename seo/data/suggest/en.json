@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 3,
  "suggestions": {
   "bible verses about love": {
    "seed": "bible verses about",
@@ -14733,6 +14733,90 @@
   },
   "verse of the day today catholic": {
    "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "what bible verse about": {
+   "seed": "bible verses about",
+   "markets": [
+    "us"
+   ]
+  },
+  "what bible verse about faith": {
+   "seed": "bible verses about",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for baby boy": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for december": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for exams": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for healing sickness": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for kids at christmas": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for quick financial breakthrough": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "what bible verses for thanksgiving": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "what bible verses for christmas": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "best bible verses for christmas cards": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verse alarm app": {
+   "seed": "bible verse alarm",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verse warning about communion": {
+   "seed": "bible verse alarm",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verse for watchman": {
+   "seed": "bible verse alarm",
    "markets": [
     "us"
    ]

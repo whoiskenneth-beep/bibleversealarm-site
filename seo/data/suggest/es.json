@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 3,
  "suggestions": {
   "versículos de la biblia para reflexionar": {
    "seed": "versículos de la biblia para",
@@ -255,7 +255,8 @@
   "versículos de la biblia para bendecir el hogar": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versículos de la biblia para buenas noches": {
@@ -4461,7 +4462,8 @@
   "textos bíblicos para felicitar a alguien en su cumpleaños": {
    "seed": "textos bíblicos para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "textos bíblicos para fortalecer el alma": {
@@ -11867,7 +11869,8 @@
   "versículos de la biblia para mi pareja": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versículos de la biblia para momentos de angustia": {
@@ -14406,7 +14409,8 @@
   "textos bíblicos para mis hijos": {
    "seed": "textos bíblicos para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "textos bíblicos para navidad": {
@@ -14994,7 +14998,8 @@
   "textos bíblicos para matrimonio cristiano": {
    "seed": "textos bíblicos para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "textos bíblicos para recaudar la ofrenda": {
@@ -15599,6 +15604,159 @@
   },
   "versiculos de fortaleza dios": {
    "seed": "versículos de fortaleza",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos de la biblia para ganadores": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos de la biblia para hogares": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos de la biblia para orar por los presos": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "versículos de la biblia para orar por los niños": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos de la biblia para una hija": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "versículos de la biblia para compartir por whatsapp": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "mejores versiculos de la biblia para parejas": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos biblicos kawaii": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos bíblicos de las promesas de dios": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "co"
+   ]
+  },
+  "versiculos biblicos de temor a dios": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos biblicos de un corazon agradecido": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos bíblicos para foto de perfil de whatsapp": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos biblicos de fe y confianza en dios": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos bíblicos🙏.zip": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "mejores versiculos biblicos para deportistas": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "textos bíblicos para cultos evangelísticos": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "co"
+   ]
+  },
+  "textos bíblicos para echar fuera demonios": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "co"
+   ]
+  },
+  "textos bíblicos para la pérdida de un bebé": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "textos bíblicos para los ancianos": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "co"
+   ]
+  },
+  "textos biblicos para invitacion de xv años": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "textos biblicos para copiar y pegar": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos y textos bíblicos para abrir un servicio": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos y textos bíblicos para cumpleaños": {
+   "seed": "textos bíblicos para",
    "markets": [
     "mx",
     "co"

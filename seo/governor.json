@@ -24,8 +24,8 @@
       "optimizations_per_day": 2,
       "status": "grow",
       "published": 44,
-      "indexed": 32,
-      "indexation_rate": 0.73
+      "indexed": 33,
+      "indexation_rate": 0.75
     },
     "zh-hans": {
       "derived_from": "zh-hant",
@@ -39,11 +39,11 @@
       "optimizations_per_day": 2,
       "status": "grow",
       "published": 45,
-      "indexed": 29,
-      "indexation_rate": 0.64
+      "indexed": 30,
+      "indexation_rate": 0.67
     }
   },
-  "indexation_updated": "2026-12-19",
+  "indexation_updated": "2026-12-20",
   "history": [
     {
       "date": "2026-10-22",
