@@ -11,12 +11,12 @@
   "locales": {
     "es": {
       "slug": "hijos",
-      "title": "17 versículos de la Biblia para los hijos (RV1909)",
-      "description": "Versículos de la Biblia para los hijos: textos para bendecirlos, orar por ellos, enseñarles de Dios y criarlos con paciencia. Reina-Valera 1909.",
-      "h1": "Versículos de la Biblia para los hijos: bendecirlos, orar y criarlos",
-      "intro": "Los mejores versículos de la Biblia para los hijos son los que muestran a padres que los bendicen, oran por ellos, les enseñan de Dios y los crían con paciencia. Aquí tienes 17 textos en cuatro grupos, de la Reina-Valera 1909, para orar por tus hijos o dejarles una palabra escrita. Cada grupo trae una reflexión breve sobre el contexto.",
+      "title": "Versículos para hijos: 20 textos bíblicos (RV1909)",
+      "description": "Versículos para hijos y sobre los hijos: textos para bendecirlos, orar por ellos y criarlos con paciencia. Reina-Valera 1909.",
+      "h1": "Versículos para hijos: bendecirlos, orar y criarlos",
+      "intro": "Los versículos para hijos más útiles son los que bendicen, piden a Dios por ellos, les enseñan de él y ayudan a los padres a criarlos con paciencia. Aquí tienes 20 versículos sobre los hijos en cinco grupos, de la Reina-Valera 1909, para bendecirlos, orar por ellos o dejarles una nota escrita.",
       "published": "2026-11-26",
-      "updated": "2026-11-26",
+      "updated": "2026-12-21",
       "groups": [
         {
           "heading": "Bendecir y orar por tus hijos",
@@ -27,6 +27,15 @@
             "Job 1:5",
             "1 Samuel 1:27-28",
             "Isaiah 44:3"
+          ]
+        },
+        {
+          "heading": "Versículos para bendecir a los hijos",
+          "reflection": "Si buscas versículos para bendecir a tus hijos, empieza por Números 6:24-26: Dios mandó a Aarón y a sus hijos bendecir así a Israel, y muchos padres lo dicen sobre sus hijos antes de dormir. El Salmo 115:14 promete que Jehová acrecentará su bendición sobre ustedes y sobre sus hijos. El Salmo 127:3, atribuido a Salomón, recuerda que los hijos son una heredad de Jehová. Puedes leerlos en voz alta, poniendo el nombre de cada hijo.",
+          "refs": [
+            "Numbers 6:24-26",
+            "Psalms 115:14",
+            "Psalms 127:3"
           ]
         },
         {
@@ -61,6 +70,14 @@
         }
       ],
       "faq": [
+        {
+          "q": "¿Cuáles son buenos versículos para hijos?",
+          "a": "Marcos 10:13-16 (Jesús bendice a los niños), Salmo 127:3 (los hijos son heredad de Jehová), Isaías 54:13 (promesa de enseñanza y paz) y Deuteronomio 11:19 (enseñarles de Dios en lo cotidiano) son un buen comienzo."
+        },
+        {
+          "q": "¿Qué versículos puedo usar para bendecir a mis hijos?",
+          "a": "Números 6:24-26 es la bendición que Dios mandó dar a su pueblo. También sirven el Salmo 115:14 y Génesis 48:15-16, donde Jacob bendice a los hijos de José. Di el nombre de cada hijo al leerlos."
+        },
         {
           "q": "¿Qué versículo de la Biblia sirve para orar por los hijos?",
           "a": "Isaías 54:13 es una promesa de enseñanza y paz de Jehová para los hijos, y Marcos 10:13-16 muestra a Jesús bendiciendo a los niños. Puedes leerlos en voz alta y pedir por cada hijo por su nombre."

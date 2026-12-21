@@ -83,12 +83,12 @@
     },
     "en": {
       "slug": "grief",
-      "title": "Bible Verses for Grief and Loss: 16 Scriptures to Read",
-      "description": "Sixteen Bible verses for grief and the loss of a loved one, in four groups: permission to weep, lament, resurrection, and comfort, each with a short note.",
+      "title": "Bible Verses About Grief and Loss: 20 Scriptures",
+      "description": "20 Bible verses about grief and loss, with scriptures to comfort those who mourn. Five groups with short notes on who wrote each and why. BSB.",
       "h1": "Bible verses for grief and loss",
-      "intro": "The Bible lets you grieve out loud: its people weep, groan and bury their dead, and Jesus himself cries at a grave. The sixteen passages below are in four groups, from permission to weep to the hope of resurrection. Grief has no schedule, so you do not need to read them all. Choose one, read it slowly and let it be enough for today. If the weight stays heavy for weeks, tell a pastor, a friend or a doctor.",
+      "intro": "These Bible verses about grief and loss speak to anyone mourning a death or another deep loss. The 20 scriptures below comfort those who mourn: they give permission to weep, words for sorrow, and a promise of resurrection. Grief has no schedule, so read just one today. If the weight stays heavy for weeks, tell a pastor, a friend or a doctor.",
       "published": "2026-11-21",
-      "updated": "2026-11-21",
+      "updated": "2026-12-21",
       "groups": [
         {
           "heading": "Is it okay to cry? The Bible says yes",
@@ -108,6 +108,16 @@
             "Psalms 31:9-10",
             "Psalms 56:8",
             "Lamentations 3:19-22"
+          ]
+        },
+        {
+          "heading": "Scriptures to comfort those who mourn",
+          "reflection": "These verses are short enough to read on a day when focus is hard. Psalm 34 is David praising God after a narrow escape, and it says God is near to the brokenhearted. Psalm 147 adds that he heals and binds up wounds, which suggests slow repair rather than a quick fix. Psalm 30 admits a night of weeping. Revelation 21, written to suffering churches, ends with God wiping away every tear.",
+          "refs": [
+            "Psalms 34:18",
+            "Psalms 147:3",
+            "Psalms 30:5",
+            "Revelation 21:4"
           ]
         },
         {
@@ -135,6 +145,10 @@
         {
           "q": "What Bible verse is best for someone who lost a loved one?",
           "a": "John 11:25-26 and Matthew 5:4 are common choices. The first is Jesus' promise about resurrection, said at a friend's death. The second says those who mourn will be comforted. Choose the one that matches how the person feels, and keep it short."
+        },
+        {
+          "q": "What scriptures comfort those who mourn?",
+          "a": "Matthew 5:4, Psalm 34:18, Psalm 147:3 and Revelation 21:4 are widely used. Each speaks to a different need: being comforted, God being near, healing over time, and a future without tears. For more, see our pages on comfort, sadness and condolence."
         },
         {
           "q": "Does the Bible say it is wrong to grieve?",
