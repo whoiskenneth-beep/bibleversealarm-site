@@ -1,22 +1,21 @@
 {
   "id": "identity-in-christ",
   "related": [
+    "forgiveness",
+    "fear",
     "faith",
-    "strength",
     "hope",
-    "encouragement",
-    "heart-not-appearance",
-    "new-beginnings"
+    "encouragement"
   ],
   "locales": {
     "en": {
       "slug": "identity-in-christ",
-      "title": "16 Bible Verses About Identity in Christ",
-      "description": "Sixteen Bible passages on who you are in Christ: chosen, God's child, made new and belonging. Each group explains who wrote it and why.",
+      "title": "Bible Verses About Identity in Christ (16 Verses)",
+      "description": "16 Bible verses about identity in Christ: chosen, God's child, made new and belonging. Each group explains who wrote it, to whom and why.",
       "h1": "Bible verses about identity in Christ",
-      "intro": "Your identity in Christ means who God says you are because you belong to Jesus: chosen, loved, forgiven and made new. These verses come mostly from Paul's letters and John's writing, and they were written to ordinary believers who needed to hear it. They are grouped by the question they answer. Am I wanted? Am I God's child? Is my past still on me? Where do I belong?",
+      "intro": "Identity in Christ means who God says you are because you belong to Jesus: chosen, loved, forgiven and made new. These 16 Bible verses on being in Christ come mostly from Paul and John, written to ordinary believers. They are grouped by the question each answers: Am I wanted? Am I God's child? Is my past still on me? Where do I belong?",
       "published": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-22",
       "groups": [
         {
           "heading": "Chosen and loved",
@@ -71,6 +70,10 @@
         {
           "q": "How do I find my identity in Christ?",
           "a": "Start by reading what Scripture says about you, slowly and often. Pick one verse, such as 1 John 3:1, and return to it when other voices say otherwise. Identity grows as you keep hearing it."
+        },
+        {
+          "q": "What does \"in Christ\" mean in the Bible?",
+          "a": "\"In Christ\" is Paul's phrase for being joined to Jesus by faith. It describes what is true of believers because of Him: chosen, forgiven, made new (Ephesians 1:4, Romans 8:1, 2 Corinthians 5:17)."
         },
         {
           "q": "How can I keep these verses in front of me each day?",
