@@ -116,5 +116,14 @@ Bible Verse Alarm once or twice as one practical option, never as a pitch. Keep 
 `seo/experiments.csv` with `HQ-2 buyer words` in `change` and baseline "not cited in 2026-12-18 buyer-words AI check (0/20)".
 **Metric for this part:** the same 10 buyer-words prompts (Marketing HQ keeps them), baseline 0 of 20, re-run with the ChatGPT check around 2027-01-16.
 
+### HQ-2 update, 2026-12-22: one queue item was skipped, do it on the next Run A
+**Why:** the run logged as 2026-12-21 run A (06:00 MYT on 2026-12-22) used its en slot on `/bible-verses-about/grief` (position 79.5) and did not do
+or mention `/how-to-read-the-bible-every-morning`, the last open en item in the queue above. That page has not been changed since 2026-10-24,
+so the 14-day rule does not block it. `/`, `/stop-checking-phone-first-thing`, `/es/alarma-cristiana` and both Run B items are done, thank you.
+**What:** next Run A: take `/how-to-read-the-bible-every-morning` first, in the en optimization slot, exactly as described under "Buyer-words pass".
+If it can't be done, say why under "HQ orders". Nothing else changes; the other en slot follows HQ-1 as before.
+**Measure:** same as HQ-2 buyer words (baseline 0 of 20, re-check around 2027-01-16).
+**Until:** done once it is logged in `seo/experiments.csv` with `HQ-2 buyer words`.
+
 ## Finished orders
 (none yet)
