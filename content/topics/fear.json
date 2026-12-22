@@ -9,7 +9,8 @@
     "trust-god",
     "peace",
     "protection",
-    "hope"
+    "hope",
+    "identity-in-christ"
   ],
   "locales": {
     "en": {
@@ -93,12 +94,12 @@
     },
     "es": {
       "slug": "miedo",
-      "title": "20 versículos de la Biblia para vencer el miedo",
-      "description": "Versículos bíblicos para el miedo: ante el peligro, el futuro, la muerte o un temor que te paraliza. Cada grupo explica quién lo dijo y a quién.",
-      "h1": "Versículos de la Biblia para vencer el miedo",
-      "intro": "«No temas» aparece una y otra vez en la Biblia, casi siempre dicho a personas que tenían motivos reales para asustarse. Por eso agrupamos estos textos según lo que enfrentas: un momento que te sacude, un peligro, un futuro incierto, la muerte o un temor que ya te domina. Si lo tuyo es más bien una preocupación constante que una amenaza concreta, quizá te sirva más la página de versículos para la ansiedad.",
+      "title": "Versículos sobre el miedo: 20 para cuando tienes miedo",
+      "description": "20 versículos sobre el miedo en la Biblia para cuando lo sientes: ante el peligro, el futuro o la muerte. Cada grupo explica quién lo dijo y a quién.",
+      "h1": "Versículos sobre el miedo para cuando tienes miedo",
+      "intro": "Sobre el miedo, la Biblia no te pide sentirte valiente: te recuerda que Dios está contigo. Estos versículos para vencer el miedo se dijeron a personas con motivos reales para asustarse, y los agrupamos según lo que enfrentas: peligro, futuro, muerte o un temor que te domina.",
       "published": "2026-11-06",
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "groups": [
         {
           "heading": "«No temas»: lo que Dios dice a quien está asustado",
@@ -155,6 +156,10 @@
         {
           "q": "¿Qué dice la Biblia sobre el miedo?",
           "a": "La Biblia reconoce el miedo como parte de la vida y suele responderlo con la presencia de Dios, no con la exigencia de sentirte valiente. «No temas» casi siempre trae una razón: Dios está contigo, te llamó o sostiene tu futuro."
+        },
+        {
+          "q": "¿Qué hago si el miedo no se va al leer estos versículos?",
+          "a": "No significa que te falte fe. Habla con un pastor o una persona de confianza de tu iglesia, y si el miedo es constante o no te deja dormir ni trabajar, consulta a un consejero o a un médico. Orar y pedir ayuda profesional pueden ir juntos."
         },
         {
           "q": "¿Cuántas veces dice la Biblia «no temas»?",
