@@ -58,7 +58,7 @@ keyword,intent,cluster,target_page,priority,status,serp
 성경구절 이미지,informational,verse-image,,low,planned,
 성경구절 명언,informational,verse-quotes,,low,planned,
 대림절 말씀 묵상,informational,advent-meditation,/ko/seonggu/daerimjeol-malsseum-myeongsang,high,published,
-힘이 되는 성경구절 잠언,informational,strength-proverbs,,medium,planned,
+힘이 되는 성경구절 잠언,informational,strength-proverbs,/ko/seonggu/himi-janeon,medium,published,weak
 성경 암송 180구절,informational,memorize-180-verses,,medium,planned,
 큐티 영어로,informational,qt-english,,medium,planned,
 오늘의 말씀 생명의 삶,commercial,vs-saengmyeong-ui-sam,,medium,planned,
