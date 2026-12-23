@@ -1,5 +1,5 @@
 {
- "cursor": 6,
+ "cursor": 9,
  "suggestions": {
   "versículos de la biblia para reflexionar": {
    "seed": "versículos de la biblia para",
@@ -15931,6 +15931,90 @@
   },
   "oracion de la mañana de chico xavier": {
    "seed": "oración de la mañana",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos para ayudar a la ansiedad": {
+   "seed": "versículos para la ansiedad",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos biblicos para la ansiedad y el miedo": {
+   "seed": "versículos para la ansiedad",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos catolicos para la ansiedad": {
+   "seed": "versículos para la ansiedad",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos para la ansiedad en la biblia": {
+   "seed": "versículos para la ansiedad",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos bíblicos para la ansiedad y la depresión": {
+   "seed": "versículos para la ansiedad",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos de fortaleza biblia reina valera": {
+   "seed": "versículos de fortaleza",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos de dios fortaleza": {
+   "seed": "versículos de fortaleza",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos de fortaleza y fuerza": {
+   "seed": "versículos de fortaleza",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos que hablen de fortaleza en dios": {
+   "seed": "versículos de fortaleza",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos de fortaleza y restauración": {
+   "seed": "versículos de fortaleza",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos de fortaleza y sanidad reina valera 1960": {
+   "seed": "versículos de fortaleza",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos de la biblia para tener fortaleza": {
+   "seed": "versículos de fortaleza",
    "markets": [
     "mx",
     "co"

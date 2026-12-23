@@ -1,5 +1,5 @@
 {
- "cursor": 6,
+ "cursor": 9,
  "suggestions": {
   "焦慮 經文": {
    "seed": "經文 焦慮",
@@ -499,7 +499,9 @@
    "seed": "聖經 安慰",
    "markets": [
     "tw",
-    "hk"
+    "hk",
+    "my",
+    "sg"
    ]
   },
   "聖經 安慰人的話": {

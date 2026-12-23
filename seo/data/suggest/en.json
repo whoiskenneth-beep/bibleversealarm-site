@@ -1,5 +1,5 @@
 {
- "cursor": 6,
+ "cursor": 9,
  "suggestions": {
   "bible verses about love": {
    "seed": "bible verses about",
@@ -14943,6 +14943,78 @@
   },
   "bible verse of the day about faith": {
    "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verse for a morning": {
+   "seed": "bible verses for morning",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for a mourning family": {
+   "seed": "bible verses for morning",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verse for today morning english": {
+   "seed": "bible verses for morning",
+   "markets": [
+    "us"
+   ]
+  },
+  "good morning bible verses for my love": {
+   "seed": "bible verses for morning",
+   "markets": [
+    "us"
+   ]
+  },
+  "good morning bible verses for my love and strength": {
+   "seed": "bible verses for morning",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verse for a rough morning": {
+   "seed": "bible verses for morning",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for sunday morning": {
+   "seed": "bible verses for morning",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verse for anxiety before test": {
+   "seed": "bible verses for anxiety",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verse banish anxiety from your heart": {
+   "seed": "bible verses for anxiety",
+   "markets": [
+    "us"
+   ]
+  },
+  "emergency bible verses for anxiety": {
+   "seed": "bible verses for anxiety",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for having anxiety": {
+   "seed": "bible verses for anxiety",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for anxious women": {
+   "seed": "bible verses for anxiety",
    "markets": [
     "us"
    ]

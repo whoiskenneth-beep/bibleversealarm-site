@@ -16,34 +16,34 @@
       "optimizations_per_day": 2,
       "status": "grow",
       "published": 43,
-      "indexed": 30,
-      "indexation_rate": 0.7
+      "indexed": 32,
+      "indexation_rate": 0.74
     },
     "zh-hant": {
       "new_pages_per_day": 1,
       "optimizations_per_day": 2,
       "status": "grow",
       "published": 44,
-      "indexed": 33,
-      "indexation_rate": 0.75
+      "indexed": 34,
+      "indexation_rate": 0.77
     },
     "zh-hans": {
       "derived_from": "zh-hant",
       "status": "follows zh-hant",
       "published": 44,
-      "indexed": 31,
-      "indexation_rate": 0.7
+      "indexed": 32,
+      "indexation_rate": 0.73
     },
     "ko": {
       "new_pages_per_day": 1,
       "optimizations_per_day": 2,
       "status": "grow",
       "published": 45,
-      "indexed": 30,
-      "indexation_rate": 0.67
+      "indexed": 36,
+      "indexation_rate": 0.8
     }
   },
-  "indexation_updated": "2026-12-22",
+  "indexation_updated": "2026-12-23",
   "history": [
     {
       "date": "2026-10-22",
