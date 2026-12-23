@@ -2,21 +2,20 @@
   "id": "sadness",
   "related": [
     "comfort",
+    "depression",
     "hope",
     "loneliness",
-    "healing",
-    "anxiety",
-    "grief"
+    "healing"
   ],
   "locales": {
     "es": {
       "slug": "tristeza",
-      "title": "Versículos de la Biblia para cuando estás triste (16)",
-      "description": "Dieciséis textos bíblicos (Reina-Valera 1909) para un día de tristeza: orar con honestidad, Jesús que también lloró y la alegría que vuelve.",
-      "h1": "Versículos de la Biblia para cuando estás triste",
-      "intro": "La Biblia no te pide que finjas alegría: muchos de sus autores lloraron, y Dios los escuchó. Estos dieciséis pasajes, en cuatro grupos, te acompañan en ese ánimo caído: oraciones sinceras, Jesús llorando, cómo hablarle al alma y la promesa de que el llanto no dura para siempre. Lee un grupo despacio y luego cuéntale a Dios, con tus palabras, cómo te sientes.",
+      "title": "Versículos para la tristeza: 16 textos bíblicos",
+      "description": "Versículos para la tristeza y el ánimo caído en la Reina-Valera 1909: 16 textos para llorar ante Dios, hablarle a tu alma y esperar la alegría.",
+      "h1": "Versículos para la tristeza: la Biblia para cuando estás triste",
+      "intro": "Los versículos para la tristeza más útiles son el Salmo 42:5, el Salmo 30:5 y Juan 11:35: muestran a creyentes que lloraron ante Dios y a Jesús llorando ante la tumba de Lázaro. Aquí tienes 16 textos en cuatro grupos para un día de ánimo caído. Lee uno despacio y cuéntale a Dios, con tus palabras, cómo te sientes.",
       "published": "2026-11-12",
-      "updated": "2026-11-12",
+      "updated": "2026-12-23",
       "groups": [
         {
           "heading": "Oraciones de quien no puede dejar de llorar",
@@ -40,12 +39,12 @@
         },
         {
           "heading": "Cómo hablarle al alma y dónde apoyarte",
-          "reflection": "Los salmistas no solo se quejan; también se hablan a sí mismos. En el Salmo 42:5 el autor le pregunta a su alma por qué se abate y se responde: espera a Dios. David, en el Salmo 143, pide oír la misericordia de Dios por la mañana, y en el Salmo 55 manda echar la carga sobre Jehová. El Salmo 94 recuerda que, entre tantos pensamientos, las consolaciones de Dios alegraban su alma. Empieza con una oración de una línea.",
+          "reflection": "Los salmistas no solo se quejan; también se hablan a sí mismos. En el Salmo 42:5 el autor le pregunta a su alma por qué se abate y se responde: espera a Dios. David, en el Salmo 143, pide oír la misericordia de Dios por la mañana, y en el Salmo 55 manda echar la carga sobre Jehová. El Salmo 62 invita al pueblo a derramar el corazón delante de Dios. Empieza con una oración de una línea.",
           "refs": [
             "Psalms 42:5",
             "Psalms 143:7-8",
             "Psalms 55:22",
-            "Psalms 94:18-19"
+            "Psalms 62:8"
           ]
         },
         {
@@ -71,6 +70,10 @@
         {
           "q": "¿Qué dice la Biblia sobre cuándo termina la tristeza?",
           "a": "No da una fecha, pero promete que no es definitiva. El Salmo 30:5 dice que a la mañana vendrá la alegría, y Juan 16:20 asegura que la tristeza de los discípulos se tornaría en gozo."
+        },
+        {
+          "q": "¿Cuál es la diferencia entre tristeza y depresión según la Biblia?",
+          "a": "La Biblia describe el llanto y el ánimo caído en muchos creyentes, pero no usa términos clínicos. Si la tristeza dura semanas y afecta tu sueño o tu día a día, lee nuestra página sobre depresión y busca ayuda profesional además de orar."
         },
         {
           "q": "¿Y si llevo semanas así y los versículos no me alivian?",
