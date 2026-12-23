@@ -6,6 +6,18 @@ follows the active orders, inside the hard limits of RUN.md and the governor (or
 never override QA, APP_FACTS or LICENSES). If an order conflicts with those, skip it and say why in the daily report.
 Report progress on **each** active order, by name (HQ-1, HQ-2, ...), in the daily report under "HQ orders": what was done or why it was skipped.
 
+## DO FIRST (open queue items, updated by Marketing HQ 2026-12-23)
+| Run | Locale | Page | Do | Status |
+|---|---|---|---|---|
+| A | en | `/how-to-read-the-bible-every-morning` | HQ-2 "Buyer-words pass" (questions listed further down) | **OPEN**, skipped by 2 Run As |
+
+**Next Run A: do this page before choosing any other en page.** The last two Run As (logged 2026-12-21 and 2026-12-22) used the en slot on
+`/bible-verses-about/grief` and `/bible-verses-about/identity-in-christ` instead, and gave no reason. The page has no logged change since
+2026-10-24, so the 14-day rule does not block it, and it needs no Search Console data. If something does block it, write the reason under
+"HQ orders" in the daily report. The 2026-12-22 Run A commit contained no daily report: every Run A must add its own section.
+**Done when:** `seo/experiments.csv` has a row for this page with `HQ-2 buyer words`. All other rows of the HQ-2 queue table are finished.
+**Measure:** baseline 0 of 20 buyer-words answers, re-check around 2027-01-16.
+
 ## Active orders
 
 ### HQ-1: "Fix, don't add" for en + es (2026-12-15 → 2026-12-28, decide 2026-12-29)
