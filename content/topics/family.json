@@ -19,16 +19,16 @@
   "locales": {
     "es": {
       "slug": "familia",
-      "title": "16 versículos de la Biblia para la familia (RV1909)",
-      "description": "16 textos bíblicos para la familia: el hogar, la unidad, padres e hijos y la bendición. Reina-Valera 1909, con una reflexión breve en cada grupo.",
-      "h1": "Versículos de la Biblia para la familia: hogar, unidad y bendición",
-      "intro": "Los mejores versículos bíblicos para la familia son los que hablan de poner a Dios en el centro de la casa, vivir en unidad, criar a los hijos con cariño y bendecirse unos a otros. Aquí tienes dieciséis textos en cuatro grupos, todos de la Reina-Valera 1909. Puedes leerlos en la mesa, compartirlos por el chat familiar o escoger uno para orar por los tuyos. Cada grupo trae una explicación corta de quién lo escribió y a quién se lo decía.",
+      "title": "Versículos de la Biblia sobre la familia: 16 textos (RV1909)",
+      "description": "16 versículos bíblicos para la familia: Dios en el hogar, unidad, perdón, padres e hijos y bendición. Reina-Valera 1909, con reflexión en cada grupo.",
+      "h1": "Versículos de la Biblia sobre la familia: hogar, unidad y bendición",
+      "intro": "Los versículos de la Biblia sobre la familia más útiles hablan de poner a Dios en el centro del hogar, vivir en unidad, criar a los hijos con cariño y bendecirse unos a otros. Aquí tienes 16 textos bíblicos en cuatro grupos, de la Reina-Valera 1909, cada uno con una reflexión corta sobre su contexto.",
       "published": "2026-11-07",
-      "updated": "2026-11-07",
+      "updated": "2026-12-24",
       "groups": [
         {
           "heading": "Dios en el centro de la casa",
-          "reflection": "Josué habló en Siquem al final de su vida, ante todas las tribus, y puso la decisión sobre la mesa: él y su casa servirían a Jehová. El Salmo 127 es un cántico de peregrinos atribuido a Salomón y recuerda que ningún esfuerzo sostiene un hogar si Dios no lo sostiene. Deuteronomio es Moisés hablando a un pueblo a punto de entrar a la tierra: la fe se enseña en lo cotidiano, en la casa y en el camino.",
+          "reflection": "Josué habló en Siquem al final de su vida, ante todas las tribus, y puso la decisión sobre la mesa: él y su casa servirían a Jehová. El Salmo 127 es un cántico de peregrinos atribuido a Salomón y recuerda que ningún esfuerzo sostiene un hogar si Dios no lo sostiene. Deuteronomio es Moisés hablando a un pueblo a punto de entrar a la tierra: la fe se enseña en lo cotidiano, en la casa y en el camino. Proverbios 14:1 es sabiduría de Salomón: «edifica su casa» es una imagen de quien cuida y levanta a su familia con decisiones sabias de cada día.",
           "refs": [
             "Joshua 24:15",
             "Psalms 127:1",
@@ -73,16 +73,16 @@
           "a": "Josué 24:15 es de los más usados: Josué decide que él y su casa servirán a Jehová. Muchas familias lo ponen en la sala o lo comparten por WhatsApp. Salmo 127:1 y Colosenses 3:12-14 también funcionan muy bien."
         },
         {
-          "q": "¿Qué versículos puedo leer para compartir en familia?",
-          "a": "Escoge uno corto, como el Salmo 133:1 o Números 6:24-26, léelo en voz alta en la comida o antes de dormir y pregunten qué significa para ustedes. Con niños, basta una frase y una oración corta."
-        },
-        {
           "q": "¿Qué dice la Biblia para orar por la familia?",
           "a": "Puedes orar con la bendición de Números 6:24-26, pedir como el Salmo 127:1 que Dios sea quien edifique tu casa, y presentar a cada persona por nombre. Hechos 16:31 anima a esperar en Dios por la salvación de los tuyos."
         },
         {
-          "q": "¿Qué versión de la Biblia se usa en esta página?",
-          "a": "Los textos salen de la Reina-Valera 1909, de dominio público. Su lenguaje es antiguo, así que puedes leer también el pasaje en la Biblia que uses en tu iglesia para comparar."
+          "q": "¿Qué versículo sirve para la familia en tiempos difíciles?",
+          "a": "Colosenses 3:12-14 y 1 Pedro 4:8 hablan de paciencia, perdón y un amor que pasa por alto faltas, algo que se necesita cuando hay tensión en casa. El Salmo 127:1 recuerda que es Dios quien sostiene el hogar, no solo el esfuerzo propio."
+        },
+        {
+          "q": "¿Qué promesas de Dios hay para la familia en la Biblia?",
+          "a": "Hechos 16:31 ofrece salvación al carcelero de Filipos y a su casa, aunque cada persona responde por sí misma. El Salmo 128:1-4 describe la bendición sobre quien teme a Jehová y su hogar. Son promesas dentro de su contexto, no garantías automáticas."
         }
       ]
     }

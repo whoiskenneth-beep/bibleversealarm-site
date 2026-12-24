@@ -10,13 +10,23 @@
   "locales": {
     "en": {
       "slug": "new-beginnings",
-      "title": "Bible Verses for New Beginnings: 16 Fresh-Start Scriptures",
-      "description": "Sixteen Bible verses for new beginnings: God doing something new, leaving the past, taking the first step, and starting each day. With short notes.",
+      "title": "20 Bible Verses for New Beginnings & the New Year",
+      "description": "Twenty Bible verses for new beginnings and the new year: God doing something new, leaving the past, taking the first step, and starting each day.",
       "h1": "Bible verses for new beginnings",
-      "intro": "The Bible says a fresh start is possible, and it says where it comes from: God, not your own willpower. These sixteen passages cover a new year, a move, a job change, a recovery or a new faith. Many were first spoken to people who had lost almost everything. Pick the group that matches the step you are facing.",
+      "intro": "The Bible says a fresh start is possible, and it says where it comes from: God, not your own willpower. These twenty passages cover a new year, a move, a job change, a recovery or a new faith. Many were first spoken to people who had lost almost everything. Pick the group that matches the step you are facing.",
       "published": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-24",
       "groups": [
+        {
+          "heading": "Bible verses for the new year",
+          "reflection": "The best Bible verses for the new year are about God's care over time. Psalm 65 praises him for crowning the year with goodness. Psalm 90, a prayer attributed to Moses, asks him to teach us to number our days. Psalm 31 trusts him with every season. Second Corinthians 5:17 says anyone in Christ is a new creation.",
+          "refs": [
+            "Psalms 65:11",
+            "Psalms 90:12",
+            "Psalms 31:15",
+            "2 Corinthians 5:17"
+          ]
+        },
         {
           "heading": "God is doing something new",
           "reflection": "Isaiah 43 and 42 were spoken to Israel, a people heading toward exile and then restoration. God tells them not to cling to the former things, because he is about to act. Lamentations was written after Jerusalem fell, yet it says his mercies are new every morning. Revelation 21 looks furthest ahead: the One on the throne says he is making all things new.",
@@ -61,7 +71,7 @@
       "faq": [
         {
           "q": "What Bible verse is best for a new beginning?",
-          "a": "Isaiah 43:18-19 and Lamentations 3:22-23 are the most common picks. The first says God is about to do something new. The second says his mercies are new every morning. Both were written to people in hard places."
+          "a": "Isaiah 43:18-19 and Lamentations 3:22-23 are two fitting choices. The first says God is about to do something new. The second says his mercies are new every morning. Both were written to people in hard places."
         },
         {
           "q": "What does the Bible say about starting over?",
@@ -74,6 +84,10 @@
         {
           "q": "Is Jeremiah 29:11 about new beginnings?",
           "a": "Partly. It was written to Jewish exiles in Babylon, promising a future and a hope after a long wait. It is less a quick fix and more a promise that God has not forgotten you."
+        },
+        {
+          "q": "How do I start a daily Bible habit in January?",
+          "a": "Keep it small: one verse at the same time each morning, tied to something you already do. Write it down or say it aloud. An alarm helps. Bible Verse Alarm rings until you finish a short verse mission, with verses you choose."
         }
       ]
     }
