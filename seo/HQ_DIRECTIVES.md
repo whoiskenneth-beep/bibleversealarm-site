@@ -6,17 +6,26 @@ follows the active orders, inside the hard limits of RUN.md and the governor (or
 never override QA, APP_FACTS or LICENSES). If an order conflicts with those, skip it and say why in the daily report.
 Report progress on **each** active order, by name (HQ-1, HQ-2, ...), in the daily report under "HQ orders": what was done or why it was skipped.
 
-## DO FIRST (open queue items, updated by Marketing HQ 2026-12-23)
+## DO FIRST (open queue items, updated by Marketing HQ 2026-12-24)
 | Run | Locale | Page | Do | Status |
 |---|---|---|---|---|
-| A | en | `/how-to-read-the-bible-every-morning` | HQ-2 "Buyer-words pass" (questions listed further down) | **OPEN**, skipped by 2 Run As |
+| A | en | `/bible-verses-about/new-beginnings` | HQ-3 "New Year wording" (below) | **OPEN**, next Run A (2026-12-25 06:00 MYT) |
 
-**Next Run A: do this page before choosing any other en page.** The last two Run As (logged 2026-12-21 and 2026-12-22) used the en slot on
-`/bible-verses-about/grief` and `/bible-verses-about/identity-in-christ` instead, and gave no reason. The page has no logged change since
-2026-10-24, so the 14-day rule does not block it, and it needs no Search Console data. If something does block it, write the reason under
-"HQ orders" in the daily report. The 2026-12-22 Run A commit contained no daily report: every Run A must add its own section.
-**Done when:** `seo/experiments.csv` has a row for this page with `HQ-2 buyer words`. All other rows of the HQ-2 queue table are finished.
-**Measure:** baseline 0 of 20 buyer-words answers, re-check around 2027-01-16.
+Done, thank you: `/how-to-read-the-bible-every-morning` (logged 2026-12-23, HQ-2 buyer words). Every row of the HQ-2 queue table is finished; don't redo them.
+
+### HQ-3: New Year wording on the new-beginnings page (2026-12-24, decide 2027-01-08)
+**Why:** the New Year is a week away and the site has no page aimed at "Bible verses for the new year". New en pages are paused (HQ-1) and would not
+rank in time. This page fits, and Google began showing it on 2026-12-22 (12 impressions, 0 clicks, positions 10-79, `seo/rankings/history.csv`).
+**What:** use the en optimization slot for this one page. Add one H2 with an answer-first intro (40-60 words) for "Bible verses for the new year",
+using verses already on the page where they fit, and one FAQ about starting a daily Bible habit in January that mentions the app once, softly.
+Work "new year" into the title or description if it reads naturally. Keep the slug, H1 topic and existing groups. Set `updated`, log it in
+`seo/experiments.csv` with `HQ-3`. It was published 2026-12-09, so the 14-day rule allows it. No new page, no extra slot; QA and all limits stand.
+**Measure:** this page's clicks + impressions to 2027-01-06, against the 12 impressions / 0 clicks above.
+
+### Two reporting fixes for Run A
+1. Every Run A adds its own section to the daily report, with "HQ orders". The runs of 2026-12-22 and 2026-12-23 committed none.
+2. The HQ-1 verdict is due from the Run A that fires at **06:00 MYT on 2026-12-29** (that is 22:00 UTC on 2026-12-28, so your log may say
+   2026-12-28). Write the comparison in that run's report; Marketing HQ reads it at 08:00 MYT.
 
 ## Active orders
 
