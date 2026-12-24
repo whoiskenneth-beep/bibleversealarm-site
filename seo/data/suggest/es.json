@@ -1,5 +1,5 @@
 {
- "cursor": 9,
+ "cursor": 0,
  "suggestions": {
   "versículos de la biblia para reflexionar": {
    "seed": "versículos de la biblia para",
@@ -16015,6 +16015,27 @@
   },
   "versiculos de la biblia para tener fortaleza": {
    "seed": "versículos de fortaleza",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos de la biblia para desear buenos dias": {
+   "seed": "versículos de buenos días",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "salmos versículos bíblicos de buenos días": {
+   "seed": "versículos de buenos días",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "tarjetas de buenos dias cristianas con versiculos": {
+   "seed": "versículos de buenos días",
    "markets": [
     "mx",
     "co"

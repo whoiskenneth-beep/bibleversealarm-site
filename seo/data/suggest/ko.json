@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 3,
  "suggestions": {
   "성경구절": {
    "seed": "성경구절",
@@ -1332,6 +1332,12 @@
    "seed": "성경 암송",
    "markets": [
     "kr"
+   ]
+  },
+  "두려워 말라 성경구절": {
+   "seed": "성경구절",
+   "markets": [
+    "naver"
    ]
   }
  }
