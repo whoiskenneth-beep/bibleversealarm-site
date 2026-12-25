@@ -5,13 +5,19 @@ keyword,intent,cluster,target_page,priority,status,serp
 성경 알람 앱 자주 묻는 질문,commercial,app-faq,/ko/seonggyeong-allam-app-jaju-mutneun-jilmun,top,published,
 성경 암송 앱,commercial,app-memorize,/ko/seonggyeong-amsong-app,top,published,
 성경 앱 추천 통계,commercial,stats-page,,top,planned,
+대림절 말씀 묵상,informational,advent-meditation,/ko/seonggu/daerimjeol-malsseum-myeongsang,high,published,
 불안 성경구절,informational,anxiety,/ko/seonggu/bulan,high,published,mid
 오늘의 말씀 앱,commercial,app-daily-verse,/ko/oneul-ui-malsseum-app,high,published,
 성탄절 성경말씀,informational,christmas-verses,/ko/seonggu/seongtanjeol,high,published,thin
 성경구절 위로,informational,comfort,/ko/seonggu/wiro,high,published,mid
+오늘의 말씀 묵상,commercial,daily-verse-meditation,,high,planned,
+오늘의 말씀 큐티,commercial,daily-verse-qt,,high,planned,
 말씀 묵상 뜻,informational,explainer-meditation,/ko/malsseum-mudsang-ttet,high,published,
 큐티 뜻,informational,explainer-qt,/ko/qt-tteut,high,published,
+두려울 때 성경구절,informational,fear,/ko/seonggu/duryeoum,high,published,mid
+힘들 때 성경구절,informational,hard-times,/ko/himdeul-ttae,high,published,mid
 말씀 묵상 방법,informational,howto-meditate,/ko/malsseum-mudsang-bangbeop,high,published,
+말씀 묵상 시간,informational,howto-meditation-time,,high,planned,
 성경 암송 잘하는 법,informational,howto-memorize-bible,/ko/seonggyeong-amsong-beop,high,published,
 사랑 성경구절,informational,love,/ko/seonggu/sarang,high,published,thin
 성경 암송 구절,informational,memorize-verses,/ko/seonggu/seonggyeong-amsong-gujeol,high,published,mid
@@ -19,51 +25,54 @@ keyword,intent,cluster,target_page,priority,status,serp
 말씀 묵상 앱,commercial,app-meditation,/ko/malsseum-mudsang-app,medium,published,mid
 성경말씀 듣기,informational,audio-bible,/ko/seonggu/seonggyeong-malsseum-deutgi,medium,published,mid
 축복 성경구절,informational,blessing-verses,/ko/seonggu/chukbok,medium,published,thin
+오늘의 말씀 365 묵상,informational,daily-365-meditation,,medium,planned,
+오늘의 말씀 기도,informational,daily-verse-prayer,,medium,planned,
 말씀 묵상집,commercial,devotional-books,/ko/malsseum-mudsang-jip,medium,published,
 수험생 성경구절,informational,exam-verses,/ko/seonggu/suheomsaeng,medium,published,thin
 감사 성경구절,informational,gratitude,/ko/seonggu/gamsa,medium,published,mid
 아침 기도 저녁 기도,informational,howto-evening-prayer,ko/achim-jeonyeok-gido,medium,published,
 말씀 묵상 노트 방법,informational,howto-meditation-journal,/ko/malsseum-mudsang-note-bangbeop,medium,published,
 아침 기도 기독교,informational,howto-morning-prayer,/ko/achim-gido-gidokgyo,medium,published,
+말씀 묵상 구절,informational,meditation-verses,,medium,planned,
+성경 암송 100구절,informational,memorize-100-verses,/ko/seonggu/seonggyeong-amsong-sijak-22gujeol,medium,published,
+성경 암송 180구절,informational,memorize-180-verses,,medium,planned,
+성경 암송 300구절,informational,memorize-300-verses,,medium,planned,
+성경암송365,informational,memorize-365,,medium,planned,
+성경 암송 60구절,informational,memorize-60-verses,,medium,planned,
 성경 암송 책,commercial,memorize-books,/ko/seonggyeong-amsong-chaek,medium,published,
 성경 암송 카드,commercial,memorize-cards,/ko/seonggyeong-amsong-card,medium,published,
+성경 암송 프로그램,commercial,memorize-program,,medium,planned,
 아침 기도문 모음,informational,morning-prayer-collection,,medium,planned,
+큐티 영어로,informational,qt-english,,medium,planned,
 짧은 성경 구절,informational,short-verses,/ko/seonggu/short-verses,medium,published,mid
+힘이 되는 성경구절 잠언,informational,strength-proverbs,/ko/seonggu/himi-janeon,medium,published,weak
+힘이 되는 성경구절 시편,informational,strength-psalms,/ko/seonggu/himi-sipyeon,medium,published,mid
 추수감사절 성경구절,informational,thanksgiving-day-verses,/ko/seonggu/chusu-gamsajeol,medium,published,
 오늘의 말씀 갓피플,commercial,vs-godpeople,,medium,planned,
 매일성경 큐티,commercial,vs-maeil-seonggyeong,,medium,planned,
+오늘의 말씀 생명의 삶,commercial,vs-saengmyeong-ui-sam,,medium,planned,
 환자에게 위로가 되는 성경구절,informational,comfort-sick,/ko/seonggu/hwanja-wiro,low,published,
+오늘의 말씀 한구절,informational,daily-one-verse,,low,planned,
 오늘의 말씀 뽑기,informational,daily-verse-draw,/ko/seonggu/daily-verse-draw,low,published,
+오늘의 말씀 카카오,commercial,daily-verse-kakao,,low,planned,
 전도 성경구절,informational,evangelism-verses,/ko/seonggu/jeondo,low,published,thin
 성경 구절 찾기,navigational,find-verse,,low,planned,
+말씀 묵상 다이어리,commercial,meditation-diary,,low,planned,
 말씀 묵상 영어로,informational,meditation-english,,low,planned,
 성경 암송 대회,informational,memorize-contest,/ko/seonggu/seonggyeong-amsong-daehoe,low,published,
 성경 암송 영어로,informational,memorize-english,,low,planned,
+성경 암송 노트,informational,memorize-notebook,,low,planned,
+성경 암송 구절 pdf,informational,memorize-pdf,,low,planned,
+아침 기도 시간,informational,morning-prayer-time,,low,planned,
 큐티클 제거,informational,rejected-unrelated-cuticle,,low,rejected,
+세겹줄 성경말씀,informational,threefold-cord,,low,planned,
 십일조 성경구절,informational,tithe-verses,/ko/seonggu/sibilcho,low,published,thin
 성경말씀 캘리그라피,informational,verse-calligraphy,,low,planned,
 성경말씀 영어로,informational,verse-english,,low,planned,
+성경말씀 액자,commercial,verse-frame,,low,planned,
+성경구절 이미지,informational,verse-image,,low,planned,
+성경말씀 ppt,informational,verse-ppt,,low,planned,
+성경구절 명언,informational,verse-quotes,,low,planned,
 성경말씀 카드,informational,verse-share-card,,low,planned,
 성경말씀 배경화면,informational,verse-wallpaper,,low,planned,
 청첩장 성경구절,informational,wedding-verses,/ko/seonggu/cheopjeongjang,low,published,thin
-두려울 때 성경구절,informational,fear,/ko/seonggu/duryeoum,high,published,mid
-힘들 때 성경구절,informational,hard-times,/ko/himdeul-ttae,high,published,mid
-성경 암송 100구절,informational,memorize-100-verses,/ko/seonggu/seonggyeong-amsong-sijak-22gujeol,medium,published,
-성경 암송 60구절,informational,memorize-60-verses,,medium,planned,
-힘이 되는 성경구절 시편,informational,strength-psalms,/ko/seonggu/himi-sipyeon,medium,published,mid
-세겹줄 성경말씀,informational,threefold-cord,,low,planned,
-성경 암송 구절 pdf,informational,memorize-pdf,,low,planned,
-성경 암송 노트,informational,memorize-notebook,,low,planned,
-성경말씀 ppt,informational,verse-ppt,,low,planned,
-성경구절 이미지,informational,verse-image,,low,planned,
-성경구절 명언,informational,verse-quotes,,low,planned,
-대림절 말씀 묵상,informational,advent-meditation,/ko/seonggu/daerimjeol-malsseum-myeongsang,high,published,
-힘이 되는 성경구절 잠언,informational,strength-proverbs,/ko/seonggu/himi-janeon,medium,published,weak
-성경 암송 180구절,informational,memorize-180-verses,,medium,planned,
-큐티 영어로,informational,qt-english,,medium,planned,
-오늘의 말씀 생명의 삶,commercial,vs-saengmyeong-ui-sam,,medium,planned,
-오늘의 말씀 365 묵상,informational,daily-365-meditation,,medium,planned,
-말씀 묵상 다이어리,commercial,meditation-diary,,low,planned,
-성경말씀 액자,commercial,verse-frame,,low,planned,
-오늘의 말씀 카카오,commercial,daily-verse-kakao,,low,planned,
-아침 기도 시간,informational,morning-prayer-time,,low,planned,
