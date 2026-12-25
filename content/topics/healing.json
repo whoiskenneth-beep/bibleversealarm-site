@@ -82,12 +82,12 @@
     },
     "es": {
       "slug": "sanidad",
-      "title": "Versículos de la Biblia para sanidad: 16 textos para orar",
-      "description": "16 versículos bíblicos de sanidad (Reina-Valera 1909) para orar por el cuerpo y el corazón, con una nota sobre quién los escribió y a quién.",
+      "title": "Versículos bíblicos de sanidad para un enfermo: 16 textos",
+      "description": "16 versículos bíblicos de sanidad (Reina-Valera 1909) para orar por un enfermo, por el cuerpo y por el corazón, con una nota por grupo.",
       "h1": "Versículos de la Biblia para sanidad",
       "intro": "Los versículos de la Biblia para sanidad enseñan que Dios es quien sana, que puedes pedírselo en oración y que Jesús sanó a muchos que se le acercaron. También son honestos: a veces la respuesta llega distinta de lo que pedimos. Aquí tienes dieciséis textos en cuatro grupos para orar por ti o por alguien que quieres. La sanidad bíblica abarca el cuerpo y el corazón. Estos pasajes acompañan al médico y al tratamiento, no los reemplazan.",
       "published": "2026-11-09",
-      "updated": "2026-11-09",
+      "updated": "2026-12-25",
       "groups": [
         {
           "heading": "Jehová es el que sana",
@@ -134,6 +134,10 @@
         {
           "q": "¿Cuál es el mejor versículo de la Biblia para sanidad?",
           "a": "Muchos oran con Jeremías 17:14 por ser breve, o con el Salmo 103:2-3, que cuenta la sanidad entre los beneficios de Dios. Para un corazón herido, el Salmo 147:3 es fácil de memorizar."
+        },
+        {
+          "q": "¿Qué versículos puedo leer a un enfermo?",
+          "a": "Elige textos cortos y tranquilos: el Salmo 103:2-3, el Salmo 41:3 o el Salmo 147:3. Léelos despacio, en voz baja, y ora con la persona con tus propias palabras. Si no tiene fuerzas para escuchar mucho, basta un versículo y tu compañía."
         },
         {
           "q": "¿Qué dice Santiago 5:14-16 sobre orar por los enfermos?",
