@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 3,
  "suggestions": {
   "versículos de la biblia para reflexionar": {
    "seed": "versículos de la biblia para",
@@ -3257,7 +3257,8 @@
   "versículos bíblicos de perseverancia": {
    "seed": "versículos bíblicos de",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versiculos biblicos de provisión": {
@@ -4715,7 +4716,8 @@
   "textos bíblicos para interceder": {
    "seed": "textos bíblicos para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "textos bíblicos para intercesión": {
@@ -11839,7 +11841,8 @@
   "versículos de la biblia para iniciar un culto cristiano": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos de la biblia para leer de noche": {
@@ -11864,7 +11867,8 @@
   "versículos de la biblia para mí esposo": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versículos de la biblia para mi pareja": {
@@ -12073,7 +12077,8 @@
   "versículos bíblicos de poder": {
    "seed": "versículos bíblicos de",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos bíblicos de pareja": {
@@ -13572,7 +13577,8 @@
   "textos bíblicos para hermanas": {
    "seed": "textos bíblicos para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "textos bíblicos para honrar a los pastores": {
@@ -14866,7 +14872,8 @@
   "versículos de la biblia para mis hijos": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versículos de la biblia para navidad": {
@@ -14885,13 +14892,15 @@
   "versículos de la biblia para reflexionar en la vida": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versículos de la biblia para tu esposa": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos de la biblia para tener paz y tranquilidad": {
@@ -15354,7 +15363,8 @@
   "textos biblicos para fin de año": {
    "seed": "textos bíblicos para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "textos bíblicos para grupo de alabanza": {
@@ -16038,6 +16048,93 @@
    "seed": "versículos de buenos días",
    "markets": [
     "mx",
+    "co"
+   ]
+  },
+  "versículos de la biblia para boxeadores": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "versículos de la biblia para bodas": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos de la biblia para crecimiento espiritual": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos de la biblia para iniciar un culto de oración": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "versículos de la biblia para un joven": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos bíblicos de felicidad": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx"
+   ]
+  },
+  "versículos bíblicos de la obediencia a dios": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx"
+   ]
+  },
+  "versículos bíblicos de la santa cena": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "co"
+   ]
+  },
+  "versiculos biblicos de transformacion": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos biblicos de tiempo": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "textos bíblicos para bendecir a alguien": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "textos bíblicos para dedicar a mi novia": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "textos bíblicos para trabajar en unidad": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "textos bíblicos para una mujer": {
+   "seed": "textos bíblicos para",
+   "markets": [
     "co"
    ]
   }
