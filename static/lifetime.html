@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lifetime access for $9.99 | Bible Verse Alarm</title>
+  <meta name="description" content="Get lifetime access to Bible Verse Alarm for one payment of $9.99. No subscription. Ends January 3." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#14112C" />
+  <link rel="icon" href="/assets/icon.png" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .offer { min-height: 100vh; background: linear-gradient(180deg, #14112C 0%, #241F52 45%, #6A4483 100%); color: #fff; padding: 40px 22px 56px; }
+    .offer-in { max-width: 460px; margin: 0 auto; text-align: center; }
+    .offer img { width: 84px; height: 84px; border-radius: 20px; }
+    .offer .name { font-weight: 700; margin-top: 12px; }
+    .offer h1 { font-size: 34px; margin: 22px 0 6px; }
+    .offer .price { font-family: var(--display); font-weight: 700; font-size: 84px; line-height: 1; color: #FFC24B; margin: 14px 0 8px; }
+    .offer .sub { font-size: 18px; }
+    .offer .ends { color: #FFC98F; font-weight: 700; margin-top: 8px; }
+    .offer .btn-pill { display: flex; justify-content: center; font-size: 19px; padding: 19px 24px; margin: 26px 0 10px; }
+    .offer .small { font-size: 15px; color: rgba(255,255,255,.82); }
+    .offer ol { text-align: left; margin: 30px 0 0; padding: 20px 20px 20px 42px; background: rgba(255,255,255,.09); border-radius: 18px; }
+    .offer li { margin: 8px 0; }
+    .offer .notes { text-align: left; margin-top: 22px; }
+    .offer .notes p { margin: 10px 0; }
+    .offer a.plain { color: #FFC98F; text-decoration: underline; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main class="offer">
+    <div class="offer-in">
+      <img src="/assets/icon.png" alt="Bible Verse Alarm icon" />
+      <p class="name">Bible Verse Alarm</p>
+
+      <div id="live">
+        <h1>Wake up to a Bible verse.<br />For life.</h1>
+        <p class="price">$9.99</p>
+        <p class="sub">One payment. No subscription.<br />Instead of $29.99 every year.</p>
+        <p class="ends">Ends January 3</p>
+        <a class="btn-pill" id="get" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6789787366&amp;code=NEWYEAR27">Get lifetime access</a>
+        <p class="small">Opens the App Store. Open this page on your iPhone.</p>
+        <ol>
+          <li>Tap the button. The App Store shows the offer and the price.</li>
+          <li>Confirm, then open Bible Verse Alarm.</li>
+          <li>Still seeing plans to buy? Tap <strong>Already a member? Restore</strong> and it unlocks.</li>
+        </ol>
+        <div class="notes small">
+          <p>$9.99 is the US price. In other countries, the App Store shows the price in your own currency before you pay.</p>
+          <p><strong>Already on a paid plan or free trial?</strong> This offer is for new members, so please don't buy it on top of your plan.</p>
+          <p>iPhone only. Any trouble? Email <a class="plain" href="mailto:hello@bibleversealarm.com">hello@bibleversealarm.com</a>.</p>
+        </div>
+      </div>
+
+      <div id="over" hidden>
+        <h1>This offer has ended.</h1>
+        <p class="sub">You can still get Bible Verse Alarm on the App Store.</p>
+        <a class="btn-pill" href="https://apps.apple.com/app/id6789787366?ct=lifetime_ended">See it on the App Store</a>
+      </div>
+
+      <p class="small" style="margin-top:28px"><a class="plain" href="/terms">Terms</a> · <a class="plain" href="/privacy">Privacy</a> · <a class="plain" href="/support">Support</a></p>
+    </div>
+  </main>
+  <script>
+    // The App Store code expires at midnight Pacific time at the end of January 3, 2027.
+    if (Date.now() >= Date.parse('2027-01-04T00:00:00-08:00')) {
+      document.getElementById('live').hidden = true;
+      document.getElementById('over').hidden = false;
+      document.title = 'Offer ended | Bible Verse Alarm';
+    }
+  </script>
+</body>
+</html>
