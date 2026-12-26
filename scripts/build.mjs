@@ -119,7 +119,7 @@ export function verse(ref, bibleId) {
   for (let v = +v1; v <= +(v2 || v1); v++) {
     const text = b[`${book} ${ch}:${v}`];
     if (!text) throw new Error(`"${book} ${ch}:${v}" not found in ${bibleId}`);
-    let t = bibleId.startsWith('cuv') ? cleanCUV(text) : text.trim();
+    let t = bibleId.startsWith('cuv') ? cleanCUV(text) : text.replace(/<\/?span[^>]*>/g, '').trim();
     if (/’$/.test(t) && !t.includes('‘')) t = t.slice(0, -1);
     if (/”$/.test(t) && !t.includes('“')) t = t.slice(0, -1);
     parts.push(t);
