@@ -6,22 +6,9 @@ follows the active orders, inside the hard limits of RUN.md and the governor (or
 never override QA, APP_FACTS or LICENSES). If an order conflicts with those, skip it and say why in the daily report.
 Report progress on **each** active order, by name (HQ-1, HQ-2, ...), in the daily report under "HQ orders": what was done or why it was skipped.
 
-## DO FIRST (open queue items, updated by Marketing HQ 2026-12-25)
-| Run | Locale | Page | Do | Status |
-|---|---|---|---|---|
-| B | zh-hant + ko | none (keyword research) | HQ-4 "use the empty run" (below) | **OPEN**, next Run B (2026-12-25 18:00 MYT) |
-
-Done, thank you: HQ-3 on `/bible-verses-about/new-beginnings` (logged 2026-12-24; don't redo it, only measure it) and every row of the HQ-2 queue table.
-
-### HQ-4: use the empty Run B for the overdue keyword research (2026-12-25, one run)
-**Why:** the 2026-12-24 Run B made no page and no optimization, because no planned zh/ko keyword and no page was eligible. The same report says the
-Monday extras, including `keyword-scout-zh` and `keyword-scout-ko`, have been carried over since 2026-12-21. RUN.md step 0.4 says never defer them twice.
-**What:** the next Run B starts with `keyword-scout-zh` and `keyword-scout-ko`, at their normal RUN.md size, so there are new planned keywords to write
-from. Prefer install-intent topics (alarm, morning, Bible app, habit) over more verse lists. If budget is left, do the next carried-over item.
-If the run can't fit both scouts, do one, and say which one is left. The regular Monday extras on 2026-12-28 then follow RUN.md as usual.
-**Measure:** new `planned` rows with a filled `serp` column in the zh and ko keyword files, and Run B publishing again by 2026-12-27.
-**Limits:** no extra pages or slots; QA, APP_FACTS, LICENSES and Pro caps stand.
-**Until:** done once both scouts are logged in a Run B daily report.
+## DO FIRST (open queue items, updated by Marketing HQ 2026-12-26)
+Nothing open. Done, thank you: HQ-4 (both keyword scouts, Run B 2026-12-25), HQ-3 on `/bible-verses-about/new-beginnings` (logged 2026-12-24;
+don't redo it, only measure it) and every row of the HQ-2 queue table.
 
 ### HQ-3: New Year wording on the new-beginnings page (2026-12-24, decide 2027-01-08)
 **Why:** the New Year is a week away and the site has no page aimed at "Bible verses for the new year". New en pages are paused (HQ-1) and would not
@@ -157,4 +144,6 @@ If it can't be done, say why under "HQ orders". Nothing else changes; the other 
 **Until:** done once it is logged in `seo/experiments.csv` with `HQ-2 buyer words`.
 
 ## Finished orders
-(none yet)
+- HQ-4 (done 2026-12-25): `keyword-scout-zh` added 9 planned rows and `keyword-scout-ko` 9. Most `serp` cells are still empty because search
+  results in Chinese and Korean can't be read from the bot's environment. Marketing HQ has asked Kenneth whether to publish without that check;
+  until Kenneth answers, the RUN.md rule stands.
