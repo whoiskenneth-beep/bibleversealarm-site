@@ -1498,14 +1498,6 @@ date,locale,keyword,position,clicks,impressions,page,country
 2026-12-14,zh-hant,靈修七星步,10.0,0,1,https://bibleversealarm.com/zh-hant/lingxiu-qixingbu,twn
 2026-12-14,ko,성탄절 성경구절,40.0,0,4,https://bibleversealarm.com/ko/seonggu/seongtanjeol,kor
 2026-12-14,ko,오늘의 말씀 뽑기,9.0,0,5,https://bibleversealarm.com/ko/seonggu/daily-verse-draw,kor
-2026-12-19,zh-hant,祝福結婚金句,9.0,1,2,https://bibleversealarm.com/zh-hant/jingwen/wedding,twn
-2026-12-20,es,texto biblico para iniciar el dia,1.0,1,1,https://bibleversealarm.com/es/versiculos-biblicos/para-la-manana,slv
-2026-12-20,zh-hans,圣经金句祝福,10.0,1,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,nzl
-2026-12-23,es,versículos de familia y amor,10.0,1,1,https://bibleversealarm.com/es/versiculos-biblicos/familia,ven
-2026-12-23,zh-hant,基督教祝福语,15.0,1,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,hkg
-2026-12-24,zh-hant,平安聖經金句,9.0,1,3,https://bibleversealarm.com/zh-hant/jingwen/peace,twn
-2026-12-24,zh-hant,洗禮祝福語,19.0,1,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,hkg
-2026-12-24,zh-hant,浸禮祝福金句,18.0,1,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,hkg
 2026-12-15,en,bible alarm,10.0,0,1,https://bibleversealarm.com/what-is-a-bible-verse-alarm,usa
 2026-12-15,en,bible alarm,8.0,0,1,https://bibleversealarm.com/what-is-a-bible-verse-alarm,vnm
 2026-12-15,en,bible alarm app,13.0,0,1,https://bibleversealarm.com/,mys
@@ -1552,6 +1544,15 @@ date,locale,keyword,position,clicks,impressions,page,country
 2026-12-15,ko,성경 암송,42.0,0,1,https://bibleversealarm.com/ko/seonggu/seonggyeong-amsong-gujeol,kor
 2026-12-15,ko,오늘의 말씀 뽑기,6.7,0,3,https://bibleversealarm.com/ko/seonggu/daily-verse-draw,kor
 2026-12-15,ko,오늘의 말씀뽑기,10.0,0,2,https://bibleversealarm.com/ko/seonggu/daily-verse-draw,kor
+2026-12-19,zh-hant,祝福結婚金句,9.0,1,2,https://bibleversealarm.com/zh-hant/jingwen/wedding,twn
+2026-12-20,es,texto biblico para iniciar el dia,1.0,1,1,https://bibleversealarm.com/es/versiculos-biblicos/para-la-manana,slv
+2026-12-20,zh-hans,圣经金句祝福,10.0,1,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,nzl
+2026-12-23,es,versículos de familia y amor,10.0,1,1,https://bibleversealarm.com/es/versiculos-biblicos/familia,ven
+2026-12-23,zh-hant,基督教祝福语,15.0,1,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,hkg
+2026-12-24,zh-hant,平安聖經金句,9.0,1,3,https://bibleversealarm.com/zh-hant/jingwen/peace,twn
+2026-12-24,zh-hant,洗禮祝福語,19.0,1,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,hkg
+2026-12-24,zh-hant,浸禮祝福金句,18.0,1,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,hkg
+2026-12-25,zh-hant,洗禮經文,17.0,1,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,hkg
 2026-12-16,es,bendiciones que dios nos da,59.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,usa
 2026-12-16,en,bible alarm app,24.0,0,1,https://bibleversealarm.com/best-christian-apps-iphone,usa
 2026-12-16,en,bible alarm app,21.0,0,1,https://bibleversealarm.com/bible-memory-app,usa
@@ -2840,3 +2841,186 @@ date,locale,keyword,position,clicks,impressions,page,country
 2026-12-24,zh-hant,聖經金句祝福,10.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,vnm
 2026-12-24,ko,오늘의 성경말씀 뽑기,8.0,0,1,https://bibleversealarm.com/ko/seonggu/daily-verse-draw,kor
 2026-12-24,ko,축복 성경 구절,52.0,0,1,https://bibleversealarm.com/ko/seonggu/chukbok,kor
+2026-12-25,en,alarm bible app,31.0,0,2,https://bibleversealarm.com/prayer-reminder-app-christian,usa
+2026-12-25,en,being in christ scripture,38.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,being in christ verses,39.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,believing in god bible verses,81.0,0,1,https://bibleversealarm.com/bible-verses-about/faith,usa
+2026-12-25,es,bendiciones biblicas,52.5,0,2,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,mex
+2026-12-25,es,bendiciones de dios en la biblia,70.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,arg
+2026-12-25,es,bendiciones de dios para todos,92.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,mex
+2026-12-25,es,bendiciones palabra,47.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,arg
+2026-12-25,en,bible alarm app,15.0,0,2,https://bibleversealarm.com/,usa
+2026-12-25,en,bible passages about joy,95.0,0,1,https://bibleversealarm.com/bible-verses-about/joy,nzl
+2026-12-25,en,bible passages about not giving up,78.0,0,1,https://bibleversealarm.com/bible-verses-about/not-giving-up,can
+2026-12-25,en,bible scripture about faith,66.0,0,1,https://bibleversealarm.com/bible-verses-about/faith,usa
+2026-12-25,en,bible scripture on faith,72.0,0,1,https://bibleversealarm.com/bible-verses-about/faith,usa
+2026-12-25,en,bible scriptures on faith,91.0,0,1,https://bibleversealarm.com/bible-verses-about/faith,are
+2026-12-25,en,bible verse about faith in god,28.5,0,2,https://bibleversealarm.com/bible-verses-about/faith,ind
+2026-12-25,en,bible verse about having faith,12.0,0,1,https://bibleversealarm.com/bible-verses-about/faith,usa
+2026-12-25,en,bible verse about identity,54.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,bible verse about identity in christ,47.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,bible verse about loneliness,77.0,0,1,https://bibleversealarm.com/bible-verses-about/loneliness,usa
+2026-12-25,en,bible verse about solitude,29.0,0,3,https://bibleversealarm.com/bible-verses-about/loneliness,usa
+2026-12-25,en,bible verse about students,83.0,0,1,https://bibleversealarm.com/bible-verses-about/college-students,usa
+2026-12-25,en,bible verse for loneliness,75.0,0,1,https://bibleversealarm.com/bible-verses-about/loneliness,usa
+2026-12-25,en,bible verse identity in christ,49.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,bible verse joy,83.0,0,1,https://bibleversealarm.com/bible-verses-about/joy,sgp
+2026-12-25,en,bible verse on faith,75.5,0,2,https://bibleversealarm.com/bible-verses-about/faith,aus
+2026-12-25,en,bible verse on identity,54.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,bible verse on identity in christ,49.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,bible verse on joy,93.0,0,1,https://bibleversealarm.com/bible-verses-about/joy,usa
+2026-12-25,en,bible verses about faith,81.0,0,1,https://bibleversealarm.com/bible-verses-about/faith,can
+2026-12-25,en,bible verses about feeling alone,78.0,0,1,https://bibleversealarm.com/bible-verses-about/loneliness,usa
+2026-12-25,en,bible verses about joy,90.4,0,5,https://bibleversealarm.com/bible-verses-about/joy,usa
+2026-12-25,en,bible verses about joy,92.0,0,1,https://bibleversealarm.com/bible-verses-about/joy,zaf
+2026-12-25,en,bible verses about loneliness,74.5,0,2,https://bibleversealarm.com/bible-verses-about/loneliness,usa
+2026-12-25,en,bible verses about loneliness,70.0,0,1,https://bibleversealarm.com/bible-verses-about/loneliness,zwe
+2026-12-25,en,bible verses about my identity in christ,17.0,0,4,https://bibleversealarm.com/bible-verses-about/identity-in-christ,isr
+2026-12-25,en,bible verses about my identity in christ,50.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,bible verses about new beginnings,37.5,0,2,https://bibleversealarm.com/bible-verses-about/new-beginnings,tha
+2026-12-25,en,bible verses about new beginnings,33.5,0,2,https://bibleversealarm.com/bible-verses-about/new-beginnings,usa
+2026-12-25,en,bible verses about not giving up,55.0,0,1,https://bibleversealarm.com/bible-verses-about/not-giving-up,nzl
+2026-12-25,en,bible verses about starting a new chapter in life,72.0,0,1,https://bibleversealarm.com/bible-verses-about/new-beginnings,usa
+2026-12-25,en,bible verses for lonely people,68.0,0,1,https://bibleversealarm.com/bible-verses-about/loneliness,usa
+2026-12-25,en,bible verses for when you feel alone,76.0,0,1,https://bibleversealarm.com/bible-verses-about/loneliness,usa
+2026-12-25,en,bible verses identity in christ,49.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,bible verses joy,84.0,0,1,https://bibleversealarm.com/bible-verses-about/joy,gha
+2026-12-25,en,bible verses of loneliness,34.0,0,3,https://bibleversealarm.com/bible-verses-about/loneliness,phl
+2026-12-25,en,bible verses on giving up,63.0,0,1,https://bibleversealarm.com/bible-verses-about/not-giving-up,can
+2026-12-25,en,bible verses on identity and purpose,44.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,nzl
+2026-12-25,en,bible verses on loneliness,71.0,0,1,https://bibleversealarm.com/bible-verses-about/loneliness,usa
+2026-12-25,en,bible verses to read before an interview,39.0,0,1,https://bibleversealarm.com/bible-verses-about/job-interview,usa
+2026-12-25,en,biblical quotes about joy,63.0,0,1,https://bibleversealarm.com/bible-verses-about/joy,usa
+2026-12-25,en,biblical verses on loneliness,72.0,0,1,https://bibleversealarm.com/bible-verses-about/loneliness,usa
+2026-12-25,en,christian alarm clock,11.0,0,2,https://bibleversealarm.com/christian-alarm-clock,usa
+2026-12-25,en,christian devotional app for iphone,43.0,0,1,https://bibleversealarm.com/best-christian-apps-iphone,usa
+2026-12-25,en,christian identity verses,77.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,christian iphone app,72.0,0,1,https://bibleversealarm.com/best-christian-apps-iphone,usa
+2026-12-25,es,citas biblicas para la tristeza,77.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/tristeza,usa
+2026-12-25,es,citas biblico mensajes cristianos de cumpleaños,55.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,mex
+2026-12-25,en,everyday is a new beginning bible verse,45.0,0,1,https://bibleversealarm.com/bible-verses-about/new-beginnings,usa
+2026-12-25,en,good bible verses for college students,55.0,0,1,https://bibleversealarm.com/bible-verses-about/college-students,usa
+2026-12-25,en,i am in christ scripture,64.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,identity bible verses,51.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,identity in christ bible verse,41.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,can
+2026-12-25,en,identity in christ bible verse,39.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,nga
+2026-12-25,en,identity in christ bible verse,50.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,identity in christ bible verses,37.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,nga
+2026-12-25,en,identity in christ scripture,43.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,nga
+2026-12-25,en,identity in christ verse,39.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,nga
+2026-12-25,en,identity in christ verse,54.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,identity in christ verses,39.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,can
+2026-12-25,en,identity in christ verses,37.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,gbr
+2026-12-25,en,identity in christ verses,38.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,nga
+2026-12-25,en,identity in god verses,52.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,identity verses in bible,71.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,identity with christ verses,72.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,nga
+2026-12-25,en,in christ bible verses,43.5,0,2,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,joy in scriptures,69.0,0,1,https://bibleversealarm.com/bible-verses-about/joy,usa
+2026-12-25,en,joy scriptures,84.0,0,1,https://bibleversealarm.com/bible-verses-about/joy,usa
+2026-12-25,en,joyful scripture,72.0,0,1,https://bibleversealarm.com/bible-verses-about/joy,usa
+2026-12-25,en,loneliness bible verses,71.0,0,1,https://bibleversealarm.com/bible-verses-about/loneliness,usa
+2026-12-25,es,mensajes biblicos de cumpleaños,34.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,mex
+2026-12-25,es,mensajes de la biblia,11.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/versiculos-para-whatsapp,bol
+2026-12-25,en,my identity in christ verses,44.3,0,3,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,our identity in christ scriptures,50.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,scripture about our identity in christ,22.0,0,4,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,scripture for a job interview,40.0,0,1,https://bibleversealarm.com/bible-verses-about/job-interview,usa
+2026-12-25,en,scripture for identity in christ,47.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,scripture for job interview,45.5,0,2,https://bibleversealarm.com/bible-verses-about/job-interview,usa
+2026-12-25,en,scripture on joy,72.0,0,1,https://bibleversealarm.com/bible-verses-about/joy,usa
+2026-12-25,en,scripture on new beginnings,45.0,0,1,https://bibleversealarm.com/bible-verses-about/new-beginnings,usa
+2026-12-25,en,scripture on our identity in christ,50.0,0,2,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,scriptures about who you are in christ,43.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,scriptures of joy in the bible,68.0,0,1,https://bibleversealarm.com/bible-verses-about/joy,can
+2026-12-25,en,scriptures on being in christ,27.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,scriptures on faith,71.0,0,3,https://bibleversealarm.com/bible-verses-about/faith,bwa
+2026-12-25,en,scriptures on faith,72.0,0,1,https://bibleversealarm.com/bible-verses-about/faith,nzl
+2026-12-25,en,scriptures on happiness and joy,76.0,0,1,https://bibleversealarm.com/bible-verses-about/joy,usa
+2026-12-25,en,scriptures on identity for youth,93.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,scriptures on identity in christ,80.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,scriptures on my identity in christ,45.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,scriptures on new,43.0,0,1,https://bibleversealarm.com/bible-verses-about/new-beginnings,usa
+2026-12-25,en,scriptures on reassurance,60.0,0,1,https://bibleversealarm.com/bible-verses-about,usa
+2026-12-25,en,short bible verses about not giving up,9.0,0,1,https://bibleversealarm.com/bible-verses-about/not-giving-up,fra
+2026-12-25,es,texto biblico que hable de la familia,66.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/familia,usa
+2026-12-25,es,texto bíblico para la familia,50.5,0,2,https://bibleversealarm.com/es/versiculos-biblicos/familia,usa
+2026-12-25,es,textos biblicos que hablen de la familia,90.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/familia,usa
+2026-12-25,es,un texto que hable de la familia,98.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/familia,usa
+2026-12-25,en,unwavering faith bible verse,85.0,0,1,https://bibleversealarm.com/bible-verses-about/faith,usa
+2026-12-25,en,verse about identity in christ,50.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,verse for study,79.0,0,1,https://bibleversealarm.com/bible-verses-about/college-students,phl
+2026-12-25,en,verses about being in christ,49.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,verses about who we are in christ,45.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,verses about your identity in christ,44.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,verses for identity in christ,77.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,verses identity in christ,46.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,verses on identity,77.0,0,2,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,verses on identity in christ,29.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,can
+2026-12-25,en,verses on identity in christ,49.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,verses on new beginnings,56.0,0,1,https://bibleversealarm.com/bible-verses-about/new-beginnings,gbr
+2026-12-25,en,verses on who i am in christ,47.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,verses on your identity in christ,45.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,es,versiculo de la biblia de bendicion,38.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,usa
+2026-12-25,es,versiculos biblicos para bodas cristianas,50.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/boda,usa
+2026-12-25,es,versiculos biblicos para la familia,78.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/familia,arg
+2026-12-25,es,versiculos biblicos que hablen de la familia,84.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/familia,usa
+2026-12-25,es,versiculos de bendicion,31.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,chl
+2026-12-25,es,versiculos de bendicion para la familia,55.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/familia,col
+2026-12-25,es,versiculos de la biblia en momentos de angustia,74.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/tristeza,usa
+2026-12-25,es,versiculos de la biblia para bendecir,38.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/bendicion,usa
+2026-12-25,es,versiculos de la biblia sobre la familia unida,92.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/familia,usa
+2026-12-25,es,versiculos de tristeza,85.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/tristeza,arg
+2026-12-25,es,versiculos para familia,50.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/familia,arg
+2026-12-25,es,versiculos para la familia,47.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/familia,arg
+2026-12-25,es,versiculos para pedir perdon a dios,44.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/pedir-perdon,usa
+2026-12-25,es,versiculos que hablen de la familia,91.0,0,2,https://bibleversealarm.com/es/versiculos-biblicos/familia,pan
+2026-12-25,es,versiculos trabajo,23.7,0,3,https://bibleversealarm.com/es/versiculos-biblicos/trabajo,col
+2026-12-25,es,versículo corto de la biblia,9.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/versiculos-para-whatsapp,ven
+2026-12-25,es,versículo de la mañana reina valera,9.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/para-la-manana,chl
+2026-12-25,es,versículos para cumpleaños,60.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/cumpleanos,nic
+2026-12-25,es,versículos para dormir reina valera,1.0,0,3,https://bibleversealarm.com/es/versiculos-biblicos/dormir,ven
+2026-12-25,es,versículos sobre el trabajo,65.0,0,1,https://bibleversealarm.com/es/versiculos-biblicos/trabajo,arg
+2026-12-25,en,what is the best free bible app for iphone,86.0,0,1,https://bibleversealarm.com/best-christian-apps-iphone,usa
+2026-12-25,en,whats a bible verse about not giving up,4.0,0,1,https://bibleversealarm.com/bible-verses-about/not-giving-up,usa
+2026-12-25,en,where to buy godly alarm,12.0,0,1,https://bibleversealarm.com/,bra
+2026-12-25,en,where to buy lonely scripture,7.0,0,1,https://bibleversealarm.com/bible-verses-about/loneliness,are
+2026-12-25,en,who i am in christ bible verses,48.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,who we are in christ bible verses,44.0,0,1,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,who we are in christ scriptures,67.5,0,2,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,en,your identity in christ verses,41.7,0,3,https://bibleversealarm.com/bible-verses-about/identity-in-christ,usa
+2026-12-25,zh-hant,受洗祝福金句,6.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,chn
+2026-12-25,zh-hant,受洗祝福金句,11.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,hkg
+2026-12-25,zh-hant,受浸金句,11.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,hkg
+2026-12-25,zh-hans,圣经金句祝福,9.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,phl
+2026-12-25,zh-hant,基督教喪禮慰問語,11.5,0,2,https://bibleversealarm.com/zh-hant/jingwen/condolence,hkg
+2026-12-25,zh-hant,基督教喪禮慰問語,10.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/condolence,twn
+2026-12-25,zh-hant,基督教安慰過世簡訊,10.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/condolence,hkg
+2026-12-25,zh-hant,基督教祝福新人的話,9.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/wedding,twn
+2026-12-25,zh-hans,基督教祝福金句,8.5,0,2,https://bibleversealarm.com/zh-hans/jingwen/blessing,can
+2026-12-25,zh-hans,基督教祝福金句,6.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,gbr
+2026-12-25,zh-hans,基督教祝福金句,1.0,0,2,https://bibleversealarm.com/zh-hans/jingwen/blessing,jpn
+2026-12-25,zh-hans,基督教祝福金句,10.5,0,2,https://bibleversealarm.com/zh-hans/jingwen/blessing,mys
+2026-12-25,zh-hant,基督教結婚祝福金句,9.5,0,2,https://bibleversealarm.com/zh-hant/jingwen/wedding,hkg
+2026-12-25,zh-hant,基督教結婚祝福金句,9.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/wedding,twn
+2026-12-25,zh-hant,安慰病人聖經金句,11.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/encourage-the-sick,twn
+2026-12-25,zh-hant,平安聖經金句,7.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/peace,hkg
+2026-12-25,zh-hant,平安聖經金句,8.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/peace,mac
+2026-12-25,zh-hant,平安聖經金句,11.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/peace,twn
+2026-12-25,zh-hant,水禮的意義,4.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,chn
+2026-12-25,zh-hant,洗禮祝福經文,11.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,hkg
+2026-12-25,zh-hant,洗禮金句,8.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/baptism,mac
+2026-12-25,zh-hans,祝福祷告经文,8.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,gbr
+2026-12-25,zh-hant,結婚祝福金句,9.0,0,4,https://bibleversealarm.com/zh-hant/jingwen/wedding,twn
+2026-12-25,zh-hans,聖經 不要為明天憂慮,11.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/tomorrow-worry,can
+2026-12-25,zh-hant,聖經死亡安慰,19.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/condolence,twn
+2026-12-25,zh-hans,聖經祝福金句,6.0,0,1,https://bibleversealarm.com/zh-hans/jingwen/blessing,mys
+2026-12-25,zh-hant,聖經祝福金句,12.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,can
+2026-12-25,zh-hant,聖經金句平安,8.6,0,5,https://bibleversealarm.com/zh-hant/jingwen/peace,twn
+2026-12-25,zh-hant,聖經金句祝福,1.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,phl
+2026-12-25,zh-hant,聖經金句祝福,9.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/blessing,usa
+2026-12-25,zh-hant,聖經金句結婚祝福,5.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/wedding,hkg
+2026-12-25,zh-hans,詩篇金句,4.3,0,3,https://bibleversealarm.com/zh-hans/jingwen/psalms,usa
+2026-12-25,zh-hant,鼓勵病人的經文,10.0,0,1,https://bibleversealarm.com/zh-hant/jingwen/encourage-the-sick,twn
+2026-12-25,ko,큐티 영어 로,10.5,0,2,https://bibleversealarm.com/ko/qt-tteut,kor
+2026-12-25,ko,큐티 영어로,8.0,0,1,https://bibleversealarm.com/ko/qt-tteut,kor
