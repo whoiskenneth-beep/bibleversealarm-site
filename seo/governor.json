@@ -39,11 +39,11 @@
       "optimizations_per_day": 2,
       "status": "grow",
       "published": 46,
-      "indexed": 37,
-      "indexation_rate": 0.8
+      "indexed": 38,
+      "indexation_rate": 0.83
     }
   },
-  "indexation_updated": "2026-12-26",
+  "indexation_updated": "2026-12-27",
   "history": [
     {
       "date": "2026-10-22",
