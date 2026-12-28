@@ -7,7 +7,7 @@ import os from 'node:os';
 import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-const SINCE = '2026-12-28'; // tracking went live; nothing exists before this
+const SINCE = '2026-12-28'; // tracking went live; the first 5 events (before 08:30 UTC) were our own test
 let key = process.env.POSTHOG_KEY;
 if (!key) { try { key = fs.readFileSync(path.join(os.homedir(), '.config/bibleversealarm/posthog-key'), 'utf8'); } catch {} }
 if (!key) { console.log('store_clicks: no POSTHOG_KEY, skipped'); process.exit(0); }
@@ -16,7 +16,8 @@ async function query(sql) {
   const r = await fetch('https://us.posthog.com/api/projects/505872/query/', {
     method: 'POST', signal: AbortSignal.timeout(45000),
     headers: { Authorization: `Bearer ${key.trim()}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ query: { kind: 'HogQLQuery', query: sql } }),
+    // force_blocking: without it PostHog returns a cached result for a repeated query.
+    body: JSON.stringify({ query: { kind: 'HogQLQuery', query: sql }, refresh: 'force_blocking' }),
   });
   if (!r.ok) throw new Error(`PostHog HTTP ${r.status}`);
   return (await r.json()).results;
@@ -25,7 +26,7 @@ async function query(sql) {
 const select = (dim, days) => `select ${dim} as k,
   uniqIf(distinct_id, event = 'site_page_view') as views, uniqIf(distinct_id, event = 'site_store_click') as clicks
   from events where event in ('site_page_view', 'site_store_click') and properties.$lib = 'bva-site'
-  and timestamp >= toDateTime('${SINCE} 00:00:00') and timestamp > now() - interval ${days} day
+  and timestamp >= toDateTime('${SINCE} 08:30:00', 'UTC') and timestamp > now() - interval ${days} day
   group by k order by clicks desc, views desc limit 300`;
 const [p7, p28, ref28, btn28] = await Promise.all([
   query(select('properties.path', 7)), query(select('properties.path', 28)),
