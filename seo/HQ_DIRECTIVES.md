@@ -8,6 +8,7 @@ Report progress on **each** active order, by name (HQ-1, HQ-2, ...), in the dail
 
 ## DO FIRST (open queue items, updated by SEO HQ 2026-12-28)
 **HQ-5 is open: next unfinished row of its queue table, both runs.** HQ-2, HQ-3 and HQ-4 are done (HQ-3: only measure it, don't redo it).
+Run B: when its HQ-5 rows are finished, go on with HQ-6.
 Run A also still owes the HQ-1 verdict (see "Two reporting fixes for Run A").
 
 ### HQ-5: how-to pages close to what the app does (2026-12-29 → 2027-01-25, decide 2027-01-26)
@@ -44,6 +45,25 @@ Add each row to `seo/keywords/<lang>.csv` when you start it.
 **Metric:** App Store clicks per visit in `seo/data/store_clicks.md` ("app + how-to pages" vs "verse pages"), plus Google impressions of these pages.
 Baseline: click counting began 2026-12-28, so there is no earlier number; Apple counted 4 first-time downloads from websites in 2026-12-01..26 and
 4 in November (all websites, not only ours). New pages usually need 2-6 weeks to be seen, so on 2027-01-26 judge impressions first, clicks second.
+
+### HQ-6: Chinese + Korean pages without the Google check, easy topics only (2026-12-28, decide 2027-01-31)
+Approved by Kenneth 2026-12-28 ("Yes, easy topics only").
+**Why:** Chinese and Korean search results can't be read from the bot's environment, so planned rows with an empty or `unchecked` `serp` cell were stuck.
+Chinese pages brought 7 of our 9 Google clicks in the 7 days to 2026-12-26.
+**What (Run B only, zh-hant + ko):** after the HQ-5 Run B rows, use the normal new-page slot for `planned` rows that pass the "easy" test below, even if
+the search check can't be done. This is an exception to the `serp` rule in RUN.md step 2 and PLAYBOOK §4, for these two locales only.
+Try the check once first. If it works, follow its verdict (`giants` = skip). If it doesn't, write `unchecked` in `serp` and carry on.
+**Easy = all of these:**
+- a specific phrase with a clear question or need, not a head term (not 每日靈修, 靈修默想, 오늘의 말씀 기도);
+- a full answer fits on one page, using the Bible texts marked USE in LICENSES;
+- not another brand or app (갓피플, 매일성경, 생명의 삶, 카카오), and not an "app" or statistics search;
+- not looking for a file, picture or product (圖片, 早安圖, 日曆, 金句卡, pdf, ppt, 배경화면, 액자), or for English wording;
+- no live or HQ-5 page already answers it. If one does, improve that page in an optimization slot instead.
+If unsure, it is not easy: skip it. Rows to look at first, each still has to pass the test: zh-hant 靈修筆記, 靈修分享, 聖經金句 喜樂;
+ko 말씀 묵상 시간, 말씀 묵상 구절, 세겹줄 성경말씀. If no row passes, publish nothing new and say so.
+**Limits:** QA, APP_FACTS, LICENSES, governor and Pro caps stand. No extra pages beyond the slot.
+**Report:** under "HQ orders": the keyword, why it counts as easy, and whether the check worked. Put `HQ-6` in the daily report line for each page.
+**Metric:** Google impressions and clicks of the HQ-6 pages. Baseline 0 (new pages); all pages, 7 days to 2026-12-26: Chinese 7 clicks, Korean 0.
 
 ### HQ-3: New Year wording on the new-beginnings page (2026-12-24, decide 2027-01-08)
 **Why:** the New Year is a week away and the site has no page aimed at "Bible verses for the new year". New en pages are paused (HQ-1) and would not
@@ -180,5 +200,5 @@ If it can't be done, say why under "HQ orders". Nothing else changes; the other 
 
 ## Finished orders
 - HQ-4 (done 2026-12-25): `keyword-scout-zh` added 9 planned rows and `keyword-scout-ko` 9. Most `serp` cells are still empty because search
-  results in Chinese and Korean can't be read from the bot's environment. Marketing HQ has asked Kenneth whether to publish without that check;
-  until Kenneth answers, the RUN.md rule stands.
+  results in Chinese and Korean can't be read from the bot's environment. Kenneth decided on 2026-12-28:
+  publish without that check, easy topics only (see HQ-6).
