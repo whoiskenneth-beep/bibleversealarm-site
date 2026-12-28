@@ -46,5 +46,8 @@ Upstream claim we haven't confirmed: "Google retired FAQ rich results for all si
 | `googleapis` npm SDK | Huge dependency for two endpoints; replaced by ~40 lines of fetch + JWT. |
 | Paid SEO MCPs (Ahrefs, Semrush, DataForSEO) | Not free. |
 | Firecrawl plugin | Free tier too small for daily use; needs auth. |
+| `elmohq/elmo`, `danishashko/geo-aeo-tracker`, `limelit-co/open` (AI-visibility trackers, 2026-12-28) | Open source, but they need API keys for the AI engines, which usually cost money. Our Gemini panel + hand checks cover this at $0. |
+| `iannuttall/seo` (Search Console skill, 2026-12-28) | Needs an account and access to our Search Console on their server; `gsc_pull.mjs` already does it. |
+| Microsoft Clarity (2026-12-28) | Free, but records visitors' sessions; `store_clicks.mjs` answers the question without that. |
 | Google Indexing API | Only for job postings/livestreams. Never use it for these pages. |
 | Postiz / Pinterest + Threads APIs | Kenneth chose a manual weekly pack instead (2026-10-22): no developer apps, tokens or approvals. Revisit if the pack brings clicks. |
