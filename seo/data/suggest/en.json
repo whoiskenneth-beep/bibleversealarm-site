@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 3,
  "suggestions": {
   "bible verses about love": {
    "seed": "bible verses about",
@@ -15225,6 +15225,24 @@
   },
   "verse of the day today youversion": {
    "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for new year 2027": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for january 2027": {
+   "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for the new year": {
+   "seed": "bible verses for",
    "markets": [
     "us"
    ]

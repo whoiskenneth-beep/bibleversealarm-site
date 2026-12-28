@@ -1,6 +1,6 @@
 # App Store clicks per page
 
-Automatic (scripts/store_clicks.mjs), 2026-12-28T08:25 UTC. Counting started 2026-12-28. "Visits" are page loads with JavaScript on; ad blockers hide some.
+Automatic (scripts/store_clicks.mjs), 2026-12-28T08:59 UTC. Counting started 2026-12-28. "Visits" are page loads with JavaScript on; ad blockers hide some.
 Small numbers are noise: compare pages only once each has 50+ visits.
 
 ## By page type, last 28 days

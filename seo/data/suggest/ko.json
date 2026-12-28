@@ -1,5 +1,5 @@
 {
- "cursor": 6,
+ "cursor": 0,
  "suggestions": {
   "성경구절": {
    "seed": "성경구절",
@@ -1356,6 +1356,12 @@
    "seed": "큐티",
    "markets": [
     "kr"
+   ]
+  },
+  "성경 암송 방법": {
+   "seed": "성경 암송",
+   "markets": [
+    "naver"
    ]
   }
  }
