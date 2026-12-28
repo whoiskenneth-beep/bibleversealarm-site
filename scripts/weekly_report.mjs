@@ -87,6 +87,14 @@ for (const r of best) {
 const clicks = hist.filter((r) => r.date >= windows.now[0] && +r.clicks > 0);
 if (clicks.length) L.push('', `**Clicks this week:** ${clicks.map((r) => `"${r.keyword}" → ${r.page.replace('https://bibleversealarm.com', '')} (${r.clicks})`).join('; ')}`);
 
+// App Store clicks (scripts/store_clicks.mjs)
+try {
+  const c = JSON.parse(read('seo/data/store_clicks.json'));
+  L.push('', `## App Store clicks from the site (28 days to ${c.updated.slice(0, 10)}, counting since ${c.since})`, '');
+  L.push(c.by_kind_28d.map((k) => `${k.key}: ${k.clicks} clicks / ${k.views} visits`).join(' · ') || 'No visits counted yet.');
+  for (const p of c.pages_28d.filter((r) => r.clicks).slice(0, 5)) L.push(`- ${p.key}: ${p.clicks} clicks / ${p.views} visits`);
+} catch {}
+
 // AI visibility
 try {
   const sov = JSON.parse(read('geo/sov.json'));

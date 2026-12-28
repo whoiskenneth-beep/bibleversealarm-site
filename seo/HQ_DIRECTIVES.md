@@ -6,9 +6,44 @@ follows the active orders, inside the hard limits of RUN.md and the governor (or
 never override QA, APP_FACTS or LICENSES). If an order conflicts with those, skip it and say why in the daily report.
 Report progress on **each** active order, by name (HQ-1, HQ-2, ...), in the daily report under "HQ orders": what was done or why it was skipped.
 
-## DO FIRST (open queue items, updated by Marketing HQ 2026-12-26)
-Nothing open. Done, thank you: HQ-4 (both keyword scouts, Run B 2026-12-25), HQ-3 on `/bible-verses-about/new-beginnings` (logged 2026-12-24;
-don't redo it, only measure it) and every row of the HQ-2 queue table.
+## DO FIRST (open queue items, updated by SEO HQ 2026-12-28)
+**HQ-5 is open: next unfinished row of its queue table, both runs.** HQ-2, HQ-3 and HQ-4 are done (HQ-3: only measure it, don't redo it).
+Run A also still owes the HQ-1 verdict (see "Two reporting fixes for Run A").
+
+### HQ-5: how-to pages close to what the app does (2026-12-29 → 2027-01-25, decide 2027-01-26)
+Ordered by Kenneth 2026-12-28: verse pages are good, but we also want content that relates to the app (disciplines, ways to memorize verses, etc.).
+**Why:** someone searching "Bible verses about X" wants a verse. Someone searching "how to wake up early to pray" has the problem the app solves.
+On 2026-12-28 we read Google page 1 for each row below: small blogs, church sites and small apps rank for them, so they are winnable.
+**What: this queue uses the new-page slot, not the optimization slot.** Optimizations carry on as usual.
+- **Run A: one new page per run in total** (en or es, in table order), from the run that fires at 06:00 MYT on 2026-12-29. HQ-1's pause on new
+  en/es pages stays for everything else. The locale with no new page that run keeps HQ-1's extra optimization until HQ-1 is decided.
+- **Run B: one new page per run in total**, in table order. "SERP unverifiable" is not a reason to skip: the check is done (last column).
+
+| # | Run | Locale | Main search | Suggested slug | Angle that makes it ours | Page 1 on 2026-12-28 |
+|---|---|---|---|---|---|---|
+| 1 | A | en | how to wake up early to pray | `/how-to-wake-up-early-to-pray` | night-before setup, moving 15 min earlier, a first-5-minutes plan, what to do after a missed day | mixed: #1 is a small site's 2012 post, plus Val Marie Paper, YouTube |
+| 2 | A | es | cómo levantarse temprano para orar / orar en la madrugada | `/es/como-levantarse-temprano-para-orar` | same problem, written natively; madrugada wording | weak: YouTube, Facebook, a machine-translated page |
+| 3 | A | en | scripture memorization methods | `/scripture-memorization-methods` | compare methods side by side (first letters, spaced review, word-order rebuild, writing, audio): who each suits, minutes a day | mixed: ministries, small memory apps |
+| 4 | A | es | cómo memorizar versículos bíblicos | `/es/como-memorizar-versiculos-biblicos` | steps + a 7-day plan; add `es` to `seonggyeong-amsong-beop.json` | mixed: YouTube, small memory apps |
+| 5 | A | en | christian morning routine | `/christian-morning-routine` | 10, 20 and 30-minute versions, before work and with small kids | small blogs, Reddit |
+| 6 | A | es | cómo hacer un devocional diario | `/es/como-hacer-un-devocional` | paso a paso, first 10 minutes, one worked example | mixed: bible.com, small ministries |
+| 7 | A | en | how to practice spiritual disciplines daily | `/daily-spiritual-disciplines` | not the head term "spiritual disciplines" (books own it): a small daily plan, one discipline at a time | small blogs, Cru, Crossway |
+| 8 | A | en | how to stop hitting snooze (Christian) | `/how-to-stop-hitting-snooze` | practical fixes + what Scripture does and doesn't say about sleep; no guilt | small ministries, blogs |
+| 1 | B | zh-hant | 如何背聖經 / 背聖經方法 | `/zh-hant/ruhe-bei-shengjing` | 步驟 + 複習表; add `zh-hant` to `seonggyeong-amsong-beop.json` | 導航會, small church sites, a memory app |
+| 2 | B | ko | 새벽기도 일어나는 방법 | `/ko/saebyeok-gido-ireonagi` | 전날 준비, 15분씩 앞당기기, 처음 5분 | 지식iN, small blogs, a small app |
+| 3 | B | zh-hant | 晨禱怎麼開始 | `/zh-hant/chendao-zenme-kaishi` | 5 分鐘晨禱流程, not a prayer-text collection | small sites, YouTube |
+| 4 | B | ko | 성경 통독 방법 | `/ko/seonggyeong-tongdok-bangbeop` | 하루 분량별 비교 (10/20/30분), 밀렸을 때 | small blogs, church sites |
+
+**Each page:** a feature page (`content/features/`), answer-first, useful even to someone who never installs the app. One section says honestly where an
+alarm helps and where it doesn't, using APP_FACTS only (don't mention a prayer mission until APP_FACTS confirms it). Mention the app once or twice, no pitch.
+Link to and from the nearest live page (en: `/how-to-read-the-bible-every-morning`, `/stop-checking-phone-first-thing`, `/how-to-memorize-bible-verses`;
+same idea in other languages) and keep each one's intent separate: if a draft answers the same question as a live page, improve that page instead and say so.
+Statistics need a named, dated source. If QA rejects twice, log it and take the next row next run; retry the skipped row once at the end.
+Add each row to `seo/keywords/<lang>.csv` when you start it.
+**Limits:** QA, APP_FACTS, LICENSES, governor and Pro caps stand. No extra pages beyond the slot.
+**Metric:** App Store clicks per visit in `seo/data/store_clicks.md` ("app + how-to pages" vs "verse pages"), plus Google impressions of these pages.
+Baseline: click counting began 2026-12-28, so there is no earlier number; Apple counted 4 first-time downloads from websites in 2026-12-01..26 and
+4 in November (all websites, not only ours). New pages usually need 2-6 weeks to be seen, so on 2027-01-26 judge impressions first, clicks second.
 
 ### HQ-3: New Year wording on the new-beginnings page (2026-12-24, decide 2027-01-08)
 **Why:** the New Year is a week away and the site has no page aimed at "Bible verses for the new year". New en pages are paused (HQ-1) and would not
