@@ -168,8 +168,26 @@ function entityGraph(loc) {
   };
 }
 // Visitors arriving from an AI answer engine get their store links re-tagged (ct=ai_<engine>_...),
-// so App Store Connect > Campaigns shows installs per AI engine with no analytics tooling.
+// so clicks can be split per AI engine. App Store Connect > Campaigns also needs pt= (seo/NEEDS_HUMAN.md #12).
 const AI_REF_SCRIPT = `<script>(function(){var r=document.referrer+' '+location.search,m=[['chatgpt',/chatgpt\\.com|openai\\.com/],['perplexity',/perplexity\\.ai/],['copilot',/copilot\\.microsoft\\.com/],['gemini',/gemini\\.google\\.com/],['claude',/claude\\.ai/],['deepseek',/deepseek\\.com/],['naver',/cue\\.search\\.naver/]],e;for(var i=0;i<m.length;i++)if(m[i][1].test(r)){e=m[i][0];break}if(!e)return;document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function(a){try{var u=new URL(a.href);u.searchParams.set('ct',('ai_'+e+'_'+(u.searchParams.get('ct')||'').replace(/^seo_/,'')).slice(0,40));a.href=u.toString()}catch(x){}})})();</script>`;
+
+// Anonymous page-view + App Store click counting, sent to the app's PostHog project (scripts/store_clicks.mjs reads it).
+// No cookies, no visitor id (a new random id per page load), IP blanked, referrer cut to its host name.
+// The token is PostHog's public write-only client token (it also ships inside the app), not a secret.
+// Kenneth's own devices: open any page once with ?notrack=1 to stop counting that browser.
+const POSTHOG_TOKEN = 'phc_nwymNV4HyCr33uMfwU3uF2jChwyxeCJjdJ9DjPtgBBZW';
+const TRACK_SCRIPT = `<script>(function(){try{
+if(location.hostname!=='bibleversealarm.com'||navigator.webdriver||/bot|crawl|spider|slurp|headless|lighthouse|preview/i.test(navigator.userAgent))return;
+try{if(/[?&]notrack=1/.test(location.search))localStorage.setItem('notrack','1');if(localStorage.getItem('notrack'))return}catch(x){}
+var id='site-'+Math.random().toString(36).slice(2)+Date.now().toString(36),ref='';try{ref=document.referrer?new URL(document.referrer).hostname:''}catch(x){}
+function send(ev,p){p.path=location.pathname;p.locale=document.documentElement.lang;p.ref=ref;p.$ip='0.0.0.0';p.$geoip_disable=true;p.$process_person_profile=false;p.$lib='bva-site';
+fetch('https://us.i.posthog.com/i/v0/e/',{method:'POST',mode:'no-cors',keepalive:true,credentials:'omit',headers:{'Content-Type':'text/plain'},body:JSON.stringify({api_key:'${POSTHOG_TOKEN}',event:ev,distinct_id:id,properties:p})}).catch(function(){})}
+send('site_page_view',{});
+function hit(e){var a=e.target.closest&&e.target.closest('a[href*="apps.apple.com"]');if(!a||e.type==='auxclick'&&e.button!==1)return;
+var ct='';try{ct=new URL(a.href).searchParams.get('ct')||''}catch(x){}
+send('site_store_click',{button:a.id||(a.closest('header')?'nav':a.closest('footer')?'footer':'body'),ct:ct})}
+document.addEventListener('click',hit,true);document.addEventListener('auxclick',hit,true);
+}catch(x){}})();</script>`;
 
 const pages = []; // {loc, path, kind, group, updated, html}
 const cards = []; // verse cards to render (scripts/cards.mjs); also listed in public/social.json for the weekly social pack
@@ -247,6 +265,7 @@ ${langNav}
 <nav>${hubLocales.has(loc) ? `<a href="${L.hub}">${esc(t.hub)}</a>` : ''}${(featureLinks[loc] || []).map((f) => `<a href="${f.path}">${esc(f.label)}</a>`).join('')}<a href="/privacy">${esc(t.privacy)}</a><a href="/terms">${esc(t.terms)}</a><a href="/support">${esc(t.support)}</a></nav>
 </div></footer>
 ${AI_REF_SCRIPT}
+${TRACK_SCRIPT}
 </body>
 </html>
 `;
@@ -485,7 +504,7 @@ const homeHead = Object.entries(homeAlts).flatMap(([l, ap]) => LOCALES[l].hrefla
 const indexPath = path.join(OUT, 'index.html');
 fs.writeFileSync(indexPath, fs.readFileSync(indexPath, 'utf8')
   .replace('<!-- HREFLANG -->', `${homeHead}\n  ${ld(entityGraph('en'))}`)
-  .replace('</body>', `${AI_REF_SCRIPT}\n</body>`));
+  .replace('</body>', `${AI_REF_SCRIPT}\n${TRACK_SCRIPT}\n</body>`));
 
 for (const pg of pages) {
   const file = path.join(OUT, pg.path || 'index', 'index.html');

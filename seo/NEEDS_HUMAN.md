@@ -76,11 +76,16 @@ or just paste the notes to Claude. Skipping a week is fine; this is a trend.
 If Bing Webmaster Tools shows an **AI Performance** report for bibleversealarm.com, export it weekly as CSV and upload it to
 `geo/bing/` on GitHub (Add file → Upload). The bot feeds its grounding queries into keywords and prompts.
 
-## 12. See AI referral visits: turn on Vercel Web Analytics? (decision)
-Installs from AI engines are already tracked: store links get `ct=ai_chatgpt_...` etc., visible in App Store Connect → Campaigns.
-What we *can't* see is visits. **My recommendation: turn on Vercel Web Analytics** (free on your plan, cookieless, no consent banner):
-Vercel dashboard → project "site" → Analytics → Enable, then tell Claude, who adds the one-line script.
-(Server logs per AI crawler aren't available on Vercel's free plan, so that part of the plan is skipped.)
+## 12. Click tracking: one number from Apple, one saved key (5 min)
+Since 2026-12-28 the site counts visits and App Store button taps per page, anonymously, in the app's PostHog project
+(`scripts/store_clicks.mjs` → `seo/data/store_clicks.md`). This replaces the Vercel Web Analytics idea. Two things are left:
+- **Apple provider number.** Earlier notes said our `ct=` link tags already show up in App Store Connect. That was wrong: Apple's docs say a
+  campaign link needs `pt=` (your provider number) as well as `ct=`. App Store Connect → Analytics → Campaigns → create any link → copy the
+  number after `pt=`. It is not a secret. Claude adds it to every link; Apple then shows installs per page once a tag has 5+ first-time downloads.
+- **Daily refresh.** Needs the PostHog key saved as the GitHub secret `POSTHOG_KEY` on this repo, plus one step in `data.yml`. Until then Claude refreshes
+  the numbers by hand.
+- **Privacy page.** `/privacy` only describes the app. Suggested line: "This website counts page visits and App Store button taps without cookies,
+  and without storing who you are." Kenneth approves the wording; the bot may not edit that page.
 
 ## 13. Author: DONE 2026-10-23
 Kenneth Foo is the named author on every page (byline + Person schema), with an English About page at /about.

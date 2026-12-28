@@ -20,6 +20,7 @@ The bot runs unattended with push rights, so fewer dependencies = less supply-ch
 | `scripts/suggest.mjs` | Google autocomplete (per language/country) + Naver autocomplete keyword expansion |
 | `scripts/cards.mjs` | Verse cards: 1000×1500 pin + 1200×630 og image per topic/feature page (`public/cards/`) |
 | `scripts/social_pack.mjs` | Weekly posting pack: Pinterest bulk-upload CSV + Threads copy-paste posts (`seo/social/packs/`) |
+| `scripts/store_clicks.mjs` | App Store button taps and visits per page, from the anonymous events `TRACK_SCRIPT` in `build.mjs` sends to PostHog → `seo/data/store_clicks.md` + `.json`. Add `?notrack=1` once to stop counting a browser |
 | `scripts/indexnow.mjs` | IndexNow ping for changed URLs only (covers Bing, Naver, Yandex, Seznam) |
 
 | `scripts/geo_panel.mjs` | AI-answer prompt panel via the Gemini API with Google Search grounding (free tier; quota changes often, check AI Studio's rate-limit page). Other engines have no free API tier → manual checklist. |
