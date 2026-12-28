@@ -14,7 +14,7 @@ Goal: Bible Verse Alarm gets named and cited when people ask AI assistants for a
 | `launch-kit.md` / `targets.csv` | Listing sites + roundup articles, paste-ready copy in 4 languages, and per-target status. Claude fills forms in Kenneth's Chrome; Kenneth approves each submit. |
 | `outreach/` | Reply/pitch drafts for Kenneth. The bot never posts or sends. |
 
-Store clicks from AI engines are re-tagged on the page (`ct=ai_<engine>_<page>`), so installs per AI engine show in
+Store clicks from AI engines are re-tagged on the page (`pt=129154811&ct=ai_<engine>&mt=8`; before 2026-12-28 `pt` was missing, so nothing was counted), so installs per AI engine (5+) show in
 App Store Connect → Analytics → Acquisition → Campaigns. Mainland-China engines (DeepSeek, Doubao, Kimi, Baidu) are out of scope (not targeted).
 
 Name collision: an unrelated Android app is called "Bible Verse Alarm Clock". The detector ignores it; content should keep saying "Bible Verse Alarm for iPhone" to stay distinct.
