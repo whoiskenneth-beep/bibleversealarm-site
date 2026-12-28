@@ -70,7 +70,7 @@ keep each run small (target: under ~30 minutes of work). Ship small, measure, it
 | Buyer questions with a live page / with GSC impressions / top-10 | | | | `geo/questions.csv` + GSC |
 | AI share of voice (mentioned or cited ÷ runs) per engine | | | | `geo/sov.json`, `geo/manual.csv` |
 | Google AI appearance rows | | | | `seo/data/search_appearance.json` |
-| AI-referred store clicks / installs (`ct=ai_*`) | | | | App Store Connect (Kenneth reports; needs NEEDS_HUMAN #12 first) |
+| AI-referred store clicks / installs (`ct=ai_*`) | | | | App Store Connect → Campaigns (Kenneth reports; counted since 2026-12-28, a tag shows at 5+ installs) |
 | Pages published / merged / refreshed | | | | changelog |
 Not available (say so, don't estimate): AI bot crawl logs (Vercel free plan has no log access); AI-referred sessions until
 Vercel Web Analytics is on (NEEDS_HUMAN #12). Every action logged in `seo/experiments.csv` needs an owner, expected impact and

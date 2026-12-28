@@ -13,11 +13,11 @@ Always use the name **"Bible Verse Alarm for iPhone"** on first mention (an unre
 
 | # | Site | What we submit | Cost | Account | Store link to use |
 |---|---|---|---|---|---|
-| 1 | [AlternativeTo](https://alternativeto.net) | New app listing, then "Add alternative" on: Alarmy, I Can't Wake Up!, YouVersion Bible App, Glorify, Abide | Free | Yes (you create) | `https://apps.apple.com/app/id6789787366?ct=dir_alternativeto` |
-| 2 | [Product Hunt](https://www.producthunt.com) | Product launch (pick a Tuesday–Thursday, 00:01 PT) | Free | Yes, maker account | `…?ct=dir_producthunt` |
-| 3 | [SaaSHub](https://www.saashub.com) | App listing + alternatives | Free | Yes | `…?ct=dir_saashub` |
-| 4 | [Indie Hackers](https://www.indiehackers.com) | Product page | Free | Yes | `…?ct=dir_indiehackers` |
-| 5 | [faith.tools](https://faith.tools/posts/selection-criteria) | Christian app directory (curated, 11 criteria) | **Paid** review fee (amount on their form) | Form | `…?ct=dir_faithtools` |
+| 1 | [AlternativeTo](https://alternativeto.net) | New app listing, then "Add alternative" on: Alarmy, I Can't Wake Up!, YouVersion Bible App, Glorify, Abide | Free | Yes (you create) | `https://apps.apple.com/app/id6789787366?pt=129154811&ct=dir_alternativeto&mt=8` |
+| 2 | [Product Hunt](https://www.producthunt.com) | Product launch (pick a Tuesday–Thursday, 00:01 PT) | Free | Yes, maker account | `…?pt=129154811&ct=dir_producthunt&mt=8` |
+| 3 | [SaaSHub](https://www.saashub.com) | App listing + alternatives | Free | Yes | `…?pt=129154811&ct=dir_saashub&mt=8` |
+| 4 | [Indie Hackers](https://www.indiehackers.com) | Product page | Free | Yes | `…?pt=129154811&ct=dir_indiehackers&mt=8` |
+| 5 | [faith.tools](https://faith.tools/posts/selection-criteria) | Christian app directory (curated, 11 criteria) | **Paid** review fee (amount on their form) | Form | `…?pt=129154811&ct=dir_faithtools&mt=8` |
 
 > #5 costs money. My recommendation: skip for now; it's the most on-topic directory, so revisit once the free ones are live.
 > Screenshots for galleries: app repo `store/screenshots/framed/v4-*.png` (1320×2868). Wide images: `https://bibleversealarm.com/cards/en/features/christian-alarm-clock-og.png` (1200×630). Icon: `https://bibleversealarm.com/assets/icon.png`.
@@ -107,7 +107,7 @@ Always use the name **"Bible Verse Alarm for iPhone"** on first mention (an unre
 > Hi [name], I enjoyed your [article title]. I make **Bible Verse Alarm for iPhone**: an alarm that keeps ringing until you
 > complete a short Bible verse, so your first minute goes to Scripture instead of notifications. It would fit your [section]
 > section. Happy to send free access for a review.
-> App Store: https://apps.apple.com/app/id6789787366?ct=pitch_[site] · More: https://bibleversealarm.com/christian-alarm-clock
+> App Store: https://apps.apple.com/app/id6789787366?pt=129154811&ct=pitch_[site]&mt=8 · More: https://bibleversealarm.com/christian-alarm-clock
 > Thanks, Kenneth
 
 **Plantilla (ES):**
@@ -115,7 +115,7 @@ Always use the name **"Bible Verse Alarm for iPhone"** on first mention (an unre
 >
 > Hola [nombre]: leí su artículo "[título]". Hago **Bible Verse Alarm para iPhone**, una alarma que sigue sonando hasta que completas
 > un versículo corto de la Biblia, con la Reina-Valera 1909 y en español. Creo que encaja en su lista; con gusto le doy acceso gratuito para probarla.
-> App Store: https://apps.apple.com/app/id6789787366?ct=pitch_[site] · Más: https://bibleversealarm.com/es
+> App Store: https://apps.apple.com/app/id6789787366?pt=129154811&ct=pitch_[site]&mt=8 · Más: https://bibleversealarm.com/es
 > Saludos, Kenneth
 
 Free access: create **offer codes** in App Store Connect → your app → Subscriptions → Offer Codes (one-time codes, free

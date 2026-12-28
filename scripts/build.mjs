@@ -137,12 +137,16 @@ function refLabel(ref, loc) {
 // ---------- Helpers ----------
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const abs = (p) => SITE + (p || '/');
-const storeLink = (loc, slug) => {
-  const ct = `seo_${loc}_${slug}`.replace(/[^A-Za-z0-9_]/g, '_').slice(0, 40);
+// Apple only reports a campaign link that has pt (provider number, public) AND ct (max 30 characters), and only shows a tag with
+// 5+ first-time downloads. So ct is one broad tag per page type (Apple's country filter splits languages); clicks per page live in
+// PostHog (TRACK_SCRIPT). CT_PAGE_TYPE is filled in at write time from the page's kind.
+const APPLE_PT = '129154811';
+const CT_BY_KIND = { topics: 'web_verses', hubs: 'web_verses', features: 'web_app_howto', core: 'web_home' };
+const storeLink = (loc) => {
   // A link with no country code makes Apple guess the visitor's storefront from
   // their IP, and it isn't reliable (e.g. a Korean visitor was sent to the US
   // store). Each locale's primary market is hardcoded in the path instead.
-  return `https://apps.apple.com/${LOCALES[loc].country}/app/id${APP_ID}?ct=${ct}`;
+  return `https://apps.apple.com/${LOCALES[loc].country}/app/id${APP_ID}?pt=${APPLE_PT}&amp;ct=CT_PAGE_TYPE&amp;mt=8`;
 };
 const ld = (obj) => `<script type="application/ld+json">${JSON.stringify(obj).replace(/</g, '\\u003c')}</script>`;
 
@@ -167,9 +171,9 @@ function entityGraph(loc) {
     ],
   };
 }
-// Visitors arriving from an AI answer engine get their store links re-tagged (ct=ai_<engine>_...),
-// so clicks can be split per AI engine. App Store Connect > Campaigns also needs pt= (seo/NEEDS_HUMAN.md #12).
-const AI_REF_SCRIPT = `<script>(function(){var r=document.referrer+' '+location.search,m=[['chatgpt',/chatgpt\\.com|openai\\.com/],['perplexity',/perplexity\\.ai/],['copilot',/copilot\\.microsoft\\.com/],['gemini',/gemini\\.google\\.com/],['claude',/claude\\.ai/],['deepseek',/deepseek\\.com/],['naver',/cue\\.search\\.naver/]],e;for(var i=0;i<m.length;i++)if(m[i][1].test(r)){e=m[i][0];break}if(!e)return;document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function(a){try{var u=new URL(a.href);u.searchParams.set('ct',('ai_'+e+'_'+(u.searchParams.get('ct')||'').replace(/^seo_/,'')).slice(0,40));a.href=u.toString()}catch(x){}})})();</script>`;
+// Visitors arriving from an AI answer engine get their store links re-tagged (ct=ai_<engine>),
+// so App Store Connect > Campaigns shows installs per AI engine once an engine has 5+.
+const AI_REF_SCRIPT = `<script>(function(){var r=document.referrer+' '+location.search,m=[['chatgpt',/chatgpt\\.com|openai\\.com/],['perplexity',/perplexity\\.ai/],['copilot',/copilot\\.microsoft\\.com/],['gemini',/gemini\\.google\\.com/],['claude',/claude\\.ai/],['deepseek',/deepseek\\.com/],['naver',/cue\\.search\\.naver/]],e;for(var i=0;i<m.length;i++)if(m[i][1].test(r)){e=m[i][0];break}if(!e)return;document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function(a){try{var u=new URL(a.href);u.searchParams.set('ct','ai_'+e);a.href=u.toString()}catch(x){}})})();</script>`;
 
 // Anonymous page-view + App Store click counting, sent to the app's PostHog project (scripts/store_clicks.mjs reads it).
 // No cookies, no visitor id (a new random id per page load), IP blanked, referrer cut to its host name.
@@ -204,16 +208,16 @@ function register(group, loc, p) {
   alternates.get(group)[loc] = p;
 }
 
-function storeBadge(loc, slug, id) {
+function storeBadge(loc, id) {
   const t = LOCALES[loc].t;
-  return `<a class="appstore" href="${storeLink(loc, slug)}" id="${id}" aria-label="${esc(t.ctaButton)}">
+  return `<a class="appstore" href="${storeLink(loc)}" id="${id}" aria-label="${esc(t.ctaButton)}">
 <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.05 12.54c-.02-2.18 1.78-3.23 1.86-3.28-1.02-1.49-2.6-1.69-3.16-1.71-1.34-.14-2.62.79-3.3.79-.68 0-1.73-.77-2.85-.75-1.46.02-2.82.85-3.57 2.16-1.53 2.65-.39 6.56 1.09 8.71.72 1.05 1.58 2.23 2.71 2.19 1.09-.04 1.5-.7 2.82-.7 1.31 0 1.69.7 2.84.68 1.17-.02 1.92-1.07 2.63-2.12.83-1.22 1.17-2.4 1.19-2.46-.03-.01-2.28-.88-2.3-3.49zM14.9 5.87c.6-.73 1-1.74.89-2.75-.86.03-1.9.57-2.52 1.3-.55.64-1.04 1.67-.91 2.65.96.07 1.94-.49 2.54-1.2z"/></svg>
 <span><span class="a-top">${esc(t.download)}</span><span class="a-main">${t.store}</span></span></a>`;
 }
 
-function cta(loc, slug, id) {
+function cta(loc, id) {
   const t = LOCALES[loc].t;
-  return `<aside class="cta-card"><h2>${esc(t.ctaTitle)}</h2><p>${esc(t.ctaBody)}</p>${storeBadge(loc, slug, id)}</aside>`;
+  return `<aside class="cta-card"><h2>${esc(t.ctaTitle)}</h2><p>${esc(t.ctaBody)}</p>${storeBadge(loc, id)}</aside>`;
 }
 
 function layout({ loc, path: p, group, title, description, body, schema = [], ogType = 'article', image }) {
@@ -256,7 +260,7 @@ ${schema.map(ld).join('\n')}
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="${homeHref}"><img src="/assets/icon.png" alt="" width="34" height="34" /> Bible Verse Alarm</a>
-<nav class="nav-links">${hubLocales.has(loc) ? `<a href="${L.hub}">${esc(t.hub)}</a>` : ''}<a class="nav-cta" href="${storeLink(loc, 'nav')}">${esc(t.store)}</a></nav>
+<nav class="nav-links">${hubLocales.has(loc) ? `<a href="${L.hub}">${esc(t.hub)}</a>` : ''}<a class="nav-cta" href="${storeLink(loc)}">${esc(t.store)}</a></nav>
 </div></header>
 ${body}
 <footer><div class="wrap foot-simple">
@@ -349,7 +353,7 @@ for (const tp of topics) {
 ${g.refs.map((r) => `<blockquote class="verse"><p>${esc(verse(r, L.bible))}</p><cite>${esc(refLabel(r, loc))}</cite></blockquote>`).join('\n')}
 </section>`);
     // CTA after the first group, once readers have something; second CTA at the end.
-    groups.splice(1, 0, cta(loc, c.slug, 'appstore-mid'));
+    groups.splice(1, 0, cta(loc, 'appstore-mid'));
     const related = (tp.related || [])
       .map((id) => topics.find((x) => x.id === id))
       .filter((x) => x && builtLocales(x).includes(loc))
@@ -364,7 +368,7 @@ ${byline(loc)}
 ${groups.join('\n')}
 ${faq.length ? `<section class="faq"><h2>${esc(L.t.faq)}</h2>${faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>` : ''}
 ${related.length ? `<section class="related"><h2>${esc(L.t.related)}</h2><ul>${related.join('')}<li><a href="${L.hub}">${esc(L.t.hub)}</a></li></ul></section>` : ''}
-${cta(loc, c.slug, 'appstore-end')}
+${cta(loc, 'appstore-end')}
 </main>`;
     const schema = [
       {
@@ -403,7 +407,7 @@ for (const ft of features) {
     const sections = c.sections.map((s) => `<section><h2>${esc(s.heading)}</h2>${paras(s.body)}${table(s.table)}
 ${(s.refs || []).map((r) => `<blockquote class="verse"><p>${esc(verse(r, L.bible))}</p><cite>${esc(refLabel(r, loc))}</cite></blockquote>`).join('\n')}</section>`);
     if (c.sections.some((s) => s.refs?.length)) sections.push(`<p class="meta">${esc(L.t.translation)}: ${esc(L.bibleName)}</p>`);
-    if (ft.id !== 'about') sections.splice(2, 0, cta(loc, c.slug, 'appstore-mid'));
+    if (ft.id !== 'about') sections.splice(2, 0, cta(loc, 'appstore-mid'));
     const related = (ft.related || [])
       .map((id) => topics.find((x) => x.id === id))
       .filter((x) => x && builtLocales(x).includes(loc))
@@ -415,11 +419,11 @@ ${crumbs.html}
 <p class="lede">${esc(c.intro)}</p>
 ${byline(loc)}
 <p class="meta">${esc(L.t.updated)} <time datetime="${c.updated}">${c.updated}</time></p>
-${storeBadge(loc, c.slug, 'appstore-top')}
+${storeBadge(loc, 'appstore-top')}
 ${sections.join('\n')}
 ${faq.length ? `<section class="faq"><h2>${esc(L.t.faq)}</h2>${faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>` : ''}
 ${related.length ? `<section class="related"><h2>${esc(L.t.related)}</h2><ul>${related.join('')}</ul></section>` : ''}
-${cta(loc, c.slug, 'appstore-end')}
+${cta(loc, 'appstore-end')}
 </main>`;
     const schema = [
       {
@@ -453,7 +457,7 @@ ${crumbs.html}
 <h1>${esc(L.t.hub)}</h1>
 <p class="lede">${esc(L.t.hubIntro)}</p>
 <ul class="topic-grid">${items.map(({ c }) => `<li><a href="${pathFor(loc, 'topic', c.slug)}"><strong>${esc(c.h1)}</strong><span>${esc(c.description)}</span></a></li>`).join('')}</ul>
-${cta(loc, 'hub', 'appstore-end')}
+${cta(loc, 'appstore-end')}
 </main>`;
   const schema = [
     {
@@ -476,7 +480,7 @@ for (const h of homes) {
     const body = `<section class="hero"><div class="hero-sun"></div><div class="hero-inner">
 <h1>${esc(c.h1)}</h1>
 <p class="sub">${esc(c.sub)}</p>
-${storeBadge(loc, 'home', 'appstore-hero')}
+${storeBadge(loc, 'appstore-hero')}
 <p class="hero-note">${esc(c.note)}</p>
 <div class="phone"><img src="/assets/screenshot-onboarding.jpg" alt="${esc(c.screenshotAlt)}" width="300" height="652" /></div>
 </div></section>
@@ -510,7 +514,8 @@ for (const pg of pages) {
   const file = path.join(OUT, pg.path || 'index', 'index.html');
   if (!pg.path) throw new Error('Generated page cannot overwrite the English home');
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, pg.html);
+  if (!CT_BY_KIND[pg.kind]) throw new Error(`No App Store tag for page kind ${pg.kind}`);
+  fs.writeFileSync(file, pg.html.replaceAll('CT_PAGE_TYPE', CT_BY_KIND[pg.kind]));
 }
 
 // Sitemaps: one per locale per page type, plus the hand-written English core pages.
