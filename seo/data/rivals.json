@@ -1,0 +1,130 @@
+{
+ "checked": "2026-12-28",
+ "apps": {
+  "6789787366": {
+   "name": "Bible Verse Alarm (us)",
+   "store": {
+    "us": {
+     "name": "Bible Verse Alarm: God First",
+     "version": "2.5.0",
+     "released": "2026-11-28",
+     "ratings": 12,
+     "stars": 4.42
+    },
+    "mx": {
+     "name": "Alarma Bíblica: Dios Primero",
+     "version": "2.5.0",
+     "released": "2026-11-28",
+     "ratings": 0,
+     "stars": 0
+    },
+    "tw": {
+     "name": "經文鬧鐘：每天以神為先",
+     "version": "2.5.0",
+     "released": "2026-11-28",
+     "ratings": 0,
+     "stars": 0
+    },
+    "kr": {
+     "name": "성경 말씀 알람: 하나님 먼저",
+     "version": "2.5.0",
+     "released": "2026-11-28",
+     "ratings": 0,
+     "stars": 0
+    }
+   }
+  },
+  "6799831774": {
+   "name": "WAKE",
+   "store": {
+    "us": {
+     "name": "Wake with the Bible: Alarm",
+     "version": "1.1.4",
+     "released": "2026-12-02",
+     "ratings": 0,
+     "stars": 0
+    },
+    "mx": {
+     "name": "Wake with the Bible: Alarm",
+     "version": "1.1.4",
+     "released": "2026-12-02",
+     "ratings": 0,
+     "stars": 0
+    },
+    "tw": {
+     "name": "Wake with the Bible: Alarm",
+     "version": "1.1.4",
+     "released": "2026-12-02",
+     "ratings": 0,
+     "stars": 0
+    },
+    "kr": {
+     "name": "Wake with the Bible: Alarm",
+     "version": "1.1.4",
+     "released": "2026-12-02",
+     "ratings": 1,
+     "stars": 5
+    }
+   },
+   "pages": [
+    "https://wakealarm.app/",
+    "https://wakealarm.app/about/",
+    "https://wakealarm.app/bible-alarm-clock-app/",
+    "https://wakealarm.app/bible-in-a-year/",
+    "https://wakealarm.app/bible-in-a-year/2027-plan/",
+    "https://wakealarm.app/blog/best-bible-apps/",
+    "https://wakealarm.app/blog/bible-verses-for-the-new-year/",
+    "https://wakealarm.app/blog/new-year-devotional/",
+    "https://wakealarm.app/christian-alarm-clock-app/",
+    "https://wakealarm.app/christmas-bible-reading-plan/",
+    "https://wakealarm.app/delete-account/"
+   ]
+  },
+  "6814169564": {
+   "name": "Bible Alarm: Wake Up & Pray",
+   "store": {
+    "us": {
+     "name": "Bible Alarm: Wake Up & Pray",
+     "version": "2026.1.1",
+     "released": "2026-12-08",
+     "ratings": 8,
+     "stars": 4.88
+    },
+    "mx": {
+     "name": "Biblia Despertador: Versículos",
+     "version": "2026.1.1",
+     "released": "2026-12-08",
+     "ratings": 0,
+     "stars": 0
+    },
+    "tw": {
+     "name": "Bible Alarm: Wake Up & Pray",
+     "version": "2026.1.1",
+     "released": "2026-12-08",
+     "ratings": 0,
+     "stars": 0
+    },
+    "kr": {
+     "name": "Bible Alarm: Wake Up & Pray",
+     "version": "2026.1.1",
+     "released": "2026-12-08",
+     "ratings": 0,
+     "stars": 0
+    }
+   },
+   "pages": [
+    "https://apptivityglobal.com/apps/bible-alarm/",
+    "https://apptivityglobal.com/ar/apps/bible-alarm/",
+    "https://apptivityglobal.com/de/apps/bible-alarm/",
+    "https://apptivityglobal.com/es/apps/bible-alarm/",
+    "https://apptivityglobal.com/fr/apps/bible-alarm/",
+    "https://apptivityglobal.com/pt/apps/bible-alarm/",
+    "https://apptivityglobal.com/tr/apps/bible-alarm/",
+    "https://apptivityglobal.com/vi/apps/bible-alarm/",
+    "https://apptivityglobal.com/zh/apps/bible-alarm/"
+   ]
+  }
+ },
+ "changes": [],
+ "compared_with": "2026-12-28"
+}

@@ -95,6 +95,13 @@ try {
   for (const p of c.pages_28d.filter((r) => r.clicks).slice(0, 5)) L.push(`- ${p.key}: ${p.clicks} clicks / ${p.views} visits`);
 } catch {}
 
+// Rivals: refresh once a week, together with this report
+try {
+  await import('./rival_watch.mjs');
+  const r = JSON.parse(read('seo/data/rivals.json'));
+  L.push('', `## Rival apps: changes since ${r.compared_with || 'the first check'}`, '', ...(r.changes.length ? r.changes.slice(0, 15).map((c) => `- ${c}`) : ['Nothing new.']), 'Full list: `seo/data/rivals.md`.');
+} catch (e) { console.log(`rival_watch failed: ${e.message}`); }
+
 // AI visibility
 try {
   const sov = JSON.parse(read('geo/sov.json'));
