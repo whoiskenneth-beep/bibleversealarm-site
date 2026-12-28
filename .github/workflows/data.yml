@@ -37,6 +37,11 @@ jobs:
       - name: SEO opportunities (daily work queue)
         run: node scripts/opportunities.mjs
         continue-on-error: true
+      - name: App Store clicks per page (PostHog)
+        env:
+          POSTHOG_KEY: ${{ secrets.POSTHOG_KEY }}
+        run: node scripts/store_clicks.mjs
+        continue-on-error: true
       - name: Weekly report (once per MYT week, catches up if a day was missed)
         run: node scripts/weekly_report.mjs
         continue-on-error: true
