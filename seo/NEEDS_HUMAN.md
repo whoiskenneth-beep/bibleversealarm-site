@@ -76,15 +76,14 @@ or just paste the notes to Claude. Skipping a week is fine; this is a trend.
 If Bing Webmaster Tools shows an **AI Performance** report for bibleversealarm.com, export it weekly as CSV and upload it to
 `geo/bing/` on GitHub (Add file → Upload). The bot feeds its grounding queries into keywords and prompts.
 
-## 12. Click tracking: one number from Apple, one privacy line (5 min)
+## 12. Click tracking: one number from Apple (2 min)
 Since 2026-12-28 the site counts visits and App Store button taps per page, anonymously, in the app's PostHog project
-(`scripts/store_clicks.mjs` → `seo/data/store_clicks.md`). This replaces the Vercel Web Analytics idea. Two things are left:
+(`scripts/store_clicks.mjs` → `seo/data/store_clicks.md`). This replaces the Vercel Web Analytics idea. What is left:
 - **Apple provider number.** Earlier notes said our `ct=` link tags already show up in App Store Connect. That was wrong: Apple's docs say a
   campaign link needs `pt=` (your provider number) as well as `ct=`. App Store Connect → Analytics → Campaigns → create any link → copy the
   number after `pt=`. It is not a secret. Claude adds it to every link; Apple then shows installs per page once a tag has 5+ first-time downloads.
 - **Daily refresh: DONE 2026-12-28** (Kenneth approved): secret `POSTHOG_KEY` + a step in `data.yml`.
-- **Privacy page.** `/privacy` only describes the app. Suggested line: "This website counts page visits and App Store button taps without cookies,
-  and without storing who you are." Kenneth approves the wording; the bot may not edit that page.
+- **Privacy page: DONE 2026-12-28** (wording approved by Kenneth).
 
 ## 13. Author: DONE 2026-10-23
 Kenneth Foo is the named author on every page (byline + Person schema), with an English About page at /about.
