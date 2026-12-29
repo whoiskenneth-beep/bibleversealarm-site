@@ -76,3 +76,4 @@ keyword,intent,cluster,target_page,priority,status,serp
 성경말씀 카드,informational,verse-share-card,,low,planned,
 성경말씀 배경화면,informational,verse-wallpaper,,low,planned,
 청첩장 성경구절,informational,wedding-verses,/ko/seonggu/cheopjeongjang,low,published,thin
+새벽기도 일어나는 방법,informational,howto-saebyeok-gido,/ko/saebyeok-gido-ireonagi,medium,published,unchecked
