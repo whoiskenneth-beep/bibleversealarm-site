@@ -23,15 +23,15 @@
       "new_pages_per_day": 1,
       "optimizations_per_day": 2,
       "status": "grow",
-      "published": 44,
-      "indexed": 35,
+      "published": 45,
+      "indexed": 36,
       "indexation_rate": 0.8
     },
     "zh-hans": {
       "derived_from": "zh-hant",
       "status": "follows zh-hant",
-      "published": 44,
-      "indexed": 32,
+      "published": 45,
+      "indexed": 33,
       "indexation_rate": 0.73
     },
     "ko": {
@@ -43,7 +43,7 @@
       "indexation_rate": 0.83
     }
   },
-  "indexation_updated": "2026-12-28",
+  "indexation_updated": "2026-12-29",
   "history": [
     {
       "date": "2026-10-22",

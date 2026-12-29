@@ -1,5 +1,5 @@
 {
- "cursor": 3,
+ "cursor": 6,
  "suggestions": {
   "bible verses about love": {
    "seed": "bible verses about",
@@ -15243,6 +15243,48 @@
   },
   "bible verses for the new year": {
    "seed": "bible verses for",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day december 28 2026": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day december 27 2026": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day december 28": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day dec 28 2026": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day december 26 2026": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day december 28th 2026": {
+   "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "verse of the day dec 27 2026": {
+   "seed": "verse of the day",
    "markets": [
     "us"
    ]

@@ -1,9 +1,178 @@
 {
- "updated": "2026-12-28T08:59:19.200Z",
+ "updated": "2026-12-29T03:15:55.901Z",
  "since": "2026-12-28",
- "pages_7d": [],
- "pages_28d": [],
- "referrers_28d": [],
+ "pages_7d": [
+  {
+   "key": "/zh-hant/jingwen/thanksgiving-day",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/es",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/psalms",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/morning",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/grief",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/healing",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/comfort",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/anxiety",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/anxiety",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/heart-not-appearance",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/lingxiu-shi-shenme",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/gratitude",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/condolence",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/loneliness",
+   "views": 1,
+   "clicks": 0
+  }
+ ],
+ "pages_28d": [
+  {
+   "key": "/zh-hant/jingwen/thanksgiving-day",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/es",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/psalms",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/morning",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/grief",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/healing",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/comfort",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/anxiety",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/anxiety",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/heart-not-appearance",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/lingxiu-shi-shenme",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/gratitude",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/condolence",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/loneliness",
+   "views": 1,
+   "clicks": 0
+  }
+ ],
+ "referrers_28d": [
+  {
+   "key": "(none)",
+   "views": 10,
+   "clicks": 0
+  },
+  {
+   "key": "www.google.com",
+   "views": 5,
+   "clicks": 0
+  }
+ ],
  "buttons_28d": [],
- "by_kind_28d": []
+ "by_kind_28d": [
+  {
+   "key": "verse pages",
+   "views": 13,
+   "clicks": 0
+  },
+  {
+   "key": "home pages",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "app + how-to pages",
+   "views": 1,
+   "clicks": 0
+  }
+ ]
 }
