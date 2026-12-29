@@ -99,12 +99,12 @@
     },
     "es": {
       "slug": "bendicion",
-      "title": "Versículos de bendición: 19 textos bíblicos para bendecir",
-      "description": "Textos bíblicos de bendición (RV1909): Números 6:24-26, promesas a Abraham, bienaventuranzas y versículos para bendecir a una persona.",
+      "title": "Versículos para bendecir a una persona: 19 textos",
+      "description": "Versículos para bendecir a una persona (RV1909): Números 6:24-26, Romanos 15:13 y más textos bíblicos de bendición para un mensaje, tarjeta u oración.",
       "h1": "Versículos de bendición de la Biblia",
-      "intro": "Un versículo de bendición es un texto bíblico que pide a Dios su favor, su cuidado y su paz para alguien. El más conocido es Números 6:24-26, la bendición que Dios mandó a los sacerdotes de Israel. Aquí tienes 19 versículos de bendición de la Reina-Valera 1909, con una reflexión en cada grupo, para una tarjeta, un mensaje o una oración.",
+      "intro": "Para bendecir a una persona, lee o escribe Números 6:24-26, la bendición que Dios mandó a los sacerdotes de Israel, y dila poniendo su nombre. Aquí tienes 19 versículos de bendición de la Reina-Valera 1909, con una reflexión en cada grupo, para un mensaje, una tarjeta o una oración.",
       "published": "2026-11-19",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "groups": [
         {
           "heading": "Bendiciones que Dios promete a su pueblo",
@@ -119,7 +119,7 @@
         },
         {
           "heading": "Bendiciones en Cristo y despedidas de las cartas",
-          "reflection": "En el Nuevo Testamento, la bendición se centra en lo que Dios hizo en Cristo. Efesios 1:3 abre la carta de Pablo con alabanza porque Dios bendijo a los creyentes en Cristo. Romanos 15:13 es un deseo de Pablo para la iglesia en Roma, y 2 Corintios 13:13 (numerado 13:14 en otras ediciones) cierra su carta nombrando al Padre, al Hijo y al Espíritu. Hebreos 13:20-21, de autor desconocido, y Judas 24-25 terminan encomendando a los lectores al Dios que puede guardarlos.",
+          "reflection": "En el Nuevo Testamento, la bendición se centra en lo que Dios hizo en Cristo. Efesios 1:3 abre la carta de Pablo con alabanza porque Dios bendijo a los creyentes en Cristo. Romanos 15:13 es un deseo de Pablo para la iglesia en Roma, y 2 Corintios 13:13 (numerado 13:14 en otras ediciones) cierra su carta nombrando al Padre, al Hijo y al Espíritu. Hebreos 13:20-21, de autor desconocido, pide que Dios equipe a los lectores para hacer su voluntad, y Judas 24-25 termina confiando en que él puede guardarlos.",
           "refs": [
             "Ephesians 1:3",
             "Romans 15:13",
@@ -152,12 +152,16 @@
       ],
       "faq": [
         {
-          "q": "¿Cuál es el mejor versículo de bendición?",
-          "a": "Números 6:24-26 es el más usado: Dios mandó a Moisés que Aarón y sus hijos bendijeran así a Israel. Para despedidas o mensajes también sirven Romanos 15:13 y 2 Corintios 13:13."
+          "q": "¿Qué versículos puedo usar para bendecir a una persona?",
+          "a": "Números 6:24-26 es la bendición clásica para decirla a alguien. Para un mensaje o una despedida sirven Romanos 15:13 y 2 Corintios 13:13. Si quieres bendecir a alguien que te ha tratado mal, lee Romanos 12:14 y 1 Pedro 3:9."
         },
         {
-          "q": "¿Cómo bendigo a mi hijo con un versículo?",
-          "a": "Lee en voz alta Números 6:24-26 poniendo su nombre, con la mano sobre su hombro si quieres, y termina con una oración corta. El Salmo 115:14-15 también pide la bendición de Dios sobre los hijos."
+          "q": "¿Por qué Números 6:24-26 es la bendición clásica?",
+          "a": "Es el único texto de bendición que Dios manda expresamente a los sacerdotes pronunciar sobre Israel (Números 6:23). Sus tres partes piden protección, gracia y paz para el pueblo, y por eso se usa tanto al despedir a alguien."
+        },
+        {
+          "q": "¿Cómo bendigo a alguien que me ha hecho daño?",
+          "a": "Pide a Dios su bien para esa persona, sin fingir que no pasó nada. Romanos 12:14 manda bendecir a los que persiguen, y 1 Pedro 3:9 dice que no devolvamos mal por mal, sino bendición."
         },
         {
           "q": "¿Cuál es la diferencia entre bendecir y ser bienaventurado?",
