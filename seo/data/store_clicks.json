@@ -1,19 +1,39 @@
 {
- "updated": "2026-12-29T03:15:55.901Z",
+ "updated": "2026-12-30T01:40:19.287Z",
  "since": "2026-12-28",
  "pages_7d": [
   {
+   "key": "/es",
+   "views": 4,
+   "clicks": 2
+  },
+  {
    "key": "/zh-hant/jingwen/thanksgiving-day",
+   "views": 4,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/comfort",
    "views": 2,
    "clicks": 0
   },
   {
-   "key": "/es",
-   "views": 1,
+   "key": "/zh-hans/jingwen/healing",
+   "views": 2,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/psalms",
+   "key": "/zh-hans/jingwen/english-bible-verses",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/gratitude",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/ko",
    "views": 1,
    "clicks": 0
   },
@@ -23,22 +43,32 @@
    "clicks": 0
   },
   {
+   "key": "/zh-hans/jingwen/psalms",
+   "views": 1,
+   "clicks": 0
+  },
+  {
    "key": "/zh-hant/jingwen/grief",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/healing",
+   "key": "/zh-hans/jingwen/peace",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/comfort",
+   "key": "/zh-hant/jingwen",
    "views": 1,
    "clicks": 0
   },
   {
    "key": "/zh-hant/jingwen/anxiety",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/bible-verses-about/hope",
    "views": 1,
    "clicks": 0
   },
@@ -53,12 +83,17 @@
    "clicks": 0
   },
   {
-   "key": "/zh-hans/lingxiu-shi-shenme",
+   "key": "/zh-hans/jingwen/gratitude",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/gratitude",
+   "key": "/es/versiculos-biblicos/animar",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/stop-checking-phone-first-thing",
    "views": 1,
    "clicks": 0
   },
@@ -68,24 +103,69 @@
    "clicks": 0
   },
   {
+   "key": "/bible-verse-alarm-vs-alarmy",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/strength",
+   "views": 1,
+   "clicks": 0
+  },
+  {
    "key": "/zh-hans/jingwen/loneliness",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/lingxiu-shi-shenme",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/es/versiculos-biblicos/dormir",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/ko/seonggyeong-allam-app",
    "views": 1,
    "clicks": 0
   }
  ],
  "pages_28d": [
   {
+   "key": "/es",
+   "views": 4,
+   "clicks": 2
+  },
+  {
    "key": "/zh-hant/jingwen/thanksgiving-day",
+   "views": 4,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/comfort",
    "views": 2,
    "clicks": 0
   },
   {
-   "key": "/es",
-   "views": 1,
+   "key": "/zh-hans/jingwen/healing",
+   "views": 2,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/psalms",
+   "key": "/zh-hans/jingwen/english-bible-verses",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/gratitude",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/ko",
    "views": 1,
    "clicks": 0
   },
@@ -95,22 +175,32 @@
    "clicks": 0
   },
   {
+   "key": "/zh-hans/jingwen/psalms",
+   "views": 1,
+   "clicks": 0
+  },
+  {
    "key": "/zh-hant/jingwen/grief",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/healing",
+   "key": "/zh-hans/jingwen/peace",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/comfort",
+   "key": "/zh-hant/jingwen",
    "views": 1,
    "clicks": 0
   },
   {
    "key": "/zh-hant/jingwen/anxiety",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/bible-verses-about/hope",
    "views": 1,
    "clicks": 0
   },
@@ -125,12 +215,17 @@
    "clicks": 0
   },
   {
-   "key": "/zh-hans/lingxiu-shi-shenme",
+   "key": "/zh-hans/jingwen/gratitude",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/gratitude",
+   "key": "/es/versiculos-biblicos/animar",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/stop-checking-phone-first-thing",
    "views": 1,
    "clicks": 0
   },
@@ -140,38 +235,79 @@
    "clicks": 0
   },
   {
+   "key": "/bible-verse-alarm-vs-alarmy",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/strength",
+   "views": 1,
+   "clicks": 0
+  },
+  {
    "key": "/zh-hans/jingwen/loneliness",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/lingxiu-shi-shenme",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/es/versiculos-biblicos/dormir",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/ko/seonggyeong-allam-app",
    "views": 1,
    "clicks": 0
   }
  ],
  "referrers_28d": [
   {
+   "key": "www.google.com",
+   "views": 11,
+   "clicks": 2
+  },
+  {
    "key": "(none)",
-   "views": 10,
+   "views": 22,
    "clicks": 0
   },
   {
-   "key": "www.google.com",
-   "views": 5,
+   "key": "bibleversealarm.com",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "duckduckgo.com",
+   "views": 1,
    "clicks": 0
   }
  ],
- "buttons_28d": [],
+ "buttons_28d": [
+  {
+   "key": "appstore-hero",
+   "views": 0,
+   "clicks": 2
+  }
+ ],
  "by_kind_28d": [
   {
-   "key": "verse pages",
-   "views": 13,
-   "clicks": 0
+   "key": "home pages",
+   "views": 5,
+   "clicks": 2
   },
   {
-   "key": "home pages",
-   "views": 1,
+   "key": "verse pages",
+   "views": 27,
    "clicks": 0
   },
   {
    "key": "app + how-to pages",
-   "views": 1,
+   "views": 4,
    "clicks": 0
   }
  ]

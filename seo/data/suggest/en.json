@@ -1,5 +1,5 @@
 {
- "cursor": 6,
+ "cursor": 9,
  "suggestions": {
   "bible verses about love": {
    "seed": "bible verses about",
@@ -15285,6 +15285,12 @@
   },
   "verse of the day dec 27 2026": {
    "seed": "verse of the day",
+   "markets": [
+    "us"
+   ]
+  },
+  "bible verses for chronic anxiety": {
+   "seed": "bible verses for anxiety",
    "markets": [
     "us"
    ]
