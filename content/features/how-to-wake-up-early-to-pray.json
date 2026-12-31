@@ -1,6 +1,10 @@
 {
   "id": "how-to-wake-up-early-to-pray",
-  "related": ["morning", "sleep", "anxiety"],
+  "related": [
+    "morning",
+    "sleep",
+    "anxiety"
+  ],
   "locales": {
     "en": {
       "slug": "how-to-wake-up-early-to-pray",
@@ -15,38 +19,72 @@
         {
           "heading": "What should I do the night before to wake up early and pray?",
           "body": "Settle the morning in the evening: pick a bedtime, set out where you will pray, and choose what you will read. Tired-morning you should have nothing left to decide.\n\n- Pick a bedtime that matches your new wake time. Waking earlier on the same late night rarely lasts.\n- Put your Bible, a notebook and a pen where you will sit.\n- Write one passage and one prayer request on a card.\n- Lay out a blanket or sweater so the room does not feel like a reason to go back to bed.\n- Set your alarm across the room, and put the phone down for the last ten minutes before sleep.\n- Say a short prayer before bed that you will meet God in the morning. It makes the plan feel like an invitation, not a chore.\n\nThe habit is old. Abraham got up early to act on what God had told him (Genesis 22:3), and Moses rose early to climb Sinai as the LORD had commanded (Exodus 34:4). In both, the early start follows a decision made earlier.",
-          "refs": ["Genesis 22:3", "Exodus 34:4"]
+          "refs": [
+            "Genesis 22:3",
+            "Exodus 34:4"
+          ]
         },
         {
           "heading": "How do I move my wake time earlier without burning out?",
           "body": "Move it 15 minutes earlier, hold that time for three or four days, then move again. Small steps are easier on your body and your schedule than a big jump.\n\nIf you wake at 6:30 now, go to 6:15, then 6:00, then 5:45. Move your bedtime by the same amount. Choose a target that fits your work and home life. The Bible does not set a clock time for prayer. Mark 1:35 records Jesus rising while it was still dark to pray in a solitary place, and the psalms speak of praying in the morning. These show a pattern, not a rule about the hour. The best time is the one you can keep.",
-          "refs": ["Mark 1:35", "Psalms 5:3", "Psalms 88:13"]
+          "refs": [
+            "Mark 1:35",
+            "Psalms 5:3",
+            "Psalms 88:13"
+          ]
         },
         {
           "heading": "What do I do in the first five minutes?",
           "body": "Sit down, ask God for the morning, read a short passage, and bring one thing to him. A fixed order stops you from drifting into your phone.",
           "table": [
-            ["Minutes", "What to do"],
-            ["1", "Get up, turn on a light, drink a glass of water"],
-            ["1", "Sit in your chosen spot and pray one sentence: thank you for this morning"],
-            ["2", "Read the passage from your card, out loud if you can"],
-            ["1", "Name one worry or one task and hand it to God"]
+            [
+              "Minutes",
+              "What to do"
+            ],
+            [
+              "1",
+              "Get up, turn on a light, drink a glass of water"
+            ],
+            [
+              "1",
+              "Sit in your chosen spot and pray one sentence: thank you for this morning"
+            ],
+            [
+              "2",
+              "Read the passage from your card, out loud if you can"
+            ],
+            [
+              "1",
+              "Name one worry or one task and hand it to God"
+            ]
           ]
         },
         {
           "heading": "Which verses help when the morning feels hard?",
           "body": "Choose short ones you can pray, not only read. These psalm writers speak to God at daybreak, some in joy and some in pain.\n\nPsalm 5:3 is David waiting in expectation at daybreak. Psalm 88:13 comes from a writer in deep distress who still brings his prayer in the morning, so you do not need a cheerful mood to start. Psalm 90:14 asks God to fill us each morning with his steadfast care, so we can be glad. Psalm 92:2 pairs morning with faithfulness at night, which fits a habit you set up the evening before. Psalm 108:2 is a decision to start the day with praise, waking the morning instead of being woken by it.",
-          "refs": ["Psalms 5:3", "Psalms 88:13", "Psalms 90:14", "Psalms 92:2", "Psalms 108:2"]
+          "refs": [
+            "Psalms 5:3",
+            "Psalms 88:13",
+            "Psalms 90:14",
+            "Psalms 92:2",
+            "Psalms 108:2"
+          ]
         },
         {
           "heading": "What if I wake up and feel nothing?",
           "body": "Pray anyway, and keep it short. Waiting is part of prayer, and the Bible says so plainly.\n\nIn Psalm 130, the writer says he waits for the LORD and puts his hope in God's word. He compares his waiting to watchmen who wait for the morning. Notice what he does while waiting: he stays put, and he turns to the word. On a dull morning, read the passage on your card, say your one sentence, and stop on time. Matthew 6:6 reminds us that prayer is not a performance. It is for your Father, who sees what is done in secret.",
-          "refs": ["Psalms 130:5-6", "Matthew 6:6"]
+          "refs": [
+            "Psalms 130:5-6",
+            "Matthew 6:6"
+          ]
         },
         {
           "heading": "What should I do after a missed morning?",
           "body": "Pray for five minutes later that day, and return to the same wake time tomorrow. One missed morning is not a failed habit.\n\n- Do not push the wake time later after one miss. Step back one level only if you miss twice in a row.\n- Write one line on what went wrong: late bedtime, alarm too quiet, or an unplanned night.\n- Fix that one thing tonight.\n- If you are truly worn out, rest. Sleep is not the enemy of prayer.\n\nLamentations 3:23 says God's mercies are new every morning, and Proverbs 24:16 says the righteous person who falls gets up again. Neither verse measures your streak.",
-          "refs": ["Lamentations 3:23", "Proverbs 24:16"]
+          "refs": [
+            "Lamentations 3:23",
+            "Proverbs 24:16"
+          ]
         },
         {
           "heading": "Where does an alarm help, and where does it not?",
@@ -73,6 +111,115 @@
         {
           "q": "Can an app help me wake up to pray?",
           "a": "It can help you get out of bed. Bible Verse Alarm is an iPhone alarm that rings until you finish a short verse mission. It does not replace going to bed on time or praying, and it is not on Android."
+        }
+      ]
+    },
+    "es": {
+      "slug": "como-levantarse-temprano-para-orar",
+      "nav": "Cómo levantarse temprano para orar",
+      "title": "Cómo levantarse temprano para orar: plan paso a paso",
+      "description": "Cómo orar en la madrugada sin forzarte: prepara la noche anterior, adelanta 15 minutos a la vez, un plan de 5 minutos y qué hacer si fallas un día.",
+      "h1": "Cómo levantarse temprano para orar",
+      "intro": "Para levantarte temprano a orar, decide desde la noche anterior qué vas a hacer, adelanta tu hora de despertar 15 minutos a la vez y mantén sencillos los primeros cinco minutos. La mañana se planea de noche, cuando estás descansado, no cuando suena la alarma y tienes sueño. Aquí encuentras la preparación de la noche, el ritmo, un plan de cinco minutos y qué hacer si un día no te levantas.",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "sections": [
+        {
+          "heading": "¿Qué hago la noche anterior para orar en la madrugada?",
+          "body": "Deja resuelta la mañana desde la noche: fija la hora de acostarte, prepara el lugar donde vas a orar y elige qué vas a leer. Así, el tú cansado de la mañana no tiene que decidir nada.\n\n- Acuéstate a una hora que de verdad te alcance para la nueva hora de despertar. Madrugar sin dormir antes casi nunca se sostiene.\n- Deja tu Biblia, una libreta y una pluma en el lugar donde te vas a sentar.\n- Escribe en una tarjeta un pasaje y un motivo de oración.\n- Deja lista una cobija o un suéter, para que el frío no sea excusa para volver a la cama.\n- Pon el celular con la alarma lejos de la cama y no lo uses los últimos diez minutos antes de dormir.\n- Ora unas palabras antes de dormir y pon el día en manos de Dios.\n\nEl salmo 4:8 muestra a David acostándose en paz porque Dios lo sostiene. El salmo 92:2 junta los dos extremos del día: la misericordia de Dios se anuncia por la mañana y su fidelidad en las noches. Y el salmo 127:2 es un buen freno: no se trata de afanarte por madrugar, porque Dios da el sueño a los suyos. Dormir bien también es parte de prepararte para orar.",
+          "refs": [
+            "Psalms 4:8",
+            "Psalms 92:2",
+            "Psalms 127:2"
+          ]
+        },
+        {
+          "heading": "¿Cómo adelanto mi hora de despertar sin agotarme?",
+          "body": "Adelántala 15 minutos, mantén esa hora tres o cuatro días y luego vuelve a adelantar. Los cambios pequeños pesan menos en tu cuerpo y en tu horario que un salto grande.\n\nSi hoy te despiertas a las 6:30, pasa a las 6:15, luego a las 6:00 y después a las 5:45. Mueve tu hora de dormir lo mismo. Escoge una meta que cuadre con tu trabajo y tu casa. La Biblia no fija una hora para orar, pero sí muestra personas que buscaron a Dios temprano. Jesús se levantó muy de mañana, aun de noche, para orar en un lugar apartado, justo después de una jornada en que atendió a muchos enfermos. David decide madrugar en el salmo 57 y en el 63 lo hace con el alma sedienta de Dios. El autor del salmo 119 se anticipó al alba para clamar y esperar en la palabra. Son ejemplos, no un reglamento: la mejor hora es la que puedas sostener.",
+          "refs": [
+            "Mark 1:35",
+            "Psalms 5:3",
+            "Psalms 57:8",
+            "Psalms 63:1",
+            "Psalms 119:147"
+          ]
+        },
+        {
+          "heading": "¿Qué hago en los primeros cinco minutos?",
+          "body": "Siéntate, pídele a Dios esta mañana, lee un pasaje corto y entrégale una sola cosa. Un orden fijo evita que termines en el celular.",
+          "table": [
+            [
+              "Minuto",
+              "Qué hacer"
+            ],
+            [
+              "1",
+              "Levántate, prende una luz y toma un vaso de agua"
+            ],
+            [
+              "1",
+              "Siéntate en tu lugar y ora una frase: gracias, Señor, por esta mañana"
+            ],
+            [
+              "2",
+              "Lee en voz alta, si puedes, el pasaje de tu tarjeta"
+            ],
+            [
+              "1",
+              "Nombra una preocupación o una tarea y entrégasela a Dios"
+            ]
+          ]
+        },
+        {
+          "heading": "¿Qué versículos puedo orar al empezar el día?",
+          "body": "Escoge versículos cortos que puedas orar, no solo leer. Estos tres salen de personas que hablan con Dios por la mañana, unas con alegría y otra con dolor.\n\nEn el salmo 143:8, David pide oír por la mañana la misericordia de Dios y que le muestre el camino por donde andar; sirve como primera frase del día. En el salmo 90:14, Moisés pide ser saciado pronto de esa misericordia para poder alegrarse todos los días. El salmo 88:13 viene de alguien en angustia profunda que aun así presenta su oración de mañana: no necesitas ánimo para empezar.",
+          "refs": [
+            "Psalms 143:8",
+            "Psalms 90:14",
+            "Psalms 88:13"
+          ]
+        },
+        {
+          "heading": "¿Y si me levanto y no siento nada al orar?",
+          "body": "Ora de todos modos y hazlo breve. La Biblia habla de esperar como parte de la oración.\n\nEn el salmo 130, el autor dice que espera al Señor y que su esperanza está en su palabra; compara su espera con la de los centinelas que aguardan la mañana. Fíjate en lo que hace mientras espera: se queda donde está y se apoya en la palabra. En una mañana seca, lee el pasaje de tu tarjeta, di tu frase y termina a tiempo. En Mateo 6:6, Jesús enseña que la oración no es un espectáculo: es para tu Padre, que ve en secreto.",
+          "refs": [
+            "Psalms 130:5-6",
+            "Matthew 6:6"
+          ]
+        },
+        {
+          "heading": "¿Qué hago si un día no me levanté?",
+          "body": "Ora cinco minutos más tarde ese mismo día y mañana vuelve a la misma hora. Un día fallado no es un hábito fracasado.\n\n- No atrases la hora después de una sola falla. Retrocede un escalón solo si fallas dos días seguidos.\n- Anota una línea con la causa: dormiste tarde, la alarma sonó muy bajo o tuviste una noche imprevista.\n- Arregla esa única cosa esta noche.\n- Si de verdad estás agotado, descansa. Dormir no es enemigo de la oración.\n\nEn Lamentaciones 3:23, Jeremías, en medio de la ruina de Jerusalén, recuerda que las misericordias de Dios son nuevas cada mañana. Proverbios 24:16 dice que el justo cae siete veces y se levanta otra vez. Ninguno de los dos versículos lleva la cuenta de tu racha.",
+          "refs": [
+            "Lamentations 3:23",
+            "Proverbs 24:16"
+          ]
+        },
+        {
+          "heading": "¿En qué ayuda una alarma y en qué no?",
+          "body": "Una alarma ayuda en un solo momento: sacarte de la cama. No hace que te acuestes a tiempo, te sientes ni ores.\n\nSi quieres una herramienta para ese momento, Bible Verse Alarm es una app para iPhone cuya alarma sigue sonando hasta que completas una pequeña misión bíblica, por ejemplo armar un versículo palabra por palabra. Tú eliges los versículos de cada alarma. Suena aunque el celular esté en Silencio o en un modo de Concentración, y no necesita cuenta ni inicio de sesión.\n\n- Sirve para: quien usa iPhone y apaga la alarma para luego perderse en el celular.\n- Límites: no hay versión para Android. Es gratis para descargar, pero el uso completo requiere una suscripción; el precio actual aparece en la App Store de tu país. No ora por ti, y si te despiertas fácil, una alarma común basta.\n\nSi lo que buscas es una alarma para este fin, mira la [alarma cristiana](/es/alarma-cristiana). Para leer algo al levantarte, están los [versículos para la mañana](/es/versiculos-biblicos/para-la-manana), y si te cuesta conciliar el sueño, los [versículos para dormir](/es/versiculos-biblicos/dormir)."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Es obligatorio orar temprano en la mañana?",
+          "a": "No. La Biblia no fija una hora para orar. Jesús oró muy de mañana en Marcos 1:35 y los salmos hablan de orar al amanecer, pero son ejemplos. Escoge una hora que puedas mantener."
+        },
+        {
+          "q": "¿Cómo empiezo a levantarme temprano para orar?",
+          "a": "Adelanta tu hora de dormir y de despertar 15 minutos, mantenla tres o cuatro días y repite. La noche anterior deja lista tu Biblia y un pasaje. Empieza con cinco minutos de oración."
+        },
+        {
+          "q": "¿Qué hago si no me levanto a orar un día?",
+          "a": "Ora cinco minutos más tarde ese día y mañana vuelve a la misma hora. Retrocede un escalón solo si fallas dos días seguidos. Anota qué pasó y corrige esa sola cosa."
+        },
+        {
+          "q": "¿Qué puedo orar en la madrugada?",
+          "a": "Empieza con una frase de gracias, lee un pasaje corto y entrégale a Dios una preocupación o tarea. Puedes orar el salmo 143:8 y dejar una tarjeta junto a la cama para no decidir con sueño."
+        },
+        {
+          "q": "¿Una app me puede ayudar a levantarme a orar?",
+          "a": "Te ayuda a salir de la cama. Bible Verse Alarm es una alarma para iPhone que suena hasta que completas un versículo. No reemplaza acostarte a tiempo ni orar, y no existe para Android."
         }
       ]
     }
