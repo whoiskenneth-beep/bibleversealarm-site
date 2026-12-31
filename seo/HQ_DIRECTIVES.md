@@ -6,7 +6,8 @@ follows the active orders, inside the hard limits of RUN.md and the governor (or
 never override QA, APP_FACTS or LICENSES). If an order conflicts with those, skip it and say why in the daily report.
 Report progress on **each** active order, by name (HQ-1, HQ-2, ...), in the daily report under "HQ orders": what was done or why it was skipped.
 
-## DO FIRST (open queue items, updated by Marketing HQ 2026-12-29)
+## DO FIRST (open queue items, updated by Marketing HQ 2026-12-31)
+**Run A: start with HQ-8 (finish the three held-back drafts), then HQ-5 and HQ-7 as usual.**
 **HQ-5 is open: next unfinished row of its queue table, both runs.** HQ-3 and HQ-4 are done (HQ-3: only measure it, don't redo it). HQ-2 has one open item, fix 4, now first in HQ-7.
 Run B: when its HQ-5 rows are finished, go on with HQ-6.
 Run A: optimizations follow **HQ-7** (app pages first). HQ-1 is decided and closed.
@@ -79,6 +80,22 @@ Work "new year" into the title or description if it reads naturally. Keep the sl
 Every Run A adds its own section to the daily report, with "HQ orders". The runs of 2026-12-22 and 2026-12-23 committed none.
 
 ## Active orders
+
+### HQ-8: finish the held-back drafts first, and keep a copy of rejected ones (2026-12-31, decide 2027-01-08)
+**Why:** the 2026-12-30 Run A wrote three pages, all three were rejected twice, and nothing shipped (`seo/changelog.md`). The last notes are mostly
+short lists, but the drafts were deleted, so the next run has to write them again. One of the three is an HQ-7 app page.
+**What (Run A):** use the normal slots, no extra ones, in this order. Each page's 2026-12-30 changelog notes are the to-do list:
+1. en optimization slot: `/bible-memory-app` (HQ-7 item 2).
+2. New-page slot: `/es/como-levantarse-temprano-para-orar` (HQ-5 row 2). For this row only, retry now instead of at the end of the table.
+3. es optimization slot: `/es/versiculos-biblicos/consuelo`. If the es slot is not free that run, take it next run.
+`/` (HQ-7 item 3) waits until 1 is shipped or rejected once more.
+**Before QA, check each draft against the reasons that sank these:** 12+ Bible references where QA asks for them, every verse claim true to its
+passage, every statistic or "most used" claim sourced or removed, facts about other apps re-checked and dated that day, app claims only from APP_FACTS.
+**Both runs, from now on:** when QA rejects a page twice, still revert it, but first save the draft and QA's last notes in
+`seo/held/<locale>-<slug>.md`, so the retry starts from there. Nothing in `seo/held/` may be published or built. Delete the file once the page ships.
+If a page is rejected twice again on the retry, leave it and say so under "HQ orders".
+**Limits:** QA stays exactly as strict. APP_FACTS, LICENSES, governor and Pro caps stand.
+**Metric:** how many of the three are live by 2027-01-07 (baseline 0 of 3 on 2026-12-30). Win = all three.
 
 ### HQ-7: app pages first in the en + es optimization slots (2026-12-29 → 2027-01-18, decide 2027-01-19)
 **Why:** HQ-1 brought more impressions but no more clicks: most of the English rise is one verse page around position 45. The searches made by
