@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 3,
  "suggestions": {
   "성경구절": {
    "seed": "성경구절",
@@ -1368,6 +1368,36 @@
    "seed": "성경 암송",
    "markets": [
     "kr"
+   ]
+  },
+  "새해 성경구절": {
+   "seed": "성경구절",
+   "markets": [
+    "naver"
+   ]
+  },
+  "새해 성경 말씀": {
+   "seed": "성경말씀",
+   "markets": [
+    "naver"
+   ]
+  },
+  "새해 성경 말씀 뽑기": {
+   "seed": "성경말씀",
+   "markets": [
+    "naver"
+   ]
+  },
+  "성경말씀뽑기": {
+   "seed": "성경말씀",
+   "markets": [
+    "naver"
+   ]
+  },
+  "큐티책": {
+   "seed": "큐티",
+   "markets": [
+    "naver"
    ]
   }
  }

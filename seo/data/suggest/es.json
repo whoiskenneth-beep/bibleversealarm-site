@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 3,
  "suggestions": {
   "versículos de la biblia para reflexionar": {
    "seed": "versículos de la biblia para",
@@ -136,7 +136,8 @@
   "versículos de la biblia para animar a una persona": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos de la biblia para abrir un servicio": {
@@ -1716,7 +1717,8 @@
   "versículos de la biblia para un matrimonio": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versículos de la biblia para vencer la lujuria": {
@@ -2948,7 +2950,8 @@
   "versículos bíblicos de la obediencia": {
    "seed": "versículos bíblicos de",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos bíblicos de la reina valera": {
@@ -3439,7 +3442,8 @@
   "versículos bíblicos de salmos": {
    "seed": "versículos bíblicos de",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos bíblicos de santidad": {
@@ -4484,7 +4488,8 @@
   "textos bíblicos para fortaleza": {
    "seed": "textos bíblicos para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "textos bíblicos para fallecidos": {
@@ -4954,7 +4959,8 @@
   "textos bíblicos para mujeres valientes": {
    "seed": "textos bíblicos para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "textos bíblicos para misiones": {
@@ -5283,7 +5289,8 @@
   "textos bíblicos para recibir el sábado": {
    "seed": "textos bíblicos para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "textos bíblicos para recién casados": {
@@ -5520,7 +5527,8 @@
   "textos bíblicos para un aniversario de la iglesia": {
    "seed": "textos bíblicos para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "textos bíblicos para una quinceañera": {
@@ -12753,7 +12761,8 @@
   "versículos de la biblia para parejas en problemas": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos de la biblia para servir": {
@@ -13943,7 +13952,8 @@
   "versículos de la biblia para enamorar": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos de la biblia para recoger ofrenda": {
@@ -15122,7 +15132,8 @@
   "versículos de la biblia para pedir sanidad": {
    "seed": "versículos de la biblia para",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versículos bíblicos de gratitud al señor": {
@@ -15322,7 +15333,8 @@
   "versículos bíblicos de dar gracias": {
    "seed": "versículos bíblicos de",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versículos bíblicos de evangelizar": {
@@ -16087,7 +16099,8 @@
   "versículos bíblicos de felicidad": {
    "seed": "versículos bíblicos de",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículos bíblicos de la obediencia a dios": {
@@ -16332,6 +16345,179 @@
   },
   "oración de la mañana para hoy 28 de diciembre": {
    "seed": "oración de la mañana",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos de la biblia para bendecir a los niños": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos de la biblia para dar gracias": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "versículos de la biblia para encontrar paz": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos de la biblia para fin de año": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos de la biblia para quitar el enojo": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos de la biblia para reprender": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos de la biblia para sanar enfermos": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "versículos de la biblia para sanidad interior": {
+   "seed": "versículos de la biblia para",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos bíblicos de año nuevo": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx"
+   ]
+  },
+  "versículos bíblicos de agradecimiento al señor": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "co"
+   ]
+  },
+  "versiculos biblicos de imagenes": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos biblicos inspiradores": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos biblicos imagen": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos bíblicos de jesucristo": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versiculos biblicos de jesus": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "versículos bíblicos de la llenura del espíritu santo": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "co"
+   ]
+  },
+  "versículos bíblicos de nacimiento de jesús": {
+   "seed": "versículos bíblicos de",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "textos bíblicos para año nuevo reina valera 1960": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "textos bíblicos para dar gracias": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "textos bíblicos para navidad reina valera 1960": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "textos bíblicos para orar por una casa": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx"
+   ]
+  },
+  "textos bíblicos para predicar a la familia": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "co"
+   ]
+  },
+  "textos bíblicos para quitar el temor": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "textos biblicos para que te vaya bien": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "textos biblicos para terminar el año": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "mx",
+    "co"
+   ]
+  },
+  "textos bíblicos para una graduación": {
+   "seed": "textos bíblicos para",
+   "markets": [
+    "co"
+   ]
+  },
+  "textos bíblicos para un culto de acción de gracias": {
+   "seed": "textos bíblicos para",
    "markets": [
     "co"
    ]

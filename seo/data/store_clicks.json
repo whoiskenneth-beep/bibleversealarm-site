@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:20:18.362Z",
+ "updated": "2027-01-01T01:41:54.225Z",
  "since": "2026-12-28",
  "pages_7d": [
   {
@@ -9,7 +9,22 @@
   },
   {
    "key": "/",
-   "views": 6,
+   "views": 8,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/blessing",
+   "views": 7,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/blessing",
+   "views": 5,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/condolence",
+   "views": 4,
    "clicks": 0
   },
   {
@@ -18,62 +33,42 @@
    "clicks": 0
   },
   {
+   "key": "/zh-hans/lingxiu-buzhou",
+   "views": 4,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/strength",
+   "views": 4,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/english-bible-verses",
+   "views": 3,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/grief",
+   "views": 3,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/healing",
+   "views": 3,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/daily-share",
+   "views": 3,
+   "clicks": 0
+  },
+  {
    "key": "/zh-hant/jingwen/gratitude",
    "views": 3,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/lingxiu-buzhou",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hans/jingwen/english-bible-verses",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hans/jingwen/healing",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hans/jingwen/comfort",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hant/jingwen/youth",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hans/jingwen/gratitude",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hant/jingwen/blessing",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hant/jingwen/condolence",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hant/jingwen/grief",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hans/jingwen/strength",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hans/jingwen/loneliness",
+   "key": "/zh-hans/jingwen/morning",
    "views": 2,
    "clicks": 0
   },
@@ -83,37 +78,72 @@
    "clicks": 0
   },
   {
-   "key": "/bible-verses-about/healing",
-   "views": 1,
+   "key": "/zh-hans/jingwen/comfort",
+   "views": 2,
    "clicks": 0
   },
   {
    "key": "/zh-hant/jingwen/anxiety",
-   "views": 1,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hant/jingwen/baptism",
-   "views": 1,
-   "clicks": 0
-  },
-  {
-   "key": "/bible-verses-about/hope",
-   "views": 1,
+   "views": 2,
    "clicks": 0
   },
   {
    "key": "/zh-hans/jingwen/anxiety",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/heart-not-appearance",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/strength",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/lingxiu-shi-shenme",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/gratitude",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/es/versiculos-biblicos/cumpleanos",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/es/versiculos-biblicos/bendicion",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/youth",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/loneliness",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/es/versiculos-biblicos/para-la-manana",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/ko/seonggu/seonggyeong-amsong-gujeol",
+   "key": "/zh-hant/jingwen/wedding",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/ko",
+   "key": "/es/versiculos-biblicos/consuelo",
    "views": 1,
    "clicks": 0
   },
@@ -123,32 +153,47 @@
    "clicks": 0
   },
   {
-   "key": "/zh-hant/jingwen",
+   "key": "/es/preguntas-frecuentes-alarma-versiculos",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hant/jingwen/strength",
+   "key": "/zh-hant/jingwen/morning",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/lingxiu-shi-shenme",
+   "key": "/zh-hant/jingwen/baptism",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/ko/seonggu/cheopjeongjang",
+   "key": "/best-christian-apps-iphone",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/psalms",
+   "key": "/ko",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/blessing",
+   "key": "/ko/seonggu/seongtanjeol",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/peace",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/about",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/ko/seonggu/somang",
    "views": 1,
    "clicks": 0
   },
@@ -163,7 +208,7 @@
    "clicks": 0
   },
   {
-   "key": "/about",
+   "key": "/bible-verses-about/encouragement",
    "views": 1,
    "clicks": 0
   },
@@ -173,12 +218,22 @@
    "clicks": 0
   },
   {
-   "key": "/es/versiculos-biblicos/cumpleanos",
+   "key": "/bible-verses-about/hope",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/es/versiculos-biblicos/bendicion",
+   "key": "/es/versiculos-biblicos/fortaleza",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/daily-share",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/ko/seonggu/cheopjeongjang",
    "views": 1,
    "clicks": 0
   },
@@ -188,7 +243,22 @@
    "clicks": 0
   },
   {
+   "key": "/zh-hant/jingwen",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/psalms",
+   "views": 1,
+   "clicks": 0
+  },
+  {
    "key": "/zh-hant/jingwen/faith",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/key-verses",
    "views": 1,
    "clicks": 0
   },
@@ -198,32 +268,37 @@
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/morning",
-   "views": 1,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hant/jingwen/daily-share",
-   "views": 1,
-   "clicks": 0
-  },
-  {
    "key": "/zh-hant/shengjing-naozhong-app-changjian-wenti",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/heart-not-appearance",
+   "key": "/bible-verses-about/wake-up",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/peace",
+   "key": "/bible-verses-about/healing",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hant/jingwen/peace",
+   "key": "/zh-hans/jingwen/wedding",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/bible-verses-about/grief",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/bible-verses-about/patience",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/hope",
    "views": 1,
    "clicks": 0
   },
@@ -233,12 +308,12 @@
    "clicks": 0
   },
   {
-   "key": "/zh-hant/jingwen/morning",
+   "key": "/ko/malsseum-mudsang-app",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/ko/seonggu/somang",
+   "key": "/ko/seonggu/seonggyeong-amsong-gujeol",
    "views": 1,
    "clicks": 0
   },
@@ -253,17 +328,17 @@
    "clicks": 0
   },
   {
+   "key": "/zh-hans/jingwen/peace",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/condolence",
+   "views": 1,
+   "clicks": 0
+  },
+  {
    "key": "/zh-hant/jingwen/hope",
-   "views": 1,
-   "clicks": 0
-  },
-  {
-   "key": "/es/preguntas-frecuentes-alarma-versiculos",
-   "views": 1,
-   "clicks": 0
-  },
-  {
-   "key": "/bible-verses-about/encouragement",
    "views": 1,
    "clicks": 0
   }
@@ -276,7 +351,22 @@
   },
   {
    "key": "/",
-   "views": 6,
+   "views": 8,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/blessing",
+   "views": 7,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/blessing",
+   "views": 5,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/condolence",
+   "views": 4,
    "clicks": 0
   },
   {
@@ -285,62 +375,42 @@
    "clicks": 0
   },
   {
+   "key": "/zh-hans/lingxiu-buzhou",
+   "views": 4,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/strength",
+   "views": 4,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/english-bible-verses",
+   "views": 3,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/grief",
+   "views": 3,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/healing",
+   "views": 3,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/daily-share",
+   "views": 3,
+   "clicks": 0
+  },
+  {
    "key": "/zh-hant/jingwen/gratitude",
    "views": 3,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/lingxiu-buzhou",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hans/jingwen/english-bible-verses",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hans/jingwen/healing",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hans/jingwen/comfort",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hant/jingwen/youth",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hans/jingwen/gratitude",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hant/jingwen/blessing",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hant/jingwen/condolence",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hant/jingwen/grief",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hans/jingwen/strength",
-   "views": 2,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hans/jingwen/loneliness",
+   "key": "/zh-hans/jingwen/morning",
    "views": 2,
    "clicks": 0
   },
@@ -350,37 +420,72 @@
    "clicks": 0
   },
   {
-   "key": "/bible-verses-about/healing",
-   "views": 1,
+   "key": "/zh-hans/jingwen/comfort",
+   "views": 2,
    "clicks": 0
   },
   {
    "key": "/zh-hant/jingwen/anxiety",
-   "views": 1,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hant/jingwen/baptism",
-   "views": 1,
-   "clicks": 0
-  },
-  {
-   "key": "/bible-verses-about/hope",
-   "views": 1,
+   "views": 2,
    "clicks": 0
   },
   {
    "key": "/zh-hans/jingwen/anxiety",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/heart-not-appearance",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/strength",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/lingxiu-shi-shenme",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/gratitude",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/es/versiculos-biblicos/cumpleanos",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/es/versiculos-biblicos/bendicion",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/youth",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/loneliness",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "/es/versiculos-biblicos/para-la-manana",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/ko/seonggu/seonggyeong-amsong-gujeol",
+   "key": "/zh-hant/jingwen/wedding",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/ko",
+   "key": "/es/versiculos-biblicos/consuelo",
    "views": 1,
    "clicks": 0
   },
@@ -390,32 +495,47 @@
    "clicks": 0
   },
   {
-   "key": "/zh-hant/jingwen",
+   "key": "/es/preguntas-frecuentes-alarma-versiculos",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hant/jingwen/strength",
+   "key": "/zh-hant/jingwen/morning",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/lingxiu-shi-shenme",
+   "key": "/zh-hant/jingwen/baptism",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/ko/seonggu/cheopjeongjang",
+   "key": "/best-christian-apps-iphone",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/psalms",
+   "key": "/ko",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/blessing",
+   "key": "/ko/seonggu/seongtanjeol",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/peace",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/about",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/ko/seonggu/somang",
    "views": 1,
    "clicks": 0
   },
@@ -430,7 +550,7 @@
    "clicks": 0
   },
   {
-   "key": "/about",
+   "key": "/bible-verses-about/encouragement",
    "views": 1,
    "clicks": 0
   },
@@ -440,12 +560,22 @@
    "clicks": 0
   },
   {
-   "key": "/es/versiculos-biblicos/cumpleanos",
+   "key": "/bible-verses-about/hope",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/es/versiculos-biblicos/bendicion",
+   "key": "/es/versiculos-biblicos/fortaleza",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/daily-share",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/ko/seonggu/cheopjeongjang",
    "views": 1,
    "clicks": 0
   },
@@ -455,7 +585,22 @@
    "clicks": 0
   },
   {
+   "key": "/zh-hant/jingwen",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/psalms",
+   "views": 1,
+   "clicks": 0
+  },
+  {
    "key": "/zh-hant/jingwen/faith",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hant/jingwen/key-verses",
    "views": 1,
    "clicks": 0
   },
@@ -465,32 +610,37 @@
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/morning",
-   "views": 1,
-   "clicks": 0
-  },
-  {
-   "key": "/zh-hant/jingwen/daily-share",
-   "views": 1,
-   "clicks": 0
-  },
-  {
    "key": "/zh-hant/shengjing-naozhong-app-changjian-wenti",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/heart-not-appearance",
+   "key": "/bible-verses-about/wake-up",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hans/jingwen/peace",
+   "key": "/bible-verses-about/healing",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/zh-hant/jingwen/peace",
+   "key": "/zh-hans/jingwen/wedding",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/bible-verses-about/grief",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/bible-verses-about/patience",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/hope",
    "views": 1,
    "clicks": 0
   },
@@ -500,12 +650,12 @@
    "clicks": 0
   },
   {
-   "key": "/zh-hant/jingwen/morning",
+   "key": "/ko/malsseum-mudsang-app",
    "views": 1,
    "clicks": 0
   },
   {
-   "key": "/ko/seonggu/somang",
+   "key": "/ko/seonggu/seonggyeong-amsong-gujeol",
    "views": 1,
    "clicks": 0
   },
@@ -520,17 +670,17 @@
    "clicks": 0
   },
   {
+   "key": "/zh-hans/jingwen/peace",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "/zh-hans/jingwen/condolence",
+   "views": 1,
+   "clicks": 0
+  },
+  {
    "key": "/zh-hant/jingwen/hope",
-   "views": 1,
-   "clicks": 0
-  },
-  {
-   "key": "/es/preguntas-frecuentes-alarma-versiculos",
-   "views": 1,
-   "clicks": 0
-  },
-  {
-   "key": "/bible-verses-about/encouragement",
    "views": 1,
    "clicks": 0
   }
@@ -538,12 +688,12 @@
  "referrers_28d": [
   {
    "key": "www.google.com",
-   "views": 20,
+   "views": 28,
    "clicks": 2
   },
   {
    "key": "(none)",
-   "views": 47,
+   "views": 76,
    "clicks": 0
   },
   {
@@ -552,12 +702,27 @@
    "clicks": 0
   },
   {
-   "key": "duckduckgo.com",
-   "views": 1,
+   "key": "tw.search.yahoo.com",
+   "views": 3,
    "clicks": 0
   },
   {
    "key": "www.google.com.hk",
+   "views": 3,
+   "clicks": 0
+  },
+  {
+   "key": "hk.search.yahoo.com",
+   "views": 2,
+   "clicks": 0
+  },
+  {
+   "key": "search.yahoo.com",
+   "views": 1,
+   "clicks": 0
+  },
+  {
+   "key": "duckduckgo.com",
    "views": 1,
    "clicks": 0
   }
@@ -572,17 +737,17 @@
  "by_kind_28d": [
   {
    "key": "home pages",
-   "views": 11,
+   "views": 13,
    "clicks": 2
   },
   {
    "key": "verse pages",
-   "views": 56,
+   "views": 94,
    "clicks": 0
   },
   {
    "key": "app + how-to pages",
-   "views": 11,
+   "views": 16,
    "clicks": 0
   }
  ]
