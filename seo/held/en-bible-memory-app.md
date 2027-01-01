@@ -199,3 +199,11 @@ Earlier passes fixed: brand-first intro, 'many people use both', unverified 31 D
  ]
 }
 ```
+
+
+## 2027-01-01 run A retry: REJECT (1 QA round; not re-reviewed)
+QA notes: (1) README wants brand-first definition intro, which contradicts 12-30/12-31 QA (decide which); (2) competitor facts stale, cannot re-fetch App Store from bot env (iTunes API 403), so 'updated' vs fact date mismatch; (3) 4 of 13 refs shared with /how-to-memorize-bible-verses (swap 2-3); (4) add Scripture Typer with dated fact or drop bq20; trim 'memorize' density (~1/37).
+Draft en block (starter table with fresh Phil 4:6-7 reflection, 8 FAQ, dropped unverifiable claims):
+```json
+null
+```
