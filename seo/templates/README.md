@@ -75,7 +75,7 @@ For keyword clusters starting with `app-` (e.g. "christian alarm clock app", "bi
 Rules: ONE feature page per cluster per locale. Phrasings of the same intent ("bible verse alarm app", "alarm that makes you
 read the bible") all point at the same page via `target_page`. Making near-duplicate pages per phrasing = doorway pages = penalty.
 Every app claim must be in `seo/APP_FACTS.md`. Comparison pages: only facts checkable on each app's App Store page, no knocking competitors.
-Korean may ship feature pages now if no section has `refs` (the build refuses refs without a licensed Bible).
+Korean feature pages may carry `refs` (개역한글 is approved, marked USE in LICENSES.md); the build adds the credit line.
 Example: `content/features/christian-alarm-clock.json` (en).
 
 ## Locale home (`content/home/<locale>.json`)
