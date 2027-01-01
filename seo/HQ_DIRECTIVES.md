@@ -6,8 +6,9 @@ follows the active orders, inside the hard limits of RUN.md and the governor (or
 never override QA, APP_FACTS or LICENSES). If an order conflicts with those, skip it and say why in the daily report.
 Report progress on **each** active order, by name (HQ-1, HQ-2, ...), in the daily report under "HQ orders": what was done or why it was skipped.
 
-## DO FIRST (open queue items, updated by Marketing HQ 2026-12-31)
-**Run A: start with HQ-8 (finish the three held-back drafts), then HQ-5 and HQ-7 as usual.**
+## DO FIRST (open queue items, updated by Marketing HQ 2027-01-01)
+**Run A: HQ-8 has one page left, `/bible-memory-app`: see the HQ-8 update. Then HQ-5 row 3 (en) and HQ-7 as usual.**
+**Run B: the 2026-12-31 run never started (Claude usage limit). Carry on with HQ-5 row 4 (ko), then HQ-6.**
 **HQ-5 is open: next unfinished row of its queue table, both runs.** HQ-3 and HQ-4 are done (HQ-3: only measure it, don't redo it). HQ-2 has one open item, fix 4, now first in HQ-7.
 Run B: when its HQ-5 rows are finished, go on with HQ-6.
 Run A: optimizations follow **HQ-7** (app pages first). HQ-1 is decided and closed.
@@ -96,6 +97,14 @@ passage, every statistic or "most used" claim sourced or removed, facts about ot
 If a page is rejected twice again on the retry, leave it and say so under "HQ orders".
 **Limits:** QA stays exactly as strict. APP_FACTS, LICENSES, governor and Pro caps stand.
 **Metric:** how many of the three are live by 2027-01-07 (baseline 0 of 3 on 2026-12-30). Win = all three.
+
+### HQ-8 update, 2027-01-01: one last try for `/bible-memory-app`
+**Status:** 2 of 3 live (`/es/como-levantarse-temprano-para-orar`, `/es/versiculos-biblicos/consuelo`). `/bible-memory-app` was rejected twice again.
+**What (next Run A, en optimization slot):** try it once more, starting from `seo/held/en-bible-memory-app.md`. This replaces "leave it" above for this
+one run, because the draft is saved now and the last notes are short: write a fresh reflection for Philippians 4:6-7, remove the duplicate table cells,
+and change `updated` or the "checked on" date only after really re-checking those facts that day. Remove any competitor fact that can't be verified.
+If QA rejects it twice again, leave the page as it is live, and from then on give the en slot to `/` (HQ-7 item 3).
+**Limits and metric:** unchanged.
 
 ### HQ-7: app pages first in the en + es optimization slots (2026-12-29 → 2027-01-18, decide 2027-01-19)
 **Why:** HQ-1 brought more impressions but no more clicks: most of the English rise is one verse page around position 45. The searches made by
