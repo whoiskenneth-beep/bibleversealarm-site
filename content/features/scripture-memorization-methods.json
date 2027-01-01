@@ -1,0 +1,142 @@
+{
+  "id": "scripture-memorization-methods",
+  "related": [
+    "memorize-verses",
+    "morning",
+    "memorize-100-verses"
+  ],
+  "locales": {
+    "en": {
+      "slug": "scripture-memorization-methods",
+      "nav": "Scripture memorization methods",
+      "title": "Scripture Memorization Methods Compared: Which Fits You?",
+      "description": "Compare five ways to memorize Scripture: first letters, spaced review, word-order rebuild, writing and audio. Who each suits and minutes a day.",
+      "h1": "Scripture memorization methods, compared",
+      "intro": "The best Scripture memorization method is the one you will actually repeat. Five common methods are first letters, spaced review, word-order rebuild, writing and audio. Each suits a different learner and takes roughly 5 to 15 minutes a day. The minutes below are suggestions from common practice, not results from a study. Use the table to pick one, then mix in a second.",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "sections": [
+        {
+          "heading": "Which Scripture memorization method should I use?",
+          "body": "Pick by how you learn. If you think in words on a page, try first letters or writing. If you learn by ear, use audio. If you forget quickly, add spaced review. If you want to be sure of the exact word order, rebuild the verse.\n\nThe times are suggestions for one short verse, not research findings.",
+          "table": [
+            [
+              "Method",
+              "Suits you if",
+              "Minutes a day",
+              "Main weakness"
+            ],
+            [
+              "First letters",
+              "You are a visual reader and want a quick cue",
+              "5 to 10",
+              "Easy to guess from the letters without truly knowing the verse"
+            ],
+            [
+              "Spaced review",
+              "You learn verses but lose them after a few weeks",
+              "3 to 5 per verse, on review days",
+              "Needs a schedule or a reminder"
+            ],
+            [
+              "Word-order rebuild",
+              "You mix up small words or order",
+              "5 to 10",
+              "Shows you the words, so it tests recognition more than recall"
+            ],
+            [
+              "Writing by hand",
+              "You remember what your hand has done",
+              "10 to 15",
+              "Slower, and you need paper or a notes app"
+            ],
+            [
+              "Audio",
+              "You learn by ear, or you are driving, walking or getting ready",
+              "5 to 15, hands free",
+              "Easy to half-listen; you must speak along"
+            ]
+          ]
+        },
+        {
+          "heading": "Why does Scripture talk about carrying God's word, not just reading it?",
+          "body": "The Bible treats God's word as something to hold inside you. None of these passages prescribe a method, but they show the aim: knowing Scripture well enough to live by it.\n\nIn Deuteronomy 6, Moses tells Israel these words are to be on their hearts and spoken about at home, on the road, at bedtime and on waking. Psalm 119:11 is a writer saying he has hidden God's word in his heart. In Joshua 1:8, God tells Joshua to keep the Book of the Law on his lips and meditate on it day and night. Psalm 1:2 describes the person who delights in God's law and meditates on it day and night.",
+          "refs": [
+            "Deuteronomy 6:6-7",
+            "Psalms 119:11",
+            "Joshua 1:8",
+            "Psalms 1:2"
+          ]
+        },
+        {
+          "heading": "How does the first-letter method work, and is it good?",
+          "body": "You write or read only the first letter of each word, then say the verse from those cues. It is quick to set up and works well for a verse you half know. It works poorly for a verse you have never read, because the letters give you nothing to recall.\n\n1. Read the verse and its context twice.\n2. Write the first letters on a card: for a verse that begins with \"I have hidden\", you would write \"I h h\".\n3. Say the verse from the card three times.\n4. Fade out: cover the letters and try from memory.\n\nBest for: visual learners and short verses. Plan 5 to 10 minutes for a new verse. Watch for: guessing a plausible word and never checking it. Always look back at the full verse."
+        },
+        {
+          "heading": "How does spaced review keep verses from fading?",
+          "body": "Spaced review means coming back to a verse at growing gaps: the next day, then three days later, then a week, then a month. The exact gaps here are a suggestion, not a proven formula.\n\nA simple version: keep a short list. Say each verse from memory, check it, and move it to a longer gap if you got it right. Move it back to tomorrow if you did not. Three to five minutes covers a handful of verses. The psalmist in Psalm 119:16 says he will not forget God's word, and Psalm 119:148 shows him going back to it in the night hours. Forgetting is normal. Returning is the practice.",
+          "refs": [
+            "Psalms 119:16",
+            "Psalms 119:148"
+          ]
+        },
+        {
+          "heading": "What is word-order rebuild, and who is it for?",
+          "body": "Word-order rebuild gives you the words of a verse scrambled and asks you to put them back in order. It trains you to notice small words like \"and\", \"the\" and \"that\", which people often swap. It tests recognition, so follow it with saying the verse from a blank page.\n\nYou can do it on paper: cut a verse into single words, shuffle the slips and rebuild. Best for: people who paraphrase without noticing, and anyone who likes a game-like step. Plan 5 to 10 minutes per verse, the first time through. A good follow-up is to say the verse aloud with nothing in front of you."
+        },
+        {
+          "heading": "Does writing a verse by hand help you memorize it?",
+          "body": "Many people find that copying a verse slowly helps them notice every word. It is slower than the other methods, so use it for verses you want to know deeply. Plan 10 to 15 minutes.\n\nWriting out Scripture has old roots. Deuteronomy 17:18 tells Israel's future king to write for himself a copy of the law. In Deuteronomy 31:19, God tells Moses to write down a song and teach it to the Israelites. Proverbs 3:3 uses the image of writing loving devotion and faithfulness on the tablet of the heart. The last is a picture, not an instruction about pens. Still, writing by hand is a natural way to slow down and pay attention.",
+          "refs": [
+            "Deuteronomy 17:18",
+            "Deuteronomy 31:19",
+            "Proverbs 3:3"
+          ]
+        },
+        {
+          "heading": "Is audio a good way to memorize Scripture?",
+          "body": "Yes, if you learn by ear and you speak along. Listening alone is easy to half-hear; repeating aloud makes you produce the words. Plan 5 to 15 minutes, and use time you already have, like a walk or a commute.\n\nScripture was often heard before it was read. Nehemiah 8:8 describes the law being read to the gathered people with explanation so they understood it. Romans 10:17 says faith comes by hearing the word of Christ. Colossians 3:16 mentions singing psalms, hymns and spiritual songs, which is a memory aid people have used for centuries. Proverbs 22:18 speaks of words kept within you and on your lips. Try pausing a recording after each phrase and repeating it.",
+          "refs": [
+            "Nehemiah 8:8",
+            "Romans 10:17",
+            "Colossians 3:16",
+            "Proverbs 22:18"
+          ]
+        },
+        {
+          "heading": "Where does an alarm help with memorizing, and where does it not?",
+          "body": "An alarm helps with one thing: a fixed daily moment to meet the verse. It does not teach the verse, choose the method or review old verses for you.\n\nDeuteronomy 11:19 lists waking up as one of the moments to speak God's words, and a morning alarm gives you that moment. Bible Verse Alarm is an iPhone alarm that keeps ringing until you finish a short Bible mission, such as rebuilding a verse word by word or typing it. You choose the verses each alarm uses, and the Practice tab lets you rehearse outside the alarm. The Bible text is bundled, works offline, and needs no account.\n\n- Helps: the daily trigger, and a rebuild or typing step that is built in.\n- Does not: replace understanding the passage, spaced review across weeks, or learning by ear.\n- Limits: iPhone only, no Android. Free to download; full use needs a subscription, and the price is shown on the App Store in your country.\n\nA notebook and a phone reminder do the same trigger job for free.",
+          "refs": [
+            "Deuteronomy 11:19"
+          ]
+        },
+        {
+          "heading": "How do I combine methods into a daily plan?",
+          "body": "Use one method to learn and one to keep. A 10-minute plan for one new verse: read it in context (2 minutes), rebuild or write it (5 minutes), say it aloud with no text (3 minutes). On later days, add 2 to 3 minutes of spaced review for older verses.\n\nFor the step-by-step process of choosing a first verse, see [how to memorize Bible verses](/how-to-memorize-bible-verses). If you are comparing apps, see the [Bible memory app guide](/bible-memory-app)."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the best method to memorize Scripture?",
+          "a": "There is no single best method. Learn by reading in context and saying the verse aloud, then keep it with spaced review. Add writing if you are a slow, careful learner, or audio if you learn by ear."
+        },
+        {
+          "q": "How many minutes a day does it take to memorize Scripture?",
+          "a": "For one short verse, about 5 to 15 minutes on the first day, then 2 to 5 minutes a day to review. These are suggestions from common practice, not research results. Adjust to what you actually remember."
+        },
+        {
+          "q": "Is the first-letter method good for memorizing Bible verses?",
+          "a": "It is good as a cue once you have read the verse a few times. It is weak as a first step, because you can guess from the letters. Always check the full verse afterward."
+        },
+        {
+          "q": "Does writing out Bible verses help you memorize them?",
+          "a": "Many people find it slows them down enough to notice each word. It takes longer, about 10 to 15 minutes per verse, so it suits verses you want to know well. Say the verse aloud afterward."
+        },
+        {
+          "q": "Can a Bible alarm help me memorize verses?",
+          "a": "It can give you a daily moment with a verse. Bible Verse Alarm rings until you rebuild or type a verse, and you choose the verses. It does not replace review over weeks, and it is iPhone only."
+        }
+      ]
+    }
+  }
+}
