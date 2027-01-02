@@ -1,5 +1,5 @@
 {
- "cursor": 3,
+ "cursor": 6,
  "suggestions": {
   "versículos de la biblia para reflexionar": {
    "seed": "versículos de la biblia para",
@@ -6194,7 +6194,8 @@
   "versículo del día de hoy reina valera 1960": {
    "seed": "versículo del día",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versículo del día devocional": {
@@ -12415,7 +12416,8 @@
   "versículo del día de pentecostés": {
    "seed": "versículo del día",
    "markets": [
-    "mx"
+    "mx",
+    "co"
    ]
   },
   "versículo del día de hoy reina valera": {
@@ -14624,7 +14626,8 @@
   "oración de la mañana lunes 9 de noviembre": {
    "seed": "oración de la mañana",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "oración de la mañana martes 27 de octubre": {
@@ -14683,7 +14686,8 @@
   "oración de la mañana viernes 6 de noviembre": {
    "seed": "oración de la mañana",
    "markets": [
-    "co"
+    "co",
+    "mx"
    ]
   },
   "versículos de fortaleza espiritual reina-valera 1960": {
@@ -16518,6 +16522,84 @@
   },
   "textos bíblicos para un culto de acción de gracias": {
    "seed": "textos bíblicos para",
+   "markets": [
+    "co"
+   ]
+  },
+  "oración de la mañana de hoy primero de enero del 2027": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx"
+   ]
+  },
+  "oración de la mañana de hoy 1 de enero de 2027": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx"
+   ]
+  },
+  "oración de la mañana 1 de enero": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx"
+   ]
+  },
+  "oración de la mañana de hoy 1 de enero del 2027": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "co"
+   ]
+  },
+  "oración de la mañana del primero de enero del 2027": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "co"
+   ]
+  },
+  "oración de la mañana de hoy 1 de enero": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "co"
+   ]
+  },
+  "oración de la mañana en voz": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx"
+   ]
+  },
+  "oración de la mañana el día domingo": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "co"
+   ]
+  },
+  "oración de la mañana hoy 16 de noviembre 2026": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "co"
+   ]
+  },
+  "oración de la mañana jueves 24 de diciembre": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx"
+   ]
+  },
+  "oración de la mañana miércoles 23 de diciembre 2026": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "mx"
+   ]
+  },
+  "oración de la mañana sábado 19 de diciembre": {
+   "seed": "oración de la mañana",
+   "markets": [
+    "co"
+   ]
+  },
+  "oración de la mañana viernes 9 de octubre": {
+   "seed": "oración de la mañana",
    "markets": [
     "co"
    ]

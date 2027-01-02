@@ -7,8 +7,8 @@
       "new_pages_per_day": 1,
       "optimizations_per_day": 2,
       "status": "grow",
-      "published": 50,
-      "indexed": 43,
+      "published": 51,
+      "indexed": 44,
       "indexation_rate": 0.86
     },
     "es": {
@@ -16,22 +16,22 @@
       "optimizations_per_day": 2,
       "status": "grow",
       "published": 44,
-      "indexed": 33,
-      "indexation_rate": 0.75
+      "indexed": 34,
+      "indexation_rate": 0.77
     },
     "zh-hant": {
       "new_pages_per_day": 1,
       "optimizations_per_day": 2,
       "status": "grow",
-      "published": 46,
-      "indexed": 37,
-      "indexation_rate": 0.8
+      "published": 47,
+      "indexed": 38,
+      "indexation_rate": 0.81
     },
     "zh-hans": {
       "derived_from": "zh-hant",
       "status": "follows zh-hant",
-      "published": 46,
-      "indexed": 34,
+      "published": 47,
+      "indexed": 35,
       "indexation_rate": 0.74
     },
     "ko": {
@@ -43,7 +43,7 @@
       "indexation_rate": 0.81
     }
   },
-  "indexation_updated": "2027-01-01",
+  "indexation_updated": "2027-01-02",
   "history": [
     {
       "date": "2026-10-22",
