@@ -136,6 +136,10 @@ function refLabel(ref, loc) {
 
 // ---------- Helpers ----------
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// [text](/internal) or [text](https://source) -> link in HTML; plain() keeps only the words (schema, cards).
+const MDLINK = /\[([^\]]+)\]\((\/[^)\s]*|https:\/\/[^)\s]+)\)/g;
+const escLinks = (s) => esc(s).replace(MDLINK, (m, t, u) => (u.startsWith('/') ? `<a href="${u}">${t}</a>` : `<a href="${u}" rel="noopener">${t}</a>`));
+const plain = (s) => String(s).replace(MDLINK, '$1');
 const abs = (p) => SITE + (p || '/');
 // Apple only reports a campaign link that has pt (provider number, public) AND ct (max 30 characters), and only shows a tag with
 // 5+ first-time downloads. So ct is one broad tag per page type (Apple's country filter splits languages); clicks per page live in
@@ -362,11 +366,11 @@ ${g.refs.map((r) => `<blockquote class="verse"><p>${esc(verse(r, L.bible))}</p><
     const body = `<main class="article wrap-narrow">
 ${crumbs.html}
 <h1>${esc(c.h1)}</h1>
-<p class="lede">${esc(c.intro)}</p>
+<p class="lede">${escLinks(c.intro)}</p>
 ${byline(loc)}
 <p class="meta">${count} ${esc(L.t.verses)} · ${esc(L.t.translation)}: ${esc(L.bibleName)} · ${esc(L.t.updated)} <time datetime="${c.updated}">${c.updated}</time></p>
 ${groups.join('\n')}
-${faq.length ? `<section class="faq"><h2>${esc(L.t.faq)}</h2>${faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>` : ''}
+${faq.length ? `<section class="faq"><h2>${esc(L.t.faq)}</h2>${faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${escLinks(f.a)}</p></details>`).join('')}</section>` : ''}
 ${related.length ? `<section class="related"><h2>${esc(L.t.related)}</h2><ul>${related.join('')}<li><a href="${L.hub}">${esc(L.t.hub)}</a></li></ul></section>` : ''}
 ${cta(loc, 'appstore-end')}
 </main>`;
@@ -382,7 +386,7 @@ ${cta(loc, 'appstore-end')}
     ];
     if (faq.length) schema.push({
       '@context': 'https://schema.org', '@type': 'FAQPage',
-      mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: plain(f.a) } })),
     });
     const allRefs = c.groups.flatMap((g) => g.refs);
     const hero = heroRef(allRefs, loc, c.card_ref);
@@ -416,12 +420,12 @@ ${(s.refs || []).map((r) => `<blockquote class="verse"><p>${esc(verse(r, L.bible
     const body = `<main class="article wrap-narrow">
 ${crumbs.html}
 <h1>${esc(c.h1)}</h1>
-<p class="lede">${esc(c.intro)}</p>
+<p class="lede">${escLinks(c.intro)}</p>
 ${byline(loc)}
 <p class="meta">${esc(L.t.updated)} <time datetime="${c.updated}">${c.updated}</time></p>
 ${storeBadge(loc, 'appstore-top')}
 ${sections.join('\n')}
-${faq.length ? `<section class="faq"><h2>${esc(L.t.faq)}</h2>${faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>` : ''}
+${faq.length ? `<section class="faq"><h2>${esc(L.t.faq)}</h2>${faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${escLinks(f.a)}</p></details>`).join('')}</section>` : ''}
 ${related.length ? `<section class="related"><h2>${esc(L.t.related)}</h2><ul>${related.join('')}</ul></section>` : ''}
 ${cta(loc, 'appstore-end')}
 </main>`;
@@ -436,13 +440,13 @@ ${cta(loc, 'appstore-end')}
     ];
     if (faq.length) schema.push({
       '@context': 'https://schema.org', '@type': 'FAQPage',
-      mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: plain(f.a) } })),
     });
     const fRefs = c.sections.flatMap((s) => s.refs || []);
     const fHero = fRefs.length ? heroRef(fRefs, loc, c.card_ref) : null;
     const card = cardBase(loc, 'features', c.slug);
     cards.push({ loc, slug: `features/${c.slug}`, kind: 'feature', url: abs(p), h1: c.h1, title: c.title, description: c.description,
-      label: c.nav || c.h1, verse: fHero ? verse(fHero, L.bible) : c.intro, ref: fHero ? refLabel(fHero, loc) + (L.cardCredit ? ` · ${L.cardCredit}` : '') : '', sub: '', image: card });
+      label: c.nav || c.h1, verse: fHero ? verse(fHero, L.bible) : plain(c.intro), ref: fHero ? refLabel(fHero, loc) + (L.cardCredit ? ` · ${L.cardCredit}` : '') : '', sub: '', image: card });
     pages.push({ loc, path: p, kind: 'features', updated: c.updated, h1: c.h1, desc: c.description, html: layout({ loc, path: p, group: `feature:${ft.id}`, title: c.title, description: c.description, body, schema, ogType: 'website', image: `${card}-og.png` }) });
   }
 }
@@ -487,12 +491,12 @@ ${storeBadge(loc, 'appstore-hero')}
 <main class="article wrap-narrow">
 ${c.sections.map((s) => `<section><h2>${esc(s.heading)}</h2><p>${esc(s.body)}</p></section>`).join('\n')}
 ${topicLinks.length ? `<section class="related"><h2>${esc(L.t.hub)}</h2><ul>${topicLinks.join('')}<li><a href="${L.hub}">${esc(L.t.hub)} →</a></li></ul></section>` : ''}
-${c.faq?.length ? `<section class="faq"><h2>${esc(L.t.faq)}</h2>${c.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>` : ''}
+${c.faq?.length ? `<section class="faq"><h2>${esc(L.t.faq)}</h2>${c.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${escLinks(f.a)}</p></details>`).join('')}</section>` : ''}
 </main>`;
     const schema = [entityGraph(loc)];
     if (c.faq?.length) schema.push({
       '@context': 'https://schema.org', '@type': 'FAQPage',
-      mainEntity: c.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      mainEntity: c.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: plain(f.a) } })),
     });
     pages.push({ loc, path: L.prefix, kind: 'core', updated: c.updated, html: layout({ loc, path: L.prefix, group: 'home', title: c.title, description: c.description, body, schema, ogType: 'website' }) });
   }
